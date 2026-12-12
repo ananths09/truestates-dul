@@ -1,0 +1,260 @@
+dld_area_id,dld_area_name,app_projects,consensus_lat,consensus_lon,consensus_spread_km,inhouse_lat,inhouse_lon,inhouse_vs_consensus_km,inhouse_point_suspect
+229,Um Suqaim,0,,,,,,,False
+230,Abu Hail,0,,,,,,,False
+231,Al Mamzer,0,,,,25.298,55.352,,False
+232,Mirdif,0,,,,25.226,55.419,,False
+233,Hor Al Anz,0,,,,25.278,55.335,,False
+234,Hor Al Anz East,0,,,,25.281,55.347,,False
+235,Eyal Nasser,0,,,,25.273,55.304,,False
+236,Burj Nahar,0,,,,,,,False
+237,Al Sabkha,0,,,,,,,False
+238,Al Dhagaya,0,,,,25.271,55.297,,False
+239,Al Baraha,0,,,,25.277,55.312,,False
+240,Port Saeed,0,,,,25.257,55.334,,False
+241,Al Qusais Old,0,,,,,,,False
+242,Al Ras,0,,,,25.269,55.294,,False
+243,Al-Safiyyah,0,,,,,,,False
+244,Al Murqabat,0,,,,25.264,55.326,,False
+245,Al-Murar Qadeem,0,,,,,,,False
+246,Al-Murar Jadeed,0,,,,,,,False
+247,Al Khabeesi,0,,,,,,,False
+248,Um Ramool,0,,,,,,,False
+249,Al Muteena,0,,,,25.272,55.319,,False
+250,Al-Souq Al Kabeer (Deira),0,,,,,,,False
+251,Naif South,0,,,,,,,False
+252,Al-Riqqa East,0,,,,,,,False
+253,Al-Riqqa West,0,,,,,,,False
+254,Al Buteen,0,,,,,,,False
+255,Rega Al Buteen,0,,,,25.253,55.321,,False
+256,Al-Tawar,0,,,,,,,False
+257,Al Khawaneej,0,,,,,,,False
+258,Muhaisna,0,,,,,,,False
+259,Al-Musalla (Deira),0,,,,,,,False
+262,Al-Zarouniyyah,0,,,,,,,False
+263,Al-Nahdah,0,,,,,,,False
+264,Nad Al Hamar,0,,,,25.196,55.385,,False
+265,Al-Muhaisnah North,0,,,,,,,False
+266,Al Satwa,4,25.22535,55.2788,0.3,25.213,55.273,1.49,False
+267,Al Raffa,0,,,,25.258,55.289,,False
+268,Al Musalla (Dubai),0,,,,,,,False
+269,Al Hamriya,0,,,,25.259,55.307,,False
+270,Al Safaa,0,,,,,,,False
+271,Al Karama,0,,,,25.242,55.303,,False
+272,Al Baharna,0,,,,,,,False
+273,Al-Baloosh,0,,,,,,,False
+274,Shandagha East,0,,,,,,,False
+275,Shandagha West,0,,,,,,,False
+276,Al Bada,0,,,,25.219,55.268,,False
+277,Al Qoaz,0,,,,,,,False
+278,Mankhool,0,,,,25.248,55.295,,False
+279,Tawaa Al Sayegh,0,,,,,,,False
+280,Zareeba Duviya,0,,,,,,,False
+281,Al Asbaq,0,,,,,,,False
+282,Ras Al Khor,0,,,,,,,False
+283,Al Fahidi,0,,,,,,,False
+284,Jabal Ali,0,,,,,,,False
+285,Nad Al Shiba,0,,,,,,,False
+288,Al Marmoom,0,,,,,,,False
+292,Al Barsha,0,,,,,,,False
+294,Lehbab,0,,,,,,,False
+295,Margham,0,,,,,,,False
+296,Al Ruwayyah,0,,,,,,,False
+297,Al Warqa First,0,,,,25.176,55.421,,False
+298,Al Warqa Third,0,,,,,,,False
+299,Al Warqa Fourth,0,,,,,,,False
+300,Al Rashidiya,0,,,,,,,False
+301,Al Nahda Second,0,,,,25.292,55.378,,False
+302,Tawi Al Muraqqab,0,,,,,,,False
+303,Um Suqaim First,0,,,,,,,False
+304,Um Suqaim Second,0,,,,,,,False
+305,AL QUSAIS,0,,,,25.272,55.387,,False
+306,Al Twar Fourth,0,,,,,,,False
+307,Al Safouh First,1,,,,,,,False
+308,Al Goze Industrial First,0,,,,,,,False
+309,Al Goze Industrial Third,0,,,,,,,False
+310,Al Twar Second,0,,,,,,,False
+311,Muhaisanah Third,0,,,,,,,False
+312,Muhaisanah First,0,,,,,,,False
+313,Al Saffa First,0,,,,,,,False
+314,Al Saffa Second,0,,,,,,,False
+315,Al Manara,0,,,,,,,False
+316,Al Mizhar First,0,,,,,,,False
+317,Jumeirah First,0,,,,25.219,55.256,,False
+318,Jumeirah Third,0,,,,,,,False
+319,Ras Al Khor Industrial Second,0,,,,,,,False
+320,Al Qusais Industrial Second,0,,,,25.293,55.398,,False
+321,Al Qusais Industrial Third,0,,,,,,,False
+322,Al Qusais Industrial Fourth,0,,,,,,,False
+323,Al Qusais Industrial Fifth,0,,,,25.279,55.409,,False
+325,Um Hurair First,0,,,,25.25,55.311,,False
+326,Um Hurair Second,0,,,,,,,False
+327,Nad Shamma,0,,,,,,,False
+328,Al Jafliya,0,,,,,,,False
+329,Trade Center Second,1,,,,25.213,55.281,,False
+330,Marsa Dubai,11,25.09815,55.14054,0.5,25.081,55.144,1.94,False
+331,Zaabeel First,1,,,,,,,False
+332,Zaabeel Second,2,25.2043,55.27753,0.22,,,,False
+333,Madinat Dubai Almelaheyah,15,25.25904,55.27671,0.83,25.093,55.15,22.44,True
+334,Al Jadaf,8,25.21341,55.31886,1.04,25.219,55.329,1.19,False
+335,Nad Al Shiba First,3,25.15231,55.31739,1.54,25.158,55.33,1.42,False
+336,Nad Al Shiba Second,0,,,,,,,False
+337,Nad Al Shiba Third,0,,,,,,,False
+338,Al Goze First,0,,,,,,,False
+339,Al Mararr,0,,,,25.275,55.304,,False
+340,Ghadeer Al tair,0,,,,,,,False
+341,Trade Center First,1,,,,25.217,55.278,,False
+342,Ras Al Khor Industrial Third,0,,,,25.181,55.361,,False
+343,Al Warsan First,0,,,,25.161,55.405,,False
+344,Al Warsan Second,0,,,,,,,False
+345,Al Warsan Third,0,,,,,,,False
+347,Al Goze Third,0,,,,,,,False
+348,Al Goze Fourth,0,,,,25.143,55.252,,False
+349,Grayteesah,0,,,,,,,False
+350,Al Thanyah Fifth,3,25.0639,55.14081,0.23,25.071,55.218,7.82,True
+351,Al Thanyah Third,1,,,,25.088,55.232,,False
+352,Al Thanayah Fourth,0,,,,,,,False
+354,Al Warqa Second,0,,,,,,,False
+355,Al Nahda First,0,,,,25.285,55.368,,False
+356,Al Rega,0,,,,25.261,55.32,,False
+357,AL TWAR FIFTH,0,,,,25.274,55.402,,False
+358,Al Twar First,0,,,,,,,False
+359,Al Twar Third,0,,,,,,,False
+360,Muhaisanah Second,0,,,,,,,False
+361,Muhaisanah Fourth,0,,,,25.263,55.419,,False
+362,Naif,0,,,,25.272,55.308,,False
+363,Al Qusais Industrial First,0,,,,25.285,55.394,,False
+364,Al Wasl,6,25.18831,55.24899,0.58,25.203,55.258,1.87,False
+365,Al Hudaiba,0,,,,25.239,55.275,,False
+366,Al Kifaf,0,,,,,,,False
+367,Al Suq Al Kabeer,0,,,,25.263,55.293,,False
+368,Al Barsha First,0,,,,25.114,55.201,,False
+369,Al Barsha Third,0,,,,,,,False
+370,Um Suqaim Third,0,,,,,,,False
+371,Al Safouh Second,0,,,,,,,False
+372,Al Goze Industrial Second,0,,,,25.141,55.232,,False
+373,Al Goze Industrial Fourth,0,,,,,,,False
+374,Um Al Sheif,0,,,,,,,False
+375,Jumeirah Second,0,,,,,,,False
+376,Ras Al Khor Industrial First,1,,,,,,,False
+377,Al-Nakhal,0,,,,,,,False
+378,Al Garhoud,0,,,,25.236,55.347,,False
+379,Al-Shumaal,0,,,,,,,False
+380,Al Mizhar,0,,,,,,,False
+382,Al Waheda,0,,,,,,,False
+383,Jumeirah,1,,,,,,,False
+384,Bur Dubai,0,,,,,,,False
+385,Muashrah Al Bahraana,0,,,,,,,False
+386,Al-Raulah,0,,,,,,,False
+387,Al-Bastakiyah,0,,,,,,,False
+388,Oud Metha,0,,,,25.234,55.312,,False
+390,Burj Khalifa,13,25.19256,55.26992,0.34,25.197,55.274,0.64,False
+391,Al Lusaily,0,,,,,,,False
+392,Nazwah,0,,,,,,,False
+393,Al Barsha Second,0,,,,,,,False
+394,Al Mizhar Second,0,,,,,,,False
+395,Jabal Ali Industrial First,0,,,,,,,False
+396,Al Khawaneej First,0,,,,,,,False
+397,Al Khawaneej Second,0,,,,,,,False
+398,Al Aweer First,0,,,,,,,False
+399,Al Aweer Second,0,,,,,,,False
+400,Al Eyas,0,,,,,,,False
+401,Wadi Al Amardi,0,,,,,,,False
+402,AL MIZHAR FOURTH,0,,,,,,,False
+403,Al Mizhar Third,0,,,,,,,False
+404,Mushrif,0,,,,,,,False
+405,Bukadra,5,25.18121,55.32247,0.54,,,,False
+406,Nad Al Shiba Fourth,0,,,,,,,False
+409,Al Barshaa South Third,5,25.06011,55.2349,0.46,25.059,55.238,0.34,False
+410,Palm Jumeirah,7,25.1232,55.14235,2.36,25.112,55.138,1.32,False
+411,Palm Jabal Ali,0,,,,,,,False
+412,Al Merkadh,0,,,,25.165,55.307,,False
+413,World Islands,0,,,,,,,False
+414,Al Barshaa South Second,6,25.07199,55.24681,0.29,,,,False
+415,Al Barshaa South First,0,,,,,,,False
+416,Cornich Deira,0,,,,,,,False
+417,Sikkat Al Khail North,0,,,,,,,False
+418,Naif North,0,,,,,,,False
+419,Sikkat Al Khail South,0,,,,,,,False
+420,Mushrif,0,,,,,,,False
+421,Al-Mustashfa West,0,,,,,,,False
+423,Al-Aweer,0,,,,,,,False
+424,Al-Qiyadah,0,,,,,,,False
+425,Al-Dzahiyyah Al-Jadeedah,0,,,,,,,False
+427,Nad Rashid,0,,,,,,,False
+430,Dubai International Airport,0,,,,,,,False
+431,Al-Cornich,0,,,,,,,False
+432,Palm Deira,17,25.2921,55.29922,1.02,,,,False
+434,Wadi Al Safa 6,2,25.04209,55.26131,0.52,,,,False
+435,Al Hebiah Fourth,6,25.04202,55.21871,0.36,25.042,55.234,1.54,False
+436,Festival City First,0,,,,,,,False
+437,Al Kheeran,0,,,,25.185,55.34,,False
+438,Al Ttay,0,,,,,,,False
+441,Al Barsha South Fourth,19,25.05928,55.20458,0.84,25.055,55.228,2.41,False
+442,Al Barsha South Fifth,4,25.03866,55.17876,0.77,25.042,55.247,6.89,True
+443,Al Thanyah First,1,,,,25.06,55.147,,False
+444,Al Hebiah First,6,25.04647,55.22882,0.33,25.043,55.207,2.23,False
+445,Jabal Ali First,6,25.03572,55.13915,0.49,25.011,55.11,4.02,True
+447,Al Khairan First,15,25.20561,55.34531,0.48,25.181,55.352,2.82,False
+448,Al Khairan  Second,0,,,,,,,False
+449,Al Yufrah 2,0,,,,,,,False
+451,Al Hebiah Fifth,3,25.01806,55.23442,0.01,25.029,55.224,1.61,False
+452,Al Hebiah Second,1,,,,,,,False
+453,Saih Shuaib 2,2,24.87206,55.03363,1.1,,,,False
+454,Saih Shuaib 3,0,,,,,,,False
+455,Saih Shuaib 4,0,,,,,,,False
+458,Dubai Investment Park First,1,,,,24.975,55.183,,False
+459,Dubai Investment Park Second,0,,,,24.985,55.165,,False
+462,Madinat Al Mataar,19,24.8619,55.142,0.88,24.891,55.158,3.62,False
+463,Wadi Al Safa 7,0,,,,,,,False
+464,Wadi Al Safa 2,4,25.1022,55.36548,0.99,25.097,55.378,1.39,False
+465,Wadi Al Safa 3,10,25.09172,55.31313,0.85,25.078,55.352,4.2,True
+466,Wadi Al Safa 4,2,25.08961,55.32561,0.14,,,,False
+467,Wadi Al Safa 5,29,25.07384,55.33347,2.93,25.093,55.395,6.55,False
+468,Yaraah,0,,,,,,,False
+469,Al Yufrah 1,0,,,,,,,False
+470,Al Faga'A,0,,,,,,,False
+471,Al Rowaiyah Third,0,,,,,,,False
+473,AL Athbah,0,,,,,,,False
+476,Jabal Ali Third,0,,,,,,,False
+477,Mena Jabal Ali,0,,,,,,,False
+478,Jabal Ali Industrial Second,1,,,,,,,False
+479,Jabal Ali Industrial Third,0,,,,,,,False
+480,Saih Shuaib 1,0,,,,,,,False
+481,Hessyan Second,0,,,,,,,False
+482,Hadaeq Sheikh Mohammed Bin Rashid,32,25.11287,55.25002,1.24,25.131,55.295,4.96,True
+483,Warsan Fourth,1,,,,25.155,55.419,,False
+484,Nadd Hessa,2,25.11613,55.37547,0.78,25.121,55.371,0.7,False
+485,Me'Aisem First,3,25.0385,55.19042,0.38,25.035,55.188,0.46,False
+486,Me'Aisem Second,2,24.99825,55.20853,0.44,,,,False
+489,Lehbab First,0,,,,,,,False
+492,Al Rowaiyah First,1,,,,,,,False
+493,Al Rowaiyah Second,0,,,,,,,False
+494,Umm Addamin,0,,,,,,,False
+496,Le Hemaira,0,,,,,,,False
+497,Lehbab Second,0,,,,,,,False
+499,Al Maha,0,,,,,,,False
+500,Um Esalay,0,,,,,,,False
+501,Remah,0,,,,,,,False
+502,Madinat Hind 1,0,,,,,,,False
+503,Madinat Hind 2,0,,,,,,,False
+504,Madinat Hind 3,0,,,,,,,False
+505,Madinat Hind 4,0,,,,,,,False
+506,Al Yelayiss 1,0,,,,,,,False
+507,Al Yelayiss 2,0,,,,24.938,55.197,,False
+508,Al Yelayiss 3,0,,,,,,,False
+509,Al Yelayiss 4,0,,,,,,,False
+510,Al Yelayiss 5,0,,,,,,,False
+513,Madinat Latifa,0,,,,,,,False
+514,Ghadeer Barashy,0,,,,,,,False
+515,Saih Aldahal,0,,,,,,,False
+518,Mugatrah,0,,,,,,,False
+519,Al Layan1,0,,,,,,,False
+522,Hessyan First,0,,,,,,,False
+523,Al Hebiah Third,1,,,,25.055,55.215,,False
+524,Muragab,0,,,,,,,False
+525,Hatta,0,,,,,,,False
+526,Business Bay,15,25.18219,55.2712,0.87,25.185,55.275,0.49,False
+527,Island 2,0,,,,,,,False
+528,Al Yufrah 3,0,,,,,,,False
+529,Al Yufrah 4,0,,,,,,,False
+531,Al Hebiah Sixth,0,,,,,,,False

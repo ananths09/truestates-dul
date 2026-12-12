@@ -1,0 +1,165 @@
+source_system,source_key,dld_txn_rows,node_id,node_name,node_level,emirate,method,confidence,evidence,alternatives,needs_review
+dld_area,AL TWAR FIFTH,2,,,,,unmatched,0.0,,,True
+dld_area,Abu Hail,3,,,,,unmatched,0.0,,,True
+dld_area,Al Bada,2,,,,,unmatched,0.0,,,True
+dld_area,Al Barsha First,4,,,,,unmatched,0.0,,,True
+dld_area,Al Barsha Second,1,,,,,unmatched,0.0,,,True
+dld_area,Al Barsha South Fifth,146,,,,,unmatched,0.0,,,True
+dld_area,Al Barsha South Fourth,1404,6acc4ec9f1c21095bd353db5,Al Barsha South Fourth,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Al Barshaa South Second,28,6acc4ec9f1c21095bd353dcc,Al Barsha South Second,community,Dubai,project_vote,0.55,3/3 matched-project txns,,True
+dld_area,Al Barshaa South Third,55,6acc4ec9f1c21095bd353e8d,Al Barsha South,subcommunity,Dubai,project_vote,0.59,5/5 matched-project txns,,True
+dld_area,Al Faqa',1,,,,,unmatched,0.0,,,True
+dld_area,Al Hebiah Fifth,27,,,,,unmatched,0.0,,,True
+dld_area,Al Hebiah First,1167,6acc4ec9f1c21095bd353dce,Al Hebiah First,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Al Hebiah Fourth,1426,6acc4ec9f1c21095bd353d98,Dubai Sports City,community,Dubai,project_vote,0.8,224/262 matched-project txns,6acc4ec9f1c21095bd353d9c:38,False
+dld_area,Al Hebiah Second,17,,,,,unmatched,0.0,,,True
+dld_area,Al Hebiah Sixth,1,,,,,unmatched,0.0,,,True
+dld_area,Al Hebiah Third,12,,,,,unmatched,0.0,,,True
+dld_area,Al Jadaf,22,6acc4ec9f1c21095bd353dbf,Al Jaddaf,community,Dubai,seed_knowledge,0.7,known equivalent: Al Jaddaf,,True
+dld_area,Al Jimi,1,,,,,unmatched,0.0,,,True
+dld_area,Al Jubail Island,1,,,,,unmatched,0.0,,,True
+dld_area,Al Khairan First,1188,6acc4ec9f1c21095bd353deb,Al Kheeran,community,Dubai,project_vote,0.76,81/109 matched-project txns,6acc4ec9f1c21095bd353dab:28,False
+dld_area,Al Kifaf,2,6acc4ec9f1c21095bd353eaa,Al Kifaf,subcommunity,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Al Merkadh,1176,6acc4ec9f1c21095bd353dbd,Mohammed Bin Rashid City,community,Dubai,seed_knowledge,0.7,known equivalent: Mohammed Bin Rashid City,,True
+dld_area,Al Rahah,1,,,,,unmatched,0.0,,,True
+dld_area,Al Reef,1,,,,,unmatched,0.0,,,True
+dld_area,Al Reem Island,8,,,,,unmatched,0.0,,,True
+dld_area,Al Rowaiyah First,28,,,,,unmatched,0.0,,,True
+dld_area,Al Saadiyat Island,16,,,,,unmatched,0.0,,,True
+dld_area,Al Safouh First,4,,,,,unmatched,0.0,,,True
+dld_area,Al Safouh Second,3,,,,,unmatched,0.0,,,True
+dld_area,Al Satwa,9,6acc4ec9f1c21095bd353dae,Al Satwa,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Al Shamkhah,1,,,,,unmatched,0.0,,,True
+dld_area,Al Thanayah Fourth,3,,,,,unmatched,0.0,,,True
+dld_area,Al Thanyah Fifth,19,6acc4ec9f1c21095bd353d93,Jumeirah Lake Towers,community,Dubai,seed_knowledge,0.7,known equivalent: Jumeirah Lake Towers,,True
+dld_area,Al Thanyah First,0,6acc4ec9f1c21095bd353dd4,Barsha Heights (Tecom),community,Dubai,seed_knowledge,0.7,known equivalent: Barsha Heights (Tecom),,True
+dld_area,Al Thanyah Third,6,,,,,unmatched,0.0,,,True
+dld_area,Al Warsan First,24,,,,,unmatched,0.0,,,True
+dld_area,Al Wasl,1335,6acc4ec9f1c21095bd353dbc,Al Wasl,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Al Yelayiss 1,22,,,,,unmatched,0.0,,,True
+dld_area,Al Yelayiss 2,5,,,,,unmatched,0.0,,,True
+dld_area,Al Yelayiss 5,3,,,,,unmatched,0.0,,,True
+dld_area,Al Yufrah 1,11,,,,,unmatched,0.0,,,True
+dld_area,Bani Yas,1,,,,,unmatched,0.0,,,True
+dld_area,Bukadra,10,,,,,unmatched,0.0,,,True
+dld_area,Burj Khalifa,2706,6acc4ec9f1c21095bd353d9b,Downtown Dubai,community,Dubai,project_vote,0.85,501/501 matched-project txns,,False
+dld_area,Business Bay,36,6acc4ec9f1c21095bd353d9c,Business Bay,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Dubai Investment Park First,40,6acc4ec9f1c21095bd353db9,Dubai Investment Park (DIP),community,Dubai,seed_knowledge,0.7,known equivalent: Dubai Investment Park (DIP),,True
+dld_area,Dubai Investment Park Second,5,6acc4ec9f1c21095bd353df4,Dubai Investment Park 2,community,Dubai,seed_knowledge,0.7,known equivalent: Dubai Investment Park 2,,True
+dld_area,Ghadeer Al Tayr,2,,,,,unmatched,0.0,,,True
+dld_area,Ghadeer Al tair,1,,,,,unmatched,0.0,,,True
+dld_area,Hadaeq Sheikh Mohammed Bin Rashid,21,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Jabal Ali First,2350,6acc4ec9f1c21095bd353dc4,Jabal Ali First,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Jabal Ali Industrial Second,181,,,,,unmatched,0.0,,,True
+dld_area,Jumeirah First,2,,,,,unmatched,0.0,,,True
+dld_area,Madinat Al Mataar,159,6acc4ec9f1c21095bd353dfa,Madinat Al Mataar,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Madinat Dubai Almelaheyah,11,6acc4ec9f1c21095bd353dfb,Madinat Dubai Al Melaheyah,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Madinat Hind 4,12,6acc4ec9f1c21095bd353daa,Damac Hills 2,community,Dubai,seed_knowledge,0.7,known equivalent: Damac Hills 2,,True
+dld_area,Marsa Dubai,1227,6acc4ec9f1c21095bd353d97,Dubai Marina,community,Dubai,project_vote,0.85,43/43 matched-project txns,,False
+dld_area,Me'Aisem First,17,6acc4ec9f1c21095bd353dc2,Dubai Production City (IMPZ),community,Dubai,seed_knowledge,0.7,known equivalent: Dubai Production City (IMPZ),,True
+dld_area,Me'Aisem Second,4,,,,,unmatched,0.0,,,True
+dld_area,Mirdif,6,6acc4ec9f1c21095bd353d9f,Mirdif,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Nad Al Hamar,1,,,,,unmatched,0.0,,,True
+dld_area,Nad Al Shiba First,9,6acc4ec9f1c21095bd353d9d,Meydan,community,Dubai,seed_knowledge,0.7,known equivalent: Meydan,,True
+dld_area,Nadd Hessa,9,,,,,unmatched,0.0,,,True
+dld_area,Palm Deira,10,6acc4ec9f1c21095bd353dd9,Dubai Islands,community,Dubai,project_vote,0.57,4/4 matched-project txns,,True
+dld_area,Palm Jabal Ali,23,,,,,unmatched,0.0,,,True
+dld_area,Palm Jumeirah,44,6acc4ec9f1c21095bd353db4,Palm Jumeirah,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Port Saeed,1,6acc4ec9f1c21095bd353e7a,Port Saeed,subcommunity,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Ras Al Khor Industrial First,113,,,,,unmatched,0.0,,,True
+dld_area,Rimah,1,,,,,unmatched,0.0,,,True
+dld_area,Saih Shuaib 1,3,,,,,unmatched,0.0,,,True
+dld_area,Saih Shuaib 2,1,,,,,unmatched,0.0,,,True
+dld_area,Um Suqaim Third,2,,,,,unmatched,0.0,,,True
+dld_area,Wadi Al Safa 2,2808,6acc4ec9f1c21095bd353e04,Wadi Al Safa 2,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Wadi Al Safa 3,37,6acc4ec9f1c21095bd353dca,Wadi Al Safa 3,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+dld_area,Wadi Al Safa 4,123,6acc4ec9f1c21095bd353df1,City of Arabia,community,Dubai,project_vote,0.57,4/4 matched-project txns,,True
+dld_area,Wadi Al Safa 5,45,,,,,unmatched,0.0,,,True
+dld_area,Wadi Al Safa 6,226,,,,,unmatched,0.0,,,True
+dld_area,Wadi Al Safa 7,2,,,,,unmatched,0.0,,,True
+dld_area,Warsan Fourth,6,,,,,unmatched,0.0,,,True
+dld_area,Yas Island,15,,,,,unmatched,0.0,,,True
+dld_area,Zaabeel First,2,,,,,unmatched,0.0,,,True
+dld_area,Zaabeel Second,5,6acc4ec9f1c21095bd353de8,Zabeel,community,Dubai,seed_knowledge,0.7,known equivalent: Zabeel,,True
+intel_area_slug,abu-dhabi-industrial-city,0,,,,,unmatched,0.0,,,True
+intel_area_slug,abu-hail,0,,,,,unmatched,0.0,,,True
+intel_area_slug,abu-qrayn,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-athbah,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-aweer-first,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-baraha,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-barsha-first,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-barsha-second,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-barsha-south-fifth,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-barsha-south-fourth,0,6acc4ec9f1c21095bd353db5,Al Barsha South Fourth,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+intel_area_slug,al-barshaa-south-first,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-barshaa-south-second,0,6acc4ec9f1c21095bd353dcc,Al Barsha South Second,community,Dubai,via_dld_area,0.52,slug = DLD area 'Al Barshaa South Second' (project_vote),,True
+intel_area_slug,al-barshaa-south-third,0,6acc4ec9f1c21095bd353e8d,Al Barsha South,subcommunity,Dubai,via_dld_area,0.56,slug = DLD area 'Al Barshaa South Third' (project_vote),,True
+intel_area_slug,al-goze-industrial-third,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-hebiah-first,0,6acc4ec9f1c21095bd353dce,Al Hebiah First,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+intel_area_slug,al-hebiah-fourth,0,6acc4ec9f1c21095bd353d98,Dubai Sports City,community,Dubai,via_dld_area,0.76,slug = DLD area 'Al Hebiah Fourth' (project_vote),,False
+intel_area_slug,al-khairan-first,0,6acc4ec9f1c21095bd353deb,Al Kheeran,community,Dubai,via_dld_area,0.72,slug = DLD area 'Al Khairan First' (project_vote),,False
+intel_area_slug,al-merkadh,0,6acc4ec9f1c21095bd353dbd,Mohammed Bin Rashid City,community,Dubai,via_dld_area,0.66,slug = DLD area 'Al Merkadh' (seed_knowledge),,True
+intel_area_slug,al-reem-island,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-twar-second,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-warqa-second,0,,,,,unmatched,0.0,,,True
+intel_area_slug,al-wasl,0,6acc4ec9f1c21095bd353dbc,Al Wasl,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+intel_area_slug,al-yelayiss-2,0,,,,,unmatched,0.0,,,True
+intel_area_slug,burj-khalifa,0,6acc4ec9f1c21095bd353d9b,Downtown Dubai,community,Dubai,via_dld_area,0.81,slug = DLD area 'Burj Khalifa' (project_vote),,False
+intel_area_slug,business-bay,0,6acc4ec9f1c21095bd353d9c,Business Bay,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+intel_area_slug,jabal-ali-first,0,6acc4ec9f1c21095bd353dc4,Jabal Ali First,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+intel_area_slug,lat=24.2792|lng=54.4648|news=20|,0,,,,,unmatched,0.0,,,True
+intel_area_slug,lat=25.0370|lng=55.2220|news=20|,0,,,,,unmatched,0.0,,,True
+intel_area_slug,lat=25.0380|lng=55.2050|news=20|,0,,,,,unmatched,0.0,,,True
+intel_area_slug,lat=25.0450|lng=55.2150|news=20|,0,,,,,unmatched,0.0,,,True
+intel_area_slug,lat=25.0600|lng=55.2220|news=20|,0,,,,,unmatched,0.0,,,True
+intel_area_slug,lat=25.0650|lng=55.2520|news=20|,0,,,,,unmatched,0.0,,,True
+intel_area_slug,lat=25.1053|lng=55.1878|news=20|,0,,,,,unmatched,0.0,,,True
+intel_area_slug,lat=25.1972|lng=55.2744|news=20|,0,,,,,unmatched,0.0,,,True
+intel_area_slug,lat=25.2770|lng=55.3120|news=20|,0,,,,,unmatched,0.0,,,True
+intel_area_slug,marsa-dubai,0,6acc4ec9f1c21095bd353d97,Dubai Marina,community,Dubai,via_dld_area,0.81,slug = DLD area 'Marsa Dubai' (project_vote),,False
+intel_area_slug,palm-jumeirah,0,6acc4ec9f1c21095bd353db4,Palm Jumeirah,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+intel_area_slug,ras-al-khor-industrial-first,0,,,,,unmatched,0.0,,,True
+intel_area_slug,wadi-al-safa-2,0,6acc4ec9f1c21095bd353e04,Wadi Al Safa 2,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+intel_area_slug,wadi-al-safa-6,0,,,,,unmatched,0.0,,,True
+intel_area_slug,yas-island,0,,,,,unmatched,0.0,,,True
+outlook_slug,"24.2792,54.4648",0,,,,,unmatched,0.0,,,True
+outlook_slug,"24.4864,54.6091",0,,,,,unmatched,0.0,,,True
+outlook_slug,"24.8730,55.1680",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0090,55.2384",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0158,55.4462",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0167,55.2507",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0260,55.1470",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0380,55.2180",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0432,55.1359",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0600,55.2093",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0677,55.3240",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0693,55.1415",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0757,55.1310",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0805,55.1403",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.0918,55.3791",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.1110,55.2503",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.1112,55.2504",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.1124,55.1390",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.1146,55.1996",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.1166,55.2552",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.1593,55.3170",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.1757,55.3123",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.1866,55.2650",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.1972,55.2744",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.2010,55.3460",0,,,,,unmatched,0.0,,,True
+outlook_slug,"25.2984,55.3027",0,,,,,unmatched,0.0,,,True
+outlook_slug,al-barari,0,6acc4ec9f1c21095bd353dcb,Al Barari,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+outlook_slug,al-khairan-first,0,6acc4ec9f1c21095bd353deb,Al Kheeran,community,Dubai,via_dld_area,0.72,slug = DLD area 'Al Khairan First' (project_vote),,False
+outlook_slug,business-bay,0,6acc4ec9f1c21095bd353d9c,Business Bay,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+outlook_slug,deira,0,6acc4ec9f1c21095bd353da0,Deira,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+outlook_slug,downtown-dubai,0,6acc4ec9f1c21095bd353d9b,Downtown Dubai,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+outlook_slug,dubai-marina,0,6acc4ec9f1c21095bd353d97,Dubai Marina,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+outlook_slug,dubai-silicon-oasis,0,6acc4ec9f1c21095bd353d96,Dubai Silicon Oasis,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+outlook_slug,dubai-sports-city,0,6acc4ec9f1c21095bd353d98,Dubai Sports City,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+outlook_slug,forecast,0,,,,,unmatched,0.0,,,True
+outlook_slug,international-city,0,6acc4ec9f1c21095bd353ddf,International City,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+outlook_slug,jabal-ali-first,0,6acc4ec9f1c21095bd353dc4,Jabal Ali First,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+outlook_slug,jlt,0,6acc4ec9f1c21095bd353d93,Jumeirah Lake Towers,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+outlook_slug,jvc,0,6acc4ec9f1c21095bd353d9e,Jumeirah Village Circle,community,Dubai,exact,0.95,normalised name/slug/alias match,6acc4ec9f1c21095bd353de1,True
+outlook_slug,madinat-al-mataar,0,6acc4ec9f1c21095bd353dfa,Madinat Al Mataar,community,Dubai,exact,0.95,normalised name/slug/alias match,,False
+outlook_slug,palm-jumeirah,0,6acc4ec9f1c21095bd353db4,Palm Jumeirah,community,Dubai,exact,0.95,normalised name/slug/alias match,,False

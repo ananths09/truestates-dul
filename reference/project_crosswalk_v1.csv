@@ -1,0 +1,405 @@
+app_project_id,app_project_name,app_developer,app_node_id,app_node_name,dld_project_id,dld_project_number,dld_project_name_en,dld_area_id,dld_area_name_en,dld_master_project_en,dld_sales_2025p,name_score,same_location,developer_agrees,method,confidence,alternatives,needs_review
+68e4ccfd98dbe68bbabdc06f,Lotus,Ohana Development,,,634538587,3184,Altus,447,Al Khairan First,Dubai Creek Harbour,62,80.0,False,False,candidate,0.4,,True
+68e633fe2e5a42ea87406d77,Collective 2.0,Emaar Properties,,,202573766,2107,Collective 2.0,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,92,100.0,True,True,matched,0.99,2047:Collective:0.75,False
+68e7700298dbe68bbabe834f,Talia,Emaar Properties,,,600941557,3022,Vitalia by Pinnacle,410,Palm Jumeirah,Palm Jumeirah,22,83.3,True,False,candidate,0.65,4448:Valia:0.6;3869:Talea:0.4,True
+68e8a1cf8f63de0b6c5ec70e,Eden,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68ec785de23e9d38e5ed178f,Park Ridge,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,105619556,1937,PARK RIDGE,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,167,100.0,True,True,matched,0.99,,False
+68ec7cc1140a9732d8819711,Maple III,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,88735505,1899,Maple III,482,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS - MAPLE 3,65,100.0,True,True,matched,0.99,,False
+68eca7c68f63de0b6c5f4723,Expo Golf Villas 5,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68eca9de140a9732d881a5d5,Expo Golf Villas 4,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68ecac2e140a9732d881a66c,Golf Links,Emaar Properties,,,89674840,1900,GOLF LINKS,462,Madinat Al Mataar,Dubai World Central,34,100.0,False,True,matched,0.9,,False
+68ecafa5e23e9d38e5ed2b2f,Urbana,Emaar Properties,,,34220649,1808,URBANA,462,Madinat Al Mataar,Dubai World Central,38,100.0,False,True,matched,0.95,1857:URBANA II:0.6,False
+68ecd47f8f63de0b6c5f5bfb,Golfville,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,244600848,2144,Golf ville,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,82,94.7,True,True,matched,0.99,,False
+68ecd7868f63de0b6c5f5c95,Golf Suites,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,,,,,,,0,,,,unmatched,0.0,,True
+68ecde4ce23e9d38e5ed414a,Golf Place Terraces,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,688502633,3429,GOLF TERRACES,485,Me'Aisem First,International Media Production Zone,0,81.2,False,False,candidate,0.4,,True
+68ece1f3e23e9d38e5ed4291,Golf Grove,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,233966882,2133,Golf Grove,482,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS - GOLF GROVE,33,100.0,True,True,matched,0.99,3245:Golf Grove by Regent:0.7,False
+68ef726c179c2581131374e7,ELIE SAAB,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68f0835ed6b8c637b1dc3340,Mira Oasis,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68f0a9db179c25811313d4b1,Elie Saab,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68f0ac7153bdf933fc0d8478,South Beach,Emaar Properties,6acc4ec9f1c21095bd353dbc,Al Wasl,,,,,,,0,,,,unmatched,0.0,,True
+68f0f22d179c25811313f838,Beach Isle,Emaar Properties,,,298524710,2207,BEACH ISLE,330,Marsa Dubai,Dubai Harbour,48,100.0,False,True,matched,0.95,,False
+68f0f94d179c25811313f937,Sunrise Bay,Emaar Properties,,,161689957,2025,SUNRISE BAY,330,Marsa Dubai,Dubai Harbour,71,100.0,False,True,matched,0.99,,False
+68f103ecd6b8c637b1dc6dd1,Marina Vista,Emaar Properties,,,190507885,2094,MARINA VISTA,330,Marsa Dubai,Dubai Harbour,84,100.0,False,True,matched,0.99,551:MARINA STAR:0.6;3172:Marina Views:0.6;3632:Marquis Vista:0.6,False
+68f2223753bdf933fc0e34ac,Jebel Ali- Aura,Azizi Developments,,,,,,,,,0,,,,unmatched,0.0,,True
+68fcd43e74b6eb3c460baeb0,Binghatti Royale,Binghatti Developers,,,585849445,2961,Binghatti Royale,441,Al Barsha South Fourth,Jumeirah Village Circle,248,100.0,False,True,matched,0.99,3314:Binghatti Grove:0.65;3533:Binghatti Ruby:0.65;2610:Binghatti Onyx:0.65,False
+691f2afd2344c2142cff573b,Harrisoni La Mer ,Almal Real Estate,,,,,,,,,0,,,,unmatched,0.0,,True
+693a60e0690f4f8308af9f1f,One Canal,AHS Properties,,,451187178,2501,ONE CANAL,364,Al Wasl,Dubai Water Canal,8,100.0,False,False,matched,0.9,3407:Capital One:0.35;3789:Capital One:0.35;2625:CANAL CROWN:0.35,False
+69b083d58f1b9c3ecbccebe0,The Pearl,AHS Properties,6acc4ec9f1c21095bd353db4,Palm Jumeirah,506,506,THE PEARL,334,Al Jadaf,Jaddaf Waterfront,4,100.0,False,False,matched,0.8,3110:The Pier:0.4,True
+69caeb94a82c97ca88206a55,Al Habtoor Polo Resort & Club,Al Habtoor Group,,,,,,,,,0,,,,unmatched,0.0,,True
+69d68010d0c89171a4a6ef80,Serenity Lakes 5,Gulf Land Property Developers,6acc4ec9f1c21095bd353d9e,Jumeirah Village Circle,14013276,1554,SERENITY LAKES 5,441,Al Barsha South Fourth,Jumeirah Village Circle,37,100.0,False,True,matched,0.99,1555:SERENITY LAKES 2:0.75,False
+69d5feed7723313edc97e007,DaVinci Tower,Dar Global,6acc4ec9f1c21095bd353d9b,Downtown Dubai,12511983,1506,AVANTI TOWER,526,Business Bay,Business Bay,30,80.0,True,False,candidate,0.65,,True
+69e3eb90f0524e3cae99b4f9,The Opus Residences,Omniyat Group,6acc4ec9f1c21095bd353d9c,Business Bay,34147222,1805,The Pulse Residence,462,Madinat Al Mataar,Dubai South Residential District,45,89.5,False,False,candidate,0.55,1829:The Pulse Residence Icon:0.45;3419:The Hub Residences by ZaZEN:0.4;1538:THE POLO RESIDENCE:0.35,True
+69afb8348f1b9c3ecbccbe22,Inaura Hotels And Residences,ARADA,6acc4ec9f1c21095bd353d9b,Downtown Dubai,844370044,4226,Inaura Hotels & Residences,390,Burj Khalifa,DownTown Dubai,40,100.0,True,True,matched,0.99,,False
+67b761e215a74069af068069,Athlon by Aldar,Aldar Properties,,,624931033,3143,ATHLON BY AL DAR 1,467,Wadi Al Safa 5,,345,100.0,True,True,matched,0.99,3145:ATHLON BY AL DAR 2:0.99,True
+68e358cc472d54399fc4caa1,Mandarin Oriental,Aldar Properties,6acc4ec9f1c21095bd353db7,Jumeirah,,,,,,,0,,,,unmatched,0.0,,True
+68e36bdc2e5a42ea873fa6af,Verdes by Heaven,Aldar Properties,,,635639326,3188,Verdes by Haven 1,467,Wadi Al Safa 5,,435,100.0,True,False,matched,0.99,3189:Verdes by Haven 2:0.95;2583:Verde by Sobha:0.6;4124:VERDE BY VISION:0.55,True
+68e370bb472d54399fc4cb4f,The Wilds,Aldar Properties,6acc4ec9f1c21095bd353dca,Wadi Al Safa 3,732370688,3607,The Wilds 3,465,Wadi Al Safa 3,,403,90.0,True,True,matched,0.9,3606:The Wilds 2:0.9;3600:The Wilds 1:0.9,True
+68e374af98dbe68bbabdacb3,Rise by Athlon,Aldar Properties,,,803276833,4044,Rise by Athlon 1,467,Wadi Al Safa 5,,367,100.0,True,True,matched,0.99,4045:Rise by Athlon 2:0.99;4046:Rise by Athlon 3:0.99;4047:Rise by Athlon 4:0.99,True
+67c07e3aa6dc2edb8d5e0518,Six Senses Residences,Select Group,6acc4ec9f1c21095bd353db4,Palm Jumeirah,1011557763,4628,seven x seven RESIDENCES,405,Bukadra,,0,80.0,False,False,candidate,0.45,,True
+67dd7d6fc42674b1a6394c5d,Armani Beach Residence by Arada,ARADA,6acc4ec9f1c21095bd353db4,Palm Jumeirah,,,,,,,0,,,,unmatched,0.0,,True
+67dda269c42674b1a6394cb8,W Residences by Arada,ARADA,,,912620890,4453,Soma Residences,432,Palm Deira,Palm Deira,11,81.5,True,False,candidate,0.65,3784:WYNWOOD RESIDENCES BY IMTIAZ:0.65;3721:Sea View Residence By Sama Mayas:0.65;3804:DO Residences:0.6,True
+69b9e04968a36ddb18480b3a,Akala Hotel & Residences,ARADA,6acc4ec9f1c21095bd353de8,Zabeel,755968043,3745,Akala Hotels and Residences,332,Zaabeel Second,Dubai International Financial Center,186,98.1,True,True,matched,0.99,,False
+67f3764a8939d438ea5f2109,DAMAC Island,DAMAC Properties,6acc4ec9f1c21095bd353dfb,Madinat Dubai Al Melaheyah,604394326,3038,AMALI ISLAND,413,World Islands,The World,8,83.3,False,False,candidate,0.4,,True
+67f3ae798939d438ea5f2892,Violet 4,DAMAC Properties,6acc4ec9f1c21095bd353db8,Damac Hills,,,,,,,0,,,,unmatched,0.0,,True
+67f9609fa912a5c0a9440779,Chelsea Residences by DAMAC,DAMAC Properties,6acc4ec9f1c21095bd353dfb,Madinat Dubai Al Melaheyah,749740236,3719,CHELSEA RESIDENCES BY DAMAC,333,Madinat Dubai Almelaheyah,Dubai Maritime City,436,100.0,True,True,matched,0.99,3743:CHELSEA RESIDENCES 2 BY DAMAC:0.99;4457:Cheval Residences:0.4;3572:Celestara Residences:0.4,True
+68c5847a9e3565eb96fe3bba,Damac District,DAMAC Properties,,,808469661,4064,DAMAC DISTRICT,523,Al Hebiah Third,DAMAC HILLS,823,100.0,False,True,matched,0.95,4500:RAW DISTRICT BY IMTIAZ R:0.65;4498:RAW DISTRICT BY IMTIAZ CR:0.65;3503:DISTRIKT:0.4,False
+67fd59d5f027395c786e4ee5,Elwood,SOBHA Realty,,,,,,,,,0,,,,unmatched,0.0,,True
+6816ff498d1e0bbb954615aa,Aquamont,SOBHA Realty,,,,,,,,,0,,,,unmatched,0.0,,True
+68c065e98129c9baa89b1db2,The Sobha Central,SOBHA Realty,6acc4ec9f1c21095bd353da2,Jebel Ali,868968156,4328,Sobha Central,445,Jabal Ali First,DMCC-EZ2,682,86.7,False,True,candidate,0.55,,True
+68cebad3c2dca7b9ed1a5115,The Element,SOBHA Realty,6acc4ec9f1c21095bd353dc8,Ras Al Khor,,,,,,,0,,,,unmatched,0.0,,True
+68dcee87d45d5140e465b81d,Tranquil,SOBHA Realty,,,,,,,,,0,,,,unmatched,0.0,,True
+68df4e43d45d5140e465c381,Skyvue Stellar,SOBHA Realty,6acc4ec9f1c21095bd353dbe,Nad Al Sheba,,,,,,,0,,,,unmatched,0.0,,True
+68df5d161cb145447320f944,310 Riverside Cresent,SOBHA Realty,,,609908934,3067,310 Riverside Crescent,405,Bukadra,,331,97.7,False,True,matched,0.9,2788:330 Riverside Crescent:0.75;3082:340 Riverside Crescent:0.75;3088:320 Riverside Crescent:0.75,False
+68df74331cb145447320fc18,Sobha SOLIS,SOBHA Realty,6acc4ec9f1c21095bd353dce,Al Hebiah First,669285539,3334,Sobha Solis,444,Al Hebiah First,Motor City,2170,100.0,True,True,matched,0.99,,False
+68e518b598dbe68bbabddc1d,Seahaven ,SOBHA Realty,,,,,,,,,0,,,,unmatched,0.0,,True
+6809473175fe0fe6fa9912a0,Grand Polo Club & Resort ,Emaar Properties,6acc4ec9f1c21095bd353db9,Dubai Investment Park (DIP),,,,,,,0,,,,unmatched,0.0,,True
+68e381e3472d54399fc4ccfe,Cedar by creek beach,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e39a9c98dbe68bbabdae6c,Oria,Emaar Properties,,,581613637,2941,Oria,447,Al Khairan First,Dubai Creek Harbour,19,100.0,False,True,matched,0.9,4558:Loriza by Zoya:0.4,False
+68e4a8ef98dbe68bbabdb639,Savanna creek beach,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e4aced2e5a42ea873fb051,Palace Residences North,Emaar Properties,6acc4ec9f1c21095bd353dab,Dubai Creek Harbour (The Lagoons),476011932,2562,Palace Residences - North,447,Al Khairan First,Dubai Creek Harbour,122,100.0,True,True,matched,0.99,2240:Palace Beach Residence:0.6,False
+68e4b13598dbe68bbabdb72a,The Cove,Emaar Properties,,,40554326,1826,The Cove,447,Al Khairan First,Dubai Creek Harbour,56,100.0,False,True,matched,0.9,2512:THE GROVE BY IMAN:0.7;2450:The Cove ll:0.65;1666:THE ONE:0.4,False
+68e4bb5b2e5a42ea873fb80d,Aeon,Emaar Properties,,,567073067,2882,Aeon,447,Al Khairan First,Dubai Creek Harbour,14,100.0,False,True,matched,0.9,,False
+68e4bdd2472d54399fc4de9a,Creek Edge,Emaar Properties,,,184991649,2083,CREEK EDGE,447,Al Khairan First,Dubai Creek Harbour,111,100.0,False,True,matched,0.95,1813:Creek Gate:0.6,False
+68e4c1da2e5a42ea873fbaa9,Creek Crescent,Emaar Properties,,,284373231,2188,CREEK CRESCENT,447,Al Khairan First,Dubai Creek Harbour,87,100.0,False,True,matched,0.95,,False
+68e4c704472d54399fc4dfd3,Orchid Creek Beach,Emaar Properties,,,409860384,2383,Creek Beach - Orchid,447,Al Khairan First,Dubai Creek Harbour,74,100.0,False,True,matched,0.95,,False
+68e4d0f398dbe68bbabdc1f8,Creek Palace,Emaar Properties,,,284643698,2191,Creek Palace,447,Al Khairan First,Dubai Creek Harbour,131,100.0,False,True,matched,0.99,,False
+68e4d334472d54399fc4e465,Palace Residences Creek Blue,Emaar Properties,,,625333554,3147,Palace Residences Creek Blue,447,Al Khairan First,Dubai Creek Harbour,38,100.0,False,True,matched,0.99,2240:Palace Beach Residence:0.6,False
+68e4d631472d54399fc4e63a,Rosewater,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e4da8b2e5a42ea873fc336,Valo,Emaar Properties,,,602711500,3033,VALO,447,Al Khairan First,Dubai Creek Harbour,19,100.0,False,True,matched,0.9,3636:VALORE:0.45,False
+68e4e1002e5a42ea873fc537,Moor,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e4e1d12e5a42ea873fc74d,Mangrove,Emaar Properties,,,729137709,3597,Mangrove 2,465,Wadi Al Safa 3,Majan,15,88.9,True,False,matched,0.8,,True
+68e4f1f82e5a42ea873fdbc2,Arlo,Emaar Properties,,,616626353,3104,ARLO,447,Al Khairan First,Dubai Creek Harbour,25,100.0,False,True,matched,0.9,,False
+68e4f2082e5a42ea873fddbf,Altus,Emaar Properties,6acc4ec9f1c21095bd353deb,Al Kheeran,634538587,3184,Altus,447,Al Khairan First,Dubai Creek Harbour,62,100.0,True,True,matched,0.99,,False
+68e51e99472d54399fc5043f,Address Residences,Emaar Properties,,,348255855,2235,ARAS Residence,465,Wadi Al Safa 3,Majan,27,81.2,True,False,candidate,0.6,556:Mars Residences:0.4;4464:AD Residences:0.4;3434:Orvessa Residences by Michel Adam:0.4,True
+68e5240f472d54399fc5095a,Albero,Emaar Properties,6acc4ec9f1c21095bd353deb,Al Kheeran,733159836,3609,Albero,447,Al Khairan First,Dubai Creek Harbour,461,100.0,True,True,matched,0.99,2848:ALBERO BY ORO24:0.65,False
+68e5242e472d54399fc50960,Altan,Emaar Properties,6acc4ec9f1c21095bd353deb,Al Kheeran,733064856,3608,Altan,447,Al Khairan First,Dubai Creek Harbour,456,100.0,True,True,matched,0.99,3685:Alton:0.4,False
+68e5244998dbe68bbabddf8b,Silva,Emaar Properties,6acc4ec9f1c21095bd353deb,Al Kheeran,747628365,3710,Silva,447,Al Khairan First,Dubai Creek Harbour,432,100.0,True,True,matched,0.99,,False
+68e612ba472d54399fc589f4,Golf Grand,Emaar Properties,,,484620136,2599,Golf Grand,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,74,100.0,True,True,matched,0.99,2695:Grand Glow:0.35,False
+68e61783472d54399fc58b14,Elvira,Emaar Properties,,,465977370,2536,Elvira,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,185,100.0,True,True,matched,0.99,4583:Elvora by Zoya:0.6;4437:EIRA:0.35,False
+68e61d3298dbe68bbabe5a3a,Park Horizon,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,446865081,2483,Park Horizon,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,97,100.0,True,True,matched,0.99,,False
+68e61fb42e5a42ea87406a2e,Address Villas Hillcrest,Emaar Properties,,,425468802,2423,Address Hillcrest,482,Hadaeq Sheikh Mohammed Bin Rashid,DUBAI HILLS,36,82.9,True,True,candidate,0.75,,True
+68e624de2e5a42ea87406b23,Hills Park,Emaar Properties,,,426609325,2428,Hills Park,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,102,100.0,True,True,matched,0.99,2741:Parkside Hills:0.7;2263:Palm Hills:0.7;3324:11 Hills Park:0.4,False
+68e628f9472d54399fc58e91,Lime Gardens,Emaar Properties,,,424298150,2418,Lime Gardens,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,115,100.0,True,True,matched,0.99,2416:Prime Gardens:0.5,False
+68e62c6498dbe68bbabe5d89,Park Field,Emaar Properties,,,419394277,2404,Park Field,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,86,100.0,True,True,matched,0.99,,False
+68e62e23472d54399fc58f91,Palm Hills ,Emaar Properties,,,360934943,2263,Palm Hills,482,Hadaeq Sheikh Mohammed Bin Rashid,,21,100.0,True,True,matched,0.99,2428:Hills Park:0.75,False
+68e7033598dbe68bbabe77f5,Vida Residences Hillside,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,713271790,3534,Vida Residences Hillside,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,454,100.0,True,True,matched,0.99,2810:Hillside Residences 3:0.4;2809:Hillside Residences 2:0.4;2808:Hillside Residences 1:0.35,False
+68e7049d98dbe68bbabe7815,Parkwood,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,704445877,3488,Parkwood,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,403,100.0,True,True,matched,0.99,1770:Redwood Park Phase2:0.35,False
+68e7502198dbe68bbabe7bd7,Mirage,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e753c1472d54399fc5af75,Palmiera ,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e755742e5a42ea87408d11,Palmiera 3,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e758b92e5a42ea87408e81,LAVITA,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e75b86472d54399fc5b0f9,Address Villas Tierra,Emaar Properties,,,725638879,3580,The Oasis - Address Villas - Tierra,486,Me'Aisem Second,,488,80.8,True,True,candidate,0.75,,True
+68e75e39472d54399fc5b1ad,Palace Villas Ostra,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e765f8472d54399fc5b53c,Farm Grove,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e768b098dbe68bbabe81e8,Elora,Emaar Properties,,,984677662,4583,Elvora by Zoya,467,Wadi Al Safa 5,Dubai Land Residence Complex,0,90.9,True,False,candidate,0.75,4276:LIORA:0.6;4088:ELMORA:0.5;2754:ELARA:0.45,True
+68e76b54472d54399fc5b604,Farm Gardens,Emaar Properties,,,694810299,3454,Alma Gardens,464,Wadi Al Safa 2,Liwan1,76,83.3,False,False,candidate,0.45,,True
+68e76dd898dbe68bbabe82a8,Orania,Emaar Properties,,,581613637,2941,Oria,447,Al Khairan First,Dubai Creek Harbour,19,80.0,False,True,candidate,0.6,,True
+68e76e742e5a42ea874091e7,Rosehill,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,773994722,3834,Rosehill,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,531,100.0,True,True,matched,0.99,,False
+68e76f5e38f1d5ef0f2122a7,Hillsedge ,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,684952760,3411,Hillsedge,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,331,100.0,True,True,matched,0.99,,False
+68e7736a21146b5e74101db4,Nara,Emaar Properties,,,644034128,3220,Enara By Omniyat,526,Business Bay,Business Bay,29,88.9,False,False,candidate,0.5,,True
+68e77dde21146b5e74101e8b,Vida Residences Club Point,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,661381095,3309,Vida Residences Club Point,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,129,100.0,True,True,matched,0.99,,False
+68e77e0c98dbe68bbabe86a3,Golf Hillside,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,647937547,3237,Golf Hillside,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,73,100.0,True,True,matched,0.99,4117:Golf Hills:0.65;4119:Golf Hills 2:0.65,False
+68e7aa2d21146b5e74106c6f,Ocean Star,Emaar Properties,,,598116758,3010,Ocean Star,333,Madinat Dubai Almelaheyah,Mina Rashid,18,100.0,False,True,matched,0.9,,False
+68e7c0b0140a9732d8810c71,Sunridge,Emaar Properties,,,508560266,2678,Sunridge,333,Madinat Dubai Almelaheyah,Mina Rashid,10,100.0,False,True,matched,0.99,,False
+68e7c106e23e9d38e5eca1eb,Address Residences Dubai Hills Estate,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,646161209,3228,Address Residences l Dubai Hills Estate,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,52,97.4,True,True,matched,0.99,2795:Vida Residences Dubai Hills Estate:0.7,False
+68e7c6c4e23e9d38e5eca30f,Parkland,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,624884504,3139,Parkland,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,33,100.0,True,True,matched,0.99,,False
+68e7d1e8e23e9d38e5eca5ff,Seascape,Emaar Properties,,,457773807,2513,Seascape,333,Madinat Dubai Almelaheyah,Mina Rashid,64,100.0,False,True,matched,0.99,,False
+68e811ec8f63de0b6c5ec1a3,Seagate,Emaar Properties,,,251577410,2163,Seagate,333,Madinat Dubai Almelaheyah,Mina Rashid,50,100.0,False,True,matched,0.99,,False
+68e8a8bc8f63de0b6c5ec8ae,Velora,Emaar Properties,,,984677662,4583,Elvora by Zoya,467,Wadi Al Safa 5,Dubai Land Residence Complex,0,83.3,True,False,candidate,0.65,3392:VELOR:0.55;4088:ELMORA:0.4;2653:VELA by OMNIYAT:0.35,True
+68e8ac388f63de0b6c5eca44,Venera,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e8b09b8f63de0b6c5ecbd5,Velora 2,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e8b73be23e9d38e5ecc66c,Kaia,Emaar Properties,,,896036296,4418,Kaia,432,Palm Deira,Palm Deira,16,100.0,True,False,matched,0.95,,False
+68e8ba1a8f63de0b6c5ecd55,Elea,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e8bd3f8f63de0b6c5ecece,Elva,Emaar Properties,,,465977370,2536,Elvira,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,185,80.0,True,True,candidate,0.7,4583:Elvora by Zoya:0.65,True
+68e8bfbbe23e9d38e5ecc7d2,Rivera,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e8c30ce23e9d38e5ecc8f9,Vindera,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68e93950140a9732d8813746,Club Place,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,638225365,3197,Club Place,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,117,100.0,True,True,matched,0.99,,False
+68e94033e23e9d38e5eccefa,Palace residences ,Emaar Properties,6acc4ec9f1c21095bd353dd2,Al Quoz,353179911,2240,Palace Beach Residence,330,Marsa Dubai,Dubai Harbour,132,82.1,False,True,candidate,0.6,2887:Opulent Residences:0.6;2562:Palace Residences - North:0.55;288:PLAZA RESIDENCES:0.4,True
+68e947b8140a9732d8813821,Park Lane,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,536775740,2775,Park Lane,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,46,100.0,True,True,matched,0.99,2940:PARK LANE BY HEILBRONN:0.65;3291:PARK LANE 2 BY HEILBRONN:0.5;4362:Park Lane III by Heilbronn Properties Development:0.4,False
+68ec0220140a9732d8817bfd,Avonlea,Emaar Properties,6acc4ec9f1c21095bd353dfb,Madinat Dubai Al Melaheyah,553462585,2838,Avonlea,333,Madinat Dubai Almelaheyah,Mina Rashid,15,100.0,True,True,matched,0.99,,False
+68ec67f7140a9732d88192c3,Vida Residences,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,833769902,4168,VIVIDA Residences,462,Madinat Al Mataar,Dubai South Residential District,4,93.8,False,False,candidate,0.55,3294:Viera Residences:0.5;3673:Vio Residences:0.5;3736:VOXA RESIDENCES:0.45,True
+68ec6a25140a9732d88194eb,Parkside Hills,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,527545135,2741,Parkside Hills,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,25,100.0,True,True,matched,0.99,2428:Hills Park:0.75,False
+68ec6dcce23e9d38e5ed1683,Club Drive,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,535704824,2769,Club Drive,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,60,100.0,True,True,matched,0.99,,False
+68ec70c78f63de0b6c5f32b0,Greenside Residence,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,514052834,2705,Greenside Residence,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,88,100.0,True,True,matched,0.99,848:RED RESIDENCE:0.4;16:LAKESIDE RESIDENCE:0.4;4012:Repose Residence:0.4,False
+68ec96a4140a9732d8819cdf,Fairway Villas II,Emaar Properties,,,459645904,2519,Fairway Villas,462,Madinat Al Mataar,Dubai World Central,15,90.3,False,True,candidate,0.75,2604:Fairway Villas 2:0.6;2963:Fairway Villas 3:0.55,True
+68ec9857140a9732d8819dcf,Fairway Villas,Emaar Properties,,,459645904,2519,Fairway Villas,462,Madinat Al Mataar,Dubai World Central,15,100.0,False,True,matched,0.95,2604:Fairway Villas 2:0.75;2963:Fairway Villas 3:0.75;1751:FAIRWAY VISTAS:0.7,False
+68ec9ac28f63de0b6c5f3fd0,Expo Golf Villas 6,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68ecb325e23e9d38e5ed2bcf,Fairway Villas III,Emaar Properties,,,587375604,2963,Fairway Villas 3,462,Madinat Al Mataar,Dubai World Central,6,82.4,False,True,candidate,0.6,2519:Fairway Villas:0.55;2604:Fairway Villas 2:0.55,True
+68ecb5cbe23e9d38e5ed2daf,Greenway,Emaar Properties,,,602679364,3032,Greenway,462,Madinat Al Mataar,Dubai World Central,7,100.0,False,True,matched,0.95,3121:Greenway 2:0.75,False
+68ecbb868f63de0b6c5f572f,Greenway 2,Emaar Properties,,,619898006,3121,Greenway 2,462,Madinat Al Mataar,Dubai World Central,51,100.0,False,True,matched,0.99,3032:Greenway:0.7,False
+68ecbee0140a9732d881b369,Golf Lane,Emaar Properties,,,618018123,3111,Golf Lane,462,Madinat Al Mataar,Dubai World Central,28,100.0,False,True,matched,0.9,2016:Golf Place:0.7,False
+68ecc3a5e23e9d38e5ed39b9,Golf Point,Emaar Properties,,,642818708,3215,Golf Point,462,Madinat Al Mataar,Dubai World Central,82,100.0,False,True,matched,0.99,,False
+68edc4cdb88cd125f1f93b56,Greenridge,Emaar Properties,,,656156978,3283,Greenridge,462,Madinat Al Mataar,Dubai World Central,37,100.0,False,True,matched,0.99,,False
+68edd135e1fb0478c150f1df,Greenspoint,Emaar Properties,,,710528682,3514,Greenspoint,462,Madinat Al Mataar,Dubai World Central,197,100.0,False,True,matched,0.99,3558:Greenspoint 2:0.8,False
+68ede1ce23a056bc5157a9d9,The St. Regis Residences,Emaar Properties,6acc4ec9f1c21095bd353d9c,Business Bay,978773496,4570,The St. Regis Residences,432,Palm Deira,Palm Deira,0,100.0,False,False,matched,0.9,,False
+68ee2916e1fb0478c1511c98,Greenspoint 2,Emaar Properties,,,720585350,3558,Greenspoint 2,462,Madinat Al Mataar,Dubai World Central,245,100.0,False,True,matched,0.99,3514:Greenspoint:0.8,False
+68ee2e27b88cd125f1f97245,Golf Meadow,Emaar Properties,,,725528588,3579,Golf Meadow,462,Madinat Al Mataar,Dubai World Central,183,100.0,False,True,matched,0.99,,False
+68ee3292b88cd125f1f9732a,Golf Verge,Emaar Properties,,,725504681,3578,Golf Verge,462,Madinat Al Mataar,Dubai World Central,177,100.0,False,True,matched,0.99,,False
+68ef6b8d53bdf933fc0d2cda,Address Residences Zabeel,Emaar Properties,,,583695609,2957,Address Residences Zabeel,331,Zaabeel First,,175,100.0,False,False,matched,0.85,,False
+68ef86bdd6b8c637b1dc2153,Terra Heights,Emaar Properties,6acc4ec9f1c21095bd353dfa,Madinat Al Mataar,678761680,3381,Terra Heights,462,Madinat Al Mataar,EXPO CITY,1018,100.0,True,False,matched,0.99,,False
+68ef8ba9179c25811313a0d5,Golf heights,Emaar Properties,6acc4ec9f1c21095bd353ddc,Emirates Hills,443333899,2469,Golf Heights,351,Al Thanyah Third,The Greens,101,100.0,False,True,matched,0.99,2746:Golf Vista Heights:0.45;712:EAGLE HEIGHTS:0.4,False
+68ef9033d6b8c637b1dc23a5,Marina Shores,Emaar Properties,6acc4ec9f1c21095bd353d97,Dubai Marina,426234647,2425,MARINA SHORES,330,Marsa Dubai,Dubai Marina,89,100.0,True,True,matched,0.99,,False
+68ef9857179c25811313ac4b,Seapoint,Emaar Properties,,,87519775,2633,SEAPOINT,330,Marsa Dubai,Dubai Harbour,134,100.0,False,True,matched,0.95,,False
+68efa10f53bdf933fc0d5f90,Beachgate By Address,Emaar Properties,6acc4ec9f1c21095bd353d97,Dubai Marina,426965768,2430,Beachgate by Address,330,Marsa Dubai,Dubai Harbour,37,100.0,True,True,matched,0.99,,False
+68f093e053bdf933fc0d6e2b,Address Residences The Bay ,Emaar Properties,,,592949396,2987,The Alba Residences by Omniyat,410,Palm Jumeirah,Palm Jumeirah,50,80.0,True,False,candidate,0.6,,True
+68f0a2efd6b8c637b1dc5135,Palace Beach Residences,Emaar Properties,,,353179911,2240,Palace Beach Residence,330,Marsa Dubai,Dubai Harbour,132,97.8,False,True,matched,0.95,2562:Palace Residences - North:0.65;3147:Palace Residences Creek Blue:0.6;3410:Esme' Beach Residences:0.6,False
+68d14154ab1900b3afa21603,Brabus Island,Reportage Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68d7d43a9bab7b69d0ebc345,R Hills,Reportage Properties,,,426609325,2428,Hills Park,482,Hadaeq Sheikh Mohammed Bin Rashid,Dubai Hills Estate,102,82.4,True,False,candidate,0.6,4236:ZYRA HILLS:0.4,True
+68d900da1cb145447320cbf3,Taormina Village,Reportage Properties,6acc4ec9f1c21095bd353dca,Wadi Al Safa 3,617810687,3108,Taormina Village 1,465,Wadi Al Safa 3,,286,94.1,True,True,matched,0.95,4121:Taormina Village 2:0.8,False
+68d9976a1cb145447320d312,Verdana X,Reportage Properties,6acc4ec9f1c21095bd353db9,Dubai Investment Park (DIP),416468963,2394,Verdana (Phase 1),458,Dubai Investment Park First,Dubai Investment Park First,33,87.5,True,True,candidate,0.75,2413:Verdana(Phase 2):0.7,True
+68efdd1d179c25811313b085,Diamondz,Danube Properties,,,600177360,3017,Diamondz By Danube,350,Al Thanyah Fifth,DMCC Master Community,594,100.0,False,True,matched,0.9,,False
+68efe9b6d6b8c637b1dc2fa1,Fashionz,Danube Properties,6acc4ec9f1c21095bd353df8,Jumeirah Village Triangle,88842153,2640,Fashionz 1 By Danube,442,Al Barsha South Fifth,Jumeirah Village Triangle,148,88.9,True,True,matched,0.85,,False
+68efeaa253bdf933fc0d6473,Elitz 2,Danube Properties,,,510870785,2693,Elitz 2 By Danube,441,Al Barsha South Fourth,Jumeirah Village Circle,86,100.0,False,True,matched,0.9,2533:Elitz By Danube:0.65;2722:Elitz 3 By Danube:0.6,False
+68f09979d6b8c637b1dc4c11,Timez,Danube Properties,6acc4ec9f1c21095bd353ddf,International City,720997417,3559,Timez By Danube,484,Nadd Hessa,Silicon Oasis,1153,100.0,False,True,matched,0.95,,False
+68f0a1da179c25811313d1ad,Bayz 102,Danube Properties,6acc4ec9f1c21095bd353d9c,Business Bay,620797750,3125,Bayz 102 By Danube,526,Business Bay,,724,100.0,True,True,matched,0.99,2927:Bayz 101 By Danube:0.7,False
+68f0a8d1179c25811313d3c2,Sparklz,Danube Properties,6acc4ec9f1c21095bd353da2,Jebel Ali,733361792,3611,SPARKLZ by Danube,445,Jabal Ali First,Al Furjan,343,100.0,False,True,matched,0.95,,False
+69a7372f8f1b9c3ecbcc052b,Serenz,Danube Properties,6acc4ec9f1c21095bd353d9e,Jumeirah Village Circle,873361861,4338,Serenz by Danube,441,Al Barsha South Fourth,Jumeirah Village Circle,784,100.0,False,True,matched,0.95,,False
+69c22de3c2a3c4b952f81488,Greenz by Danube,Danube Properties,6acc4ec9f1c21095bd353e05,warsan,898625143,4430,Greenz By Danube,492,Al Rowaiyah First,,255,100.0,False,True,matched,0.95,4338:Serenz by Danube:0.65;2395:GEMZ by Danube:0.55,False
+68e0a6af3576106a5811f099,One River Point,Ellington Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,577950744,2929,ONE RIVER POINT,526,Business Bay,Business Bay,167,100.0,True,False,matched,0.99,,False
+68e0cceecda13371327c6f64,The Hillgate,Ellington Properties,6acc4ec9f1c21095bd353ddf,International City,728721254,3594,THE HILLGATE,484,Nadd Hessa,Silicon Oasis,335,100.0,False,True,matched,0.99,,False
+68f0fff6d6b8c637b1dc6cf2,Jewel,Azizi Developments,,,,,,,,,0,,,,unmatched,0.0,,True
+68f12cb8179c25811313fbc0,JVC Ruby,Azizi Developments,,,,,,,,,0,,,,unmatched,0.0,,True
+68f2215f53bdf933fc0e33f3,Jebel Ali-Arian,Azizi Developments,,,,,,,,,0,,,,unmatched,0.0,,True
+68fb9300db5fdfa9b5c40c8c,Binghatti Aquarise,Binghatti Developers,6acc4ec9f1c21095bd353d9b,Downtown Dubai,726316698,3585,Binghatti Aquarise,526,Business Bay,Business Bay,1407,100.0,True,True,matched,0.99,2862:Binghatti Azure:0.55,False
+68ff213774b6eb3c460bd7dc,Binghatti Pinnacle,Binghatti Developers,,,650635866,3256,Binghatti Pinnacle,334,Al Jadaf,Dubai Health Care City Phase 2,163,100.0,False,True,matched,0.99,4102:Binghatti Vintage:0.7;3819:Binghatti Circle:0.55,False
+68ff255980349d58b065343a,Binghatti Skyblade,Binghatti Developers,6acc4ec9f1c21095bd353d9b,Downtown Dubai,751875646,3725,Binghatti Skyblade,390,Burj Khalifa,DownTown Dubai,575,100.0,True,True,matched,0.99,3504:Binghatti Skyhall:0.8;3349:Binghatti Skyrise:0.75;4399:Binghatti Skyflame 2:0.65,False
+68ff298f74b6eb3c460bd8df,Binghatti Flare,Binghatti Developers,,,795170983,4006,Binghatti Flare 01,442,Al Barsha South Fifth,Jumeirah Village Triangle,807,90.9,False,True,matched,0.8,4008:Binghatti Flare 02:0.8;4393:Binghatti Skyflame 1:0.8;4399:Binghatti Skyflame 2:0.8,True
+68ff2b0174b6eb3c460bdab1,Binghatti Hillside,Binghatti Developers,,,703588029,3481,Binghatti Hillside,414,Al Barshaa South Second,Dubai Science Park,381,100.0,False,True,matched,0.99,3053:Binghatti Hills:0.7;3411:Hillsedge:0.65;4105:Binghatti Hillcrest:0.65,False
+68ff32f9db5fdfa9b5c44734,Binghatti Moonlight,Binghatti Developers,,,751110274,3722,Binghatti Moonlight,334,Al Jadaf,Jaddaf Waterfront,267,100.0,False,True,matched,0.99,3397:Binghatti Twilight:0.65,False
+68ff37cab2ac286c73c1ede0,Binghatti Circle,Binghatti Developers,,,770616064,3819,Binghatti Circle,441,Al Barsha South Fourth,Jumeirah Village Circle,815,100.0,False,True,matched,0.95,2478:Binghatti Corner:0.6;2361:Binghatti Creek:0.55;2473:Binghatti Crest:0.55,False
+6901f354cc85000fc59ad452,Saas Hills,SAAS Properties,,,644771851,3225,SAAS Hills,414,Al Barshaa South Second,Dubai Science Park,482,100.0,False,True,matched,0.99,2154:SAMANA HILLS:0.35,False
+690ed537be6fbdc617927045,Gharbi I Residences,Rabdan Developers,6acc4ec9f1c21095bd353db1,Al Barsha,593503945,2989,Gharbi I Residences,409,Al Barshaa South Third,Arjan,92,100.0,True,True,matched,0.99,3258:GHARBI II RESIDENCES:0.95;2981:HATIMI RESIDENCES BY FAKHRUDDIN:0.45;3746:Orbit Residences by Jewel 2:0.45,True
+690ede292344c2142cfe6cba,Gharbi II Residences,Rabdan Developers,,,651310406,3258,GHARBI II RESIDENCES,441,Al Barsha South Fourth,Jumeirah Village Circle,227,100.0,False,True,matched,0.99,2989:Gharbi I Residences:0.95;2981:HATIMI RESIDENCES BY FAKHRUDDIN:0.65,True
+690ee2a3be6fbdc6179277b9,Nas 3 ,Rabdan Developers,6acc4ec9f1c21095bd353db1,Al Barsha,,,,,,,0,,,,unmatched,0.0,,True
+690f2b0f76ced8c0bae98146,Rabdan Gates,Rabdan Developers,,,726956050,3587,Rabdan Gates,465,Wadi Al Safa 3,Majan,435,100.0,True,True,matched,0.99,4314:Rabdan Gardens:0.6,False
+69b9a940071c10d554d8884c,Rabdan Gardens,Rabdan Developers,6acc4ec9f1c21095bd353dae,Al Satwa,864381115,4314,Rabdan Gardens,266,Al Satwa,Jumeirah Garden City,83,100.0,True,True,matched,0.99,3587:Rabdan Gates:0.6,False
+690f3f792344c2142cfe7713,Marquis One ,Marquis Developments,6acc4ec9f1c21095bd353db1,Al Barsha,746467108,3702,Marquis One,409,Al Barshaa South Third,Arjan,401,100.0,True,True,matched,0.99,,False
+6910a2a576ced8c0bae996b9,Antalya by Karma,Karma Developers,6acc4ec9f1c21095bd353d98,Dubai Sports City,760398888,3775,Antalya By Karma,435,Al Hebiah Fourth,Dubai Sports City,111,100.0,True,True,matched,0.99,,False
+691177ab2344c2142cfe8e98,Milos,Karma Developers,,,623759429,3132,Milos By Karma,467,Wadi Al Safa 5,Dubai Land Residence Complex,146,100.0,True,True,matched,0.99,,False
+69117f0abe6fbdc6179291ab,Olivia Residences ,Karma Developers,6acc4ec9f1c21095bd353db9,Dubai Investment Park (DIP),533336479,2752,Olivia Residences,458,Dubai Investment Park First,Dubai Investment Park First,35,100.0,True,True,matched,0.99,3519:Olaia Residences:0.6;3687:Livia Residence:0.55;3635:Elevia Residences:0.55,False
+6911e0f176ced8c0bae9b228,Trinity,Karma Developers,6acc4ec9f1c21095bd353db1,Al Barsha,578847982,2933,Trinity By Karma,409,Al Barshaa South Third,Arjan,57,100.0,True,True,matched,0.99,,False
+6912eda2be6fbdc61792ae1d,Floarea Skies,Mashriq Elite Developers,,,749058040,3717,Floarea Skies,441,Al Barsha South Fourth,Jumeirah Village Circle,168,100.0,False,True,matched,0.99,3603:FLOAREA OASIS:0.8,False
+6912f64abe6fbdc61792b3b0,Floarea Oasis,Mashriq Elite Developers,6acc4ec9f1c21095bd353dac,Dubai Land Residence Complex,731227382,3603,FLOAREA OASIS,467,Wadi Al Safa 5,Dubai Land Residence Complex,228,100.0,True,True,matched,0.99,3717:Floarea Skies:0.65,False
+691c1a34be6fbdc61793500b, PG Maison,Pure Gold Living,6acc4ec9f1c21095bd353da2,Jebel Ali,627067255,3151,PG Maison,445,Jabal Ali First,Al Furjan,82,100.0,False,False,matched,0.9,,False
+691ec3e32344c2142cff4e73,Al Wasl Gate,Pantheon Development,,,,,,,,,0,,,,unmatched,0.0,,True
+691ed2ebbe6fbdc617936236,Celia homes,ABOU EID,6acc4ec9f1c21095bd353dbe,Nad Al Sheba,833835377,4170,CELIA HOMES,467,Wadi Al Safa 5,Dubai Land Residence Complex,106,100.0,False,True,matched,0.99,,False
+6927130a6d8b36b47b032cf6,Trussardi Residences,MIRA Developments,,,571859292,2900,Trussardi Residences,445,Jabal Ali First,Al Furjan,41,100.0,False,True,matched,0.99,3556:Trussardi Residences 2:0.9,True
+69271343e615dd77ad62972c,Trussardi Residences 2,MIRA Developments,,,719401241,3556,Trussardi Residences 2,445,Jabal Ali First,Discovery Gardens,118,100.0,False,True,matched,0.95,2900:Trussardi Residences:0.95,True
+69b0562e7311428df49194a6,Vincitore Wellness Estate,Vincitore Real Estate,6acc4ec9f1c21095bd353dca,Wadi Al Safa 3,827581133,4148,Vincitore Wellness Estate,465,Wadi Al Safa 3,Majan,181,100.0,True,True,matched,0.99,,False
+69a7e46a0e99d46cd75d3edb,Verde by Vision,Vision Developments,6acc4ec9f1c21095bd353d98,Dubai Sports City,819433518,4124,VERDE BY VISION,435,Al Hebiah Fourth,Dubai Sports City,236,100.0,True,True,matched,0.99,2583:Verde by Sobha:0.7;3612:Reem by vision:0.65;3188:Verdes by Haven 1:0.55,False
+69b033ae8f1b9c3ecbccd8fe,Bayview Boulevard,AB Developers,6acc4ec9f1c21095bd353dd9,Dubai Islands,650040356,3251,Bayview Boulevard,432,Palm Deira,Palm Deira,24,100.0,True,True,matched,0.99,,False
+69d7415cd0c89171a4a7f748,AB Hills,AB Developers,6acc4ec9f1c21095bd353d9c,Business Bay,,,,,,,0,,,,unmatched,0.0,,True
+69f3bcac50d360c8aa2fd552,AB Cleo,AB Developers,,,,,,,,,0,,,,unmatched,0.0,,True
+69b9a5c779b0a0f7638003c1,Muraba Veil,Muraba Properties,6acc4ec9f1c21095bd353dbc,Al Wasl,616732846,3106,Muraba Veil,364,Al Wasl,Dubai Water Canal,40,100.0,True,True,matched,0.99,,False
+69df3583a85f45bbdc2a131f,LIV Oceanside,LIV Developers,6acc4ec9f1c21095bd353d9c,Business Bay,839941157,4191,LIV OCEANSIDE,432,Palm Deira,Palm Deira,110,100.0,False,False,matched,0.9,,False
+69e9a58787451abd74f6a247,Treppan Tower,Fakhruddin Properties,6acc4ec9f1c21095bd353db1,Al Barsha,670949046,3348,TREPPAN TOWER,442,Al Barsha South Fifth,Jumeirah Village Triangle,151,100.0,False,True,matched,0.99,,False
+69edb37387451abd74fa2e03,Coastal Haven,Prestige One Developments,6acc4ec9f1c21095bd353dd9,Dubai Islands,716081457,3544,Coastal Haven by Prestige Harbour Real Estate Development,432,Palm Deira,Palm Deira,65,100.0,True,True,matched,0.99,,False
+6a06fbc2d9612031aab8cc4d,Samana Greenfield,SAMANA Developers,6acc4ec9f1c21095bd353ddf,International City,830791631,4159,Greenfield by Samana Developers,483,Warsan Fourth,International City Phase 3,301,100.0,False,True,matched,0.95,4462:Greenfield 2 by Samana Developers:0.8;2032:Samana Green:0.55,False
+69e394ba87451abd74eb5aa7,Fay Alreeman II,Aldar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+67f3d3c20e6fc32a037b1ce9,Damac Bay 2 by Cavalli,DAMAC Properties,,,499507686,2644,DAMAC BAY 2,330,Marsa Dubai,Dubai Harbour,122,100.0,False,True,matched,0.9,2559:DAMAC BAY:0.8,True
+69994ef0a16d88d8020dc9a4,The Brooks,SOBHA Realty,,,,,,,,,0,,,,unmatched,0.0,,True
+69b9bd6968a36ddb1848038c,The Greens,SOBHA Realty,,,460001228,2525,THE REGENT,507,Al Yelayiss 2,TOWN SQUARE,115,80.0,False,False,candidate,0.4,,True
+69ba75d768a36ddb18481616,The Pinnacle,SOBHA Realty,6acc4ec9f1c21095bd353da2,Jebel Ali,,,,,,,0,,,,unmatched,0.0,,True
+69b018248f1b9c3ecbccc7c9,Reportage Hills,Reportage Properties,,,699001247,3465,Reportage Hills,451,Al Hebiah Fifth,,421,100.0,True,True,matched,0.99,,False
+693142e639aea7d320d17c50,Shahrukhz by Danube,Danube Properties,,,833248114,4166,Shahrukhz by Danube,307,Al Safouh First,Sufouh Gardens,585,100.0,False,True,matched,0.99,3611:SPARKLZ by Danube:0.65,False
+6a0f1c8ad9612031aabcef09,Belgravia Gardens,Ellington Properties,6acc4ec9f1c21095bd353df1,City of Arabia,710324711,3512,BELGRAVIA GARDENS,464,Wadi Al Safa 2,Falcon City,711,100.0,False,True,matched,0.99,3432:Celia gardens:0.35,False
+6a1024e72a04cf644f150a1a,The Highgrove,Ellington Properties,6acc4ec9f1c21095bd353dbe,Nad Al Sheba,801710051,4037,THE HIGHGROVE,405,Bukadra,,236,100.0,False,True,matched,0.99,2512:THE GROVE BY IMAN:0.35,False
+6a10638bd9612031aabe231c,Riverton House,Ellington Properties,6acc4ec9f1c21095bd353dbe,Nad Al Sheba,800949600,4036,RIVERTON HOUSE,405,Bukadra,,84,100.0,False,False,matched,0.9,,False
+6a15aad7b092398112370fe2,Ocean House,Ellington Properties,6acc4ec9f1c21095bd353db4,Palm Jumeirah,510549918,2691,OCEAN HOUSE,410,Palm Jumeirah,Palm Jumeirah,16,100.0,True,False,matched,0.99,,False
+6a16617ab09239811237524e,Playa Del Sol,Ellington Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+6a168f1c893fce02e8696bd1,Portside Square,Ellington Properties,6acc4ec9f1c21095bd353da9,Bur Dubai,842895827,4213,PORTSIDE SQUARE,333,Madinat Dubai Almelaheyah,Mina Rashid,236,100.0,False,True,matched,0.99,,False
+6a16d48d856c0f803ca3eac0,The Meriva Collection,Ellington Properties,6acc4ec9f1c21095bd353dd9,Dubai Islands,875824645,4346,THE MERIVA COLLECTION,432,Palm Deira,Palm Deira,529,100.0,True,False,matched,0.99,3282:The Collection by NASER:0.35,False
+6a1709f4856c0f803ca3f58a,Eltiera Views ,Ellington Properties,,,818262481,4116,ELTIERA VIEWS,350,Al Thanyah Fifth,Jumeirah Islands,658,100.0,False,True,matched,0.99,,False
+6a1924ae25687b0d288621e9,Mercer House,Ellington Properties,,,594382651,2990,MERCER HOUSE,350,Al Thanyah Fifth,DMCC Master Community,196,100.0,False,False,matched,0.9,,False
+68fb587874b6eb3c460b92c3,Binghatti Twilight,Binghatti Developers,6acc4ec9f1c21095bd353dbf,Al Jaddaf,682488098,3397,Binghatti Twilight,334,Al Jadaf,Jaddaf Waterfront,256,100.0,True,True,matched,0.99,3722:Binghatti Moonlight:0.8;3195:Binghatti Starlight:0.75;2415:Binghatti Heights:0.6,False
+68fba9c874b6eb3c460b96ca,Binghatti Skyrise,Binghatti Developers,6acc4ec9f1c21095bd353d9b,Downtown Dubai,670966632,3349,Binghatti Skyrise,526,Business Bay,Business Bay,2782,100.0,True,True,matched,0.99,3725:Binghatti Skyblade:0.75;2326:Binghatti Rose:0.55;1933:BINGHATTI STARS:0.55,False
+68fc98a8db5fdfa9b5c41eb2,Binghatti Hillviews,Binghatti Developers,6acc4ec9f1c21095bd353dcc,Al Barsha South Second,664691294,3321,Binghatti Hillviews,414,Al Barshaa South Second,Dubai Science Park,1582,100.0,True,True,matched,0.99,3053:Binghatti Hills:0.85;3481:Binghatti Hillside:0.8;1689:BINGHATTI VIEWS:0.7,False
+68fcb1a5db5fdfa9b5c421f2,Binghatti Ghost,Binghatti Developers,6acc4ec9f1c21095bd353dbf,Al Jaddaf,636385355,3192,Binghatti Ghost,334,Al Jadaf,Dubai Health Care City Phase 2,522,100.0,True,True,matched,0.99,3314:Binghatti Grove:0.65;2670:Binghatti House:0.55;2232:Binghatti Gate:0.55,False
+68fcd6ea74b6eb3c460bafa3,One By Binghatti,Binghatti Developers,6acc4ec9f1c21095bd353d9b,Downtown Dubai,617282507,3107,One by Binghatti,526,Business Bay,Business Bay,417,100.0,True,True,matched,0.99,3533:Binghatti Ruby:0.65;3023:Dawn by Binghatti:0.6;2478:Binghatti Corner:0.6,False
+68ff17d780349d58b06531c1,Binghatti Skyhall,Binghatti Developers,6acc4ec9f1c21095bd353d9c,Business Bay,708519641,3504,Binghatti Skyhall,526,Business Bay,Business Bay,662,100.0,True,True,matched,0.99,3725:Binghatti Skyblade:0.65;4483:Binghatti Starfall:0.6;3053:Binghatti Hills:0.55,False
+68ff7ac93caf02f39708bbea,Binghatti Haven,Binghatti Developers,6acc4ec9f1c21095bd353d98,Dubai Sports City,690522403,3442,Binghatti Haven,435,Al Hebiah Fourth,Dubai Sports City,490,100.0,True,True,matched,0.99,2873:Haven By Aldar 1:0.75;2874:Haven By Aldar 2:0.7;2875:Haven By Aldar 3:0.65,False
+68ff7adbb2ac286c73c1fe25, Binghatti Starlight,Binghatti Developers,,,637562677,3195,Binghatti Starlight,334,Al Jadaf,Dubai Health Care City Phase 2,489,100.0,False,True,matched,0.99,3397:Binghatti Twilight:0.65;1933:BINGHATTI STARS:0.6;4483:Binghatti Starfall:0.6,False
+68ff867fa684ae92aa5e35c3,Binghatti Hills,Binghatti Developers,,,606552666,3053,Binghatti Hills,414,Al Barshaa South Second,Dubai Science Park,822,100.0,False,True,matched,0.95,3321:Binghatti Hillviews:0.8;3481:Binghatti Hillside:0.75;4105:Binghatti Hillcrest:0.75,False
+68ff8dc7cc85000fc59a2a57,Binghatti Elite,Binghatti Developers,,,670015037,3341,Binghatti Elite,485,Me'Aisem First,International Media Production Zone,1804,100.0,False,True,matched,0.99,4102:Binghatti Vintage:0.8;4370:Binghatti Spectre:0.6;4303:Binghatti Etherea:0.6,False
+68ffb413cc85000fc59a2c62,Binghatti Grove,Binghatti Developers,,,662135362,3314,Binghatti Grove,441,Al Barsha South Fourth,Jumeirah Village Circle,297,100.0,False,True,matched,0.99,2850:Grove:0.7;2326:Binghatti Rose:0.7;2961:Binghatti Royale:0.65,False
+69005f4ecc85000fc59a2d47,Binghatti Ruby,Binghatti Developers,,,713035396,3533,Binghatti Ruby,441,Al Barsha South Fourth,Jumeirah Village Circle,609,100.0,False,True,matched,0.99,3264:Binghatti Ivory:0.65;3107:One by Binghatti:0.65;2961:Binghatti Royale:0.6,False
+69007df6cc85000fc59a3c18,Binghatti Amberhall,Binghatti Developers,,,718489977,3552,Binghatti Amberhall,441,Al Barsha South Fourth,Jumeirah Village Circle,697,100.0,False,True,matched,0.99,2673:Binghatti Amber:0.75,False
+690080d5cc85000fc59a3d4e,Binghatti Apex,Binghatti Developers,,,609905403,3066,Binghatti Apex,441,Al Barsha South Fourth,Jumeirah Village Circle,448,100.0,False,True,matched,0.99,2673:Binghatti Amber:0.6;2862:Binghatti Azure:0.6;2185:Binghatti Avenue:0.6,False
+690088accc85000fc59a3f88,Mercedes-Benz Places | Binghatti City,Binghatti Developers,6acc4ec9f1c21095bd353d9b,Downtown Dubai,471508751,2545,Mercedes-Benz Places | Binghatti,390,Burj Khalifa,DownTown Dubai,59,92.3,True,True,matched,0.9,,False
+690088decc85000fc59a407d,Burj Binghatti Jacob & Co Residences,Binghatti Developers,6acc4ec9f1c21095bd353d9b,Downtown Dubai,446599737,2480,Burj Binghatti Jacob & Co. Residences,526,Business Bay,Business Bay,80,100.0,True,True,matched,0.99,,False
+69e8f660a85f45bbdc398463,Binghatti SkyTerraces,Binghatti Developers,6acc4ec9f1c21095bd353dce,Al Hebiah First,868313548,4327,Binghatti Skyterraces,444,Al Hebiah First,Motor City,1178,100.0,True,True,matched,0.99,,False
+69b9b6d9071c10d554d88971,Rabdan Square,Rabdan Developers,6acc4ec9f1c21095bd353dbe,Nad Al Sheba,893220386,4401,Rabdan Square,335,Nad Al Shiba First,Meydan Racecourse Community,4,100.0,False,True,matched,0.9,2424:AG SQUARE:0.4;2736:Sabah Square:0.35,False
+69d7c0210afc6a930dbb8a34,Horizon,Marquis Developments,,,,,,,,,0,,,,unmatched,0.0,,True
+6a0170c72a04cf644f0e446c,Floarea Breeze,Mashriq Elite Developers,6acc4ec9f1c21095bd353dd9,Dubai Islands,807590058,4061,Floarea Breeze,432,Palm Deira,Palm Deira,25,100.0,True,True,matched,0.99,,False
+691c1feabe6fbdc6179357a4,Condor Golf Links 18,Condor Developers,6acc4ec9f1c21095bd353d98,Dubai Sports City,672517719,3350,CONDOR GOLF LINKS 18,435,Al Hebiah Fourth,Dubai Sports City,272,100.0,True,True,matched,0.99,1900:GOLF LINKS:0.35,False
+69a740498f1b9c3ecbcc0880,Sonate Residences,Condor Developers,6acc4ec9f1c21095bd353df8,Jumeirah Village Triangle,576549994,2923,Sonate Residences by Condor,442,Al Barsha South Fifth,Jumeirah Village Triangle,78,100.0,True,True,matched,0.99,3736:VOXA RESIDENCES:0.65;2993:ROSEMONT RESIDENCES:0.6;3513:Sola Residences:0.45,False
+69a6d7277311428df490b73f,VOXA PANTHEON JVT,Pantheon Development,,,,,,,,,0,,,,unmatched,0.0,,True
+69ae86da8f1b9c3ecbccac84,Celia Gardens,ABOU EID,6acc4ec9f1c21095bd353dcb,Al Barari,688763508,3432,Celia gardens,335,Nad Al Shiba First,Nad Al Sheba Gardens,21,100.0,False,True,matched,0.99,3553:Chelsea Gardens:0.45;3454:Alma Gardens:0.45;3512:BELGRAVIA GARDENS:0.35,False
+693665e039aea7d320d19728,The Cape,Al Barari,6acc4ec9f1c21095bd353dcb,Al Barari,852572199,4258,THE CAPE,465,Wadi Al Safa 3,Al Barari,129,100.0,True,False,matched,0.99,4215:The Caden By Prescott:0.45,False
+6937c48739aea7d320d1a858,Casa AHS,AHS Properties,,,727650200,3589,CASA AHS,364,Al Wasl,Dubai Water Canal,14,100.0,False,False,matched,0.9,,False
+6937d536690f4f8308af979c,Casa Canal,AHS Properties,6acc4ec9f1c21095bd353db7,Jumeirah,508593138,2679,CASA CANAL,364,Al Wasl,Dubai Water Canal,11,100.0,False,False,matched,0.85,,False
+6996a824f86abfab63ee116d,Rixos Al Reem Residences,East & West Property Development,,,,,,,,,0,,,,unmatched,0.0,,True
+69c25b24c2a3c4b952f83343,Vincitore Aqua Dimore,Vincitore Real Estate,,,558688710,2855,Vincitore Aqua Dimore,414,Al Barshaa South Second,Dubai Science Park,521,100.0,False,True,matched,0.95,3154:Vincitore Aqua Flora:0.6,False
+69b079bf8f1b9c3ecbcce860,Coral by Vision,Vision Developments,6acc4ec9f1c21095bd353dae,Al Satwa,603796305,3037,Coral by Vision,266,Al Satwa,Jumeirah Garden City,81,100.0,True,True,matched,0.99,3680:Soul by vision:0.65;4601:CORALIS:0.4,False
+69e3e1dba85f45bbdc2f61f2,Aila Homes,ALHAMRA,,,,,,,,,0,,,,unmatched,0.0,,True
+69afc06d0e99d46cd75dca91,Sierra by Iman,Iman Developers,6acc4ec9f1c21095bd353dce,Al Hebiah First,774095888,3835,SIERRA BY IMAN,444,Al Hebiah First,Motor City,552,100.0,True,True,matched,0.99,3076:Serra:0.55,False
+69afcdea8f1b9c3ecbccc321,15 Cascade,Iman Developers,,,712191486,3528,15 CASCADE,444,Al Hebiah First,Motor City,421,100.0,False,True,matched,0.99,,False
+69d67f877723313edc984f00,One Sky Park,Iman Developers,,,633503051,3179,ONE SKY PARK BY IMAN,441,Al Barsha South Fourth,Jumeirah Village Circle,565,100.0,False,True,matched,0.95,1694:PARK ONE:0.35,False
+69b01c777311428df4918337,Knightsbridge Phase 2 By Leos,LEOS Developments,6acc4ec9f1c21095bd353dcb,Al Barari,675851543,3361,Knightsbridge Park,465,Wadi Al Safa 3,Mohammed Bin Rashid AL Maktoum District 11,52,83.9,False,True,candidate,0.65,,True
+69b01fd68f1b9c3ecbcccd1c,Waybridge Gardens 4,LEOS Developments,6acc4ec9f1c21095bd353dac,Dubai Land Residence Complex,629554611,3164,Weybridge Gardens 3,467,Wadi Al Safa 5,Dubai Land Residence Complex,203,89.5,True,True,matched,0.95,2787:Weybridge Gardens:0.95;3007:Weybridge Gardens 2:0.9;4005:Weybridge Gardens 5:0.9,True
+69b026090e99d46cd75dd765,Waybridge Gardens 5,LEOS Developments,,,795130230,4005,Weybridge Gardens 5,467,Wadi Al Safa 5,Dubai Land Residence Complex,137,94.7,True,True,matched,0.95,3164:Weybridge Gardens 3:0.95;2787:Weybridge Gardens:0.95;3007:Weybridge Gardens 2:0.9,True
+69b07d3f0e99d46cd75df48a,Hadley Heights 2,LEOS Developments,6acc4ec9f1c21095bd353d98,Dubai Sports City,800463795,4034,Hadley Heights 2,435,Al Hebiah Fourth,Dubai Sports City,198,100.0,True,True,matched,0.99,2563:Hadley Heights:0.75,False
+69b12e338f1b9c3ecbccf3b7,Mirdad,Union Properties,6acc4ec9f1c21095bd353dfc,Motor City,830734106,4158,Mirdad,444,Al Hebiah First,Motor City,159,100.0,True,True,matched,0.99,,False
+69b9da3868a36ddb18480734,Takaya,Union Properties,6acc4ec9f1c21095bd353dfc,Motor City,618021067,3112,Takaya,444,Al Hebiah First,Motor City,493,100.0,True,True,matched,0.99,2962:Kaya:0.4,False
+69cadc16e918caf47177b03a,Al Habtoor Tower,Al Habtoor Group,6acc4ec9f1c21095bd353d9c,Business Bay,502813887,2656,Al Habtoor Tower,526,Business Bay,,648,100.0,True,True,matched,0.99,,False
+69caf661e918caf47177b11e,THE RESIDENCES,Al Habtoor Group,6acc4ec9f1c21095bd353d97,Dubai Marina,,,,,,,0,,,,unmatched,0.0,,True
+69cc0c0cc2a3c4b952f95abe,Time 3,TIME Properties,,,627661891,3155,Time 3,467,Wadi Al Safa 5,Dubai Land Residence Complex,113,100.0,True,True,matched,0.99,2541:Time 2:0.75;1973:Time 1:0.7,False
+69d605af8242b0896c060ce3,Paradise Hills,Gulf Land Property Developers,,,14325316,1585,Paradise Hills,451,Al Hebiah Fifth,,33,100.0,True,False,matched,0.99,,False
+69d8b6fb2d6d6dd74e638506,Serenity Lakes 2,Gulf Land Property Developers,6acc4ec9f1c21095bd353d9c,Business Bay,14014049,1555,SERENITY LAKES 2,441,Al Barsha South Fourth,Jumeirah Village Circle,6,100.0,False,True,matched,0.95,1554:SERENITY LAKES 5:0.7,False
+69ce1557a82c97ca8820a145,VERDAN1A 4 ,Object-1,,,853803453,4271,VERDANIA 4,467,Wadi Al Safa 5,Dubai Land Residence Complex,8,90.0,True,False,matched,0.85,3543:VERDANIA 1:0.7;3576:VERDANIA 2:0.65;3856:VERDANIA 3:0.65,False
+69cf76d7c2a3c4b952fa2508,ELAR1S Rise,Object-1,,,797572308,4018,ELARIS Rise,442,Al Barsha South Fifth,Jumeirah Village Triangle,78,90.9,False,False,candidate,0.6,,True
+69d0ee266dfadb4badb8130c,Alta View Skyhomes,Object-1,,,776494033,3842,ALTA VIEW SKYHOMES,441,Al Barsha South Fourth,Jumeirah Village Circle,255,100.0,False,False,matched,0.9,,False
+69cfe8ffc2a3c4b952fa27f9,Viani by Meteora,Meteora Developers,,,757449726,3752,Viani by Meteora,464,Wadi Al Safa 2,Liwan1,0,100.0,False,True,matched,0.99,,False
+69d10df56dfadb4badb81780,Vivanti Residences,Meteora Developers,,,693310659,3449,Vivanti Residences by Meteora,441,Al Barsha South Fourth,Jumeirah Village Circle,50,100.0,False,True,matched,0.95,4284:Tivanno Residence:0.65;4168:VIVIDA Residences:0.4;3658:SIKANTA RESIDENCES:0.4,False
+69d13ffcaae71e0449c26724,Electra,ACUBE Developments,,,566900982,2881,Electra,441,Al Barsha South Fourth,Jumeirah Village Circle,103,100.0,False,True,matched,0.95,,False
+69d25cfedbedf1756eb0f69a,Vega Residence,ACUBE Developments,6acc4ec9f1c21095bd353de0,Jumeirah Islands,659496993,3294,Viera Residences,485,Me'Aisem First,International Media Production Zone,147,86.7,False,False,candidate,0.45,2710:V1TER Residence:0.45;3880:Xenia Residence:0.45;3234:VOI Residence by HVM Living:0.45,True
+69dcc0d087451abd74e6f408,Avior,ACUBE Developments,6acc4ec9f1c21095bd353dbc,Al Wasl,949391085,4530,Avior,364,Al Wasl,,0,100.0,True,True,matched,0.99,,False
+6a081016bd9583f26b90f451,Altair 52,ACUBE Developments,,,740623283,3657,Altair 52,462,Madinat Al Mataar,Dubai South Residential District,25,100.0,False,True,matched,0.99,,False
+69d15b09aae71e0449c26cc7,Casagrand Hermina,Casagrand,6acc4ec9f1c21095bd353dd9,Dubai Islands,828399624,4152,HERMINA BY CASAGRAND GALLANTEE REAL ESTATE,432,Palm Deira,Palm Deira,51,100.0,True,True,matched,0.99,,False
+69d26814696d5fc861348025,DG1,Dar Global,6acc4ec9f1c21095bd353d9c,Business Bay,,,,,,,0,,,,unmatched,0.0,,True
+69d774a9d0c89171a4a8c0bd,D Villas – Jumeirah Golf Estates,Dar Global,,,1284,1284,JUMEIRAH GOLF ESTATES,485,Me'Aisem First,Jumeirah Golf Estates,122,82.4,False,False,candidate,0.35,,True
+69d7cbb30afc6a930dbb8b17,"Trump International Hotel & Tower, Dubai",Dar Global,,,,,,,,,0,,,,unmatched,0.0,,True
+69d2976adbedf1756eb1238e,"VELA, Dorchester Collection",Omniyat Group,6acc4ec9f1c21095bd353d9b,Downtown Dubai,170433703,2052,Dorchester Collection Dubai,526,Business Bay,Business Bay,5,86.8,True,False,candidate,0.65,,True
+69d3baf0b45c7864683a10dd,VELA VIENTO,Omniyat Group,6acc4ec9f1c21095bd353d9b,Downtown Dubai,568407730,2885,Vela Viento by Omniyat,526,Business Bay,Business Bay,20,100.0,True,False,matched,0.99,,False
+69d4f90e9d25e4a7b1ae9d15,ENARA,Omniyat Group,6acc4ec9f1c21095bd353d9c,Business Bay,644034128,3220,Enara By Omniyat,526,Business Bay,Business Bay,29,100.0,True,False,matched,0.99,2754:ELARA:0.35,False
+69d74715d0c89171a4a7f8cd,AVA at Palm Jumeirah,Omniyat Group,6acc4ec9f1c21095bd353db4,Palm Jumeirah,409768169,2382,AVA AT PALM JUMEIRAH BY OMNIYAT,410,Palm Jumeirah,Palm Jumeirah,5,100.0,True,False,matched,0.95,1631:ONE AT PALM JUMEIRAH:0.6,False
+69d79c0dd0c89171a4a9716d,ORLA,Omniyat Group,6acc4ec9f1c21095bd353db4,Palm Jumeirah,438926132,2455,ORLA BY OMNIYAT,410,Palm Jumeirah,Palm Jumeirah,16,100.0,True,False,matched,0.99,,False
+69d67479d0c89171a4a692bb,The Central Downtown,AQUA Developers,6acc4ec9f1c21095bd353db1,Al Barsha,561401632,2861,The central downtown,409,Al Barshaa South Third,Arjan,304,100.0,True,True,matched,0.99,,False
+69d757ec7723313edc992b96,The Community Sports Arena,AQUA Developers,6acc4ec9f1c21095bd353d9c,Business Bay,675885998,3362,The Community - Sports Arena,435,Al Hebiah Fourth,Dubai Sports City,217,100.0,False,True,matched,0.99,,False
+69f1d7b5d948e43f37e5a7f7,Symbolic Altus,SYMBOLIC Developments,6acc4ec9f1c21095bd353df1,City of Arabia,820246620,4126,Symbolic Altus,464,Wadi Al Safa 2,Liwan1,49,100.0,False,True,matched,0.99,3184:Altus:0.65;2988:SYMBOLIC AURA:0.4,False
+69f1e7372d41823214c41503,Symbolic Zen Residences,SYMBOLIC Developments,6acc4ec9f1c21095bd353da2,Jebel Ali,757841790,3755,Symbolic Zen Residences,445,Jabal Ali First,Al Furjan,36,100.0,False,False,matched,0.9,3708:Zenith Residences:0.55;3808:Silena Residences:0.45;3078:Sereno Residences:0.45,False
+69e9b631a85f45bbdc398aee,Hatimi Residences,Fakhruddin Properties,6acc4ec9f1c21095bd353dd9,Dubai Islands,591194048,2981,HATIMI RESIDENCES BY FAKHRUDDIN,432,Palm Deira,Palm Deira,45,100.0,True,True,matched,0.99,3654:NAUTIS RESIDENCES:0.7;3065:Palatium Residences:0.45;2989:Gharbi I Residences:0.45,False
+69e9ef6e87451abd74f6a62e,Tréppan Serenique Residences,Fakhruddin Properties,6acc4ec9f1c21095bd353dd9,Dubai Islands,749689193,3718,TREPPAN SERENIQUE RESIDENCES,432,Palm Deira,Palm Deira,48,82.1,True,True,matched,0.8,1641:SERENIA RESIDENCES THE PALM:0.4,True
+69ea4b2ca85f45bbdc3a0aa1,Maimoon Gardens,Fakhruddin Properties,,,422384931,2412,Maimoon Gardens,441,Al Barsha South Fourth,Jumeirah Village Circle,112,100.0,False,True,matched,0.99,,False
+69eb28b6f0524e3caea65def,Tréppan Living Privé,Fakhruddin Properties,6acc4ec9f1c21095bd353dd9,Dubai Islands,,,,,,,0,,,,unmatched,0.0,,True
+69f01e3850d360c8aa2ec289,Parkway by Prestige One,Prestige One Developments,6acc4ec9f1c21095bd353d97,Dubai Marina,653751255,3272,PARKWAY BY PRESTIGE ONE,405,Bukadra,,255,100.0,False,True,matched,0.99,,False
+69f37bc850d360c8aa2fccb6,Hilton Residences Dubai Maritime City,Prestige One Developments,6acc4ec9f1c21095bd353dfb,Madinat Dubai Al Melaheyah,,,,,,,0,,,,unmatched,0.0,,True
+69f9d4b62a04cf644f0d1c4d,The Place by Prestige One,Prestige One Developments,6acc4ec9f1c21095bd353d98,Dubai Sports City,668922042,3332,THE ONE by Prestige One,443,Al Thanyah First,Barsha Heights,37,87.5,False,True,candidate,0.6,,True
+6a06135c2a04cf644f0f4161,The Waterway,Prestige One Developments,6acc4ec9f1c21095bd353dbe,Nad Al Sheba,638717832,3198,The Waterway by Prestige One,405,Bukadra,,48,100.0,False,True,matched,0.95,,False
+6a1147be2a04cf644f1526f4,Seaside by Prestige One,Prestige One Developments,,,619356802,3119,Seaside by Prestige One,432,Palm Deira,Palm Deira,53,100.0,True,True,matched,0.99,2661:Vista by Prestige One:0.65;2681:The Residence By Prestige One:0.65,False
+6a16f098e83bee3775c1a648,The One,Prestige One Developments,6acc4ec9f1c21095bd353dd4,Barsha Heights (Tecom),668922042,3332,THE ONE by Prestige One,443,Al Thanyah First,Barsha Heights,37,100.0,True,True,matched,0.99,1666:THE ONE:0.8;2904:THE CORNER:0.4;1826:The Cove:0.35,False
+69f98981d9612031aab752b3,Expo Valley Views,Expo City Dubai,,,795172976,4007,Expo Valley Views,462,Madinat Al Mataar,Dubai World Central,263,100.0,False,True,matched,0.99,4537:Expo Valley Views 1:0.75;4524:Expo Valley Views 2:0.75,False
+69f0de9e2d41823214c3e2c3,Samana Barari Avenue,SAMANA Developers,6acc4ec9f1c21095bd353dcb,Al Barari,772484436,3829,Samana Barari Avenue,465,Wadi Al Safa 3,Majan,239,100.0,False,True,matched,0.95,,False
+69f381ef2d41823214c45278,Samana Boulevard Heights ,SAMANA Developers,,,640582156,3205,Samana Boulevard Heights,467,Wadi Al Safa 5,Dubai Land Residence Complex,531,100.0,True,True,matched,0.99,3871:Samana Barari Heights:0.8;3428:THE BOULEVARD BY PRESTIGE ONE:0.65;1561:BLVD HEIGHTS:0.4,False
+69f4820ed9612031aab6e472,Samana Hills South 3,SAMANA Developers,,,811129776,4074,Samana Hills South 3,453,Saih Shuaib 2,,147,100.0,False,True,matched,0.99,4025:Samana Hills South 2:0.95;3796:Samana Hills South:0.75,True
+69fb51c6bd9583f26b8f7f86,Samana Imperial Garden,SAMANA Developers,6acc4ec9f1c21095bd353db1,Al Barsha,766399788,3797,Samana Imperial Garden,409,Al Barshaa South Third,Arjan,328,100.0,True,True,matched,0.99,1811:Imperial  Avenue:0.4,False
+6a173efb856c0f803ca3ff8d,Passo,Beyond Developments,6acc4ec9f1c21095bd353db4,Palm Jumeirah,791341271,3886,Passo By Beyond,410,Palm Jumeirah,Palm Jumeirah,285,100.0,True,False,matched,0.99,,False
+6a1839b824f3dab422c91f4b,HADO by Beyond,Beyond Developments,6acc4ec9f1c21095bd353dd9,Dubai Islands,842403212,4210,Hado By Beyond,432,Palm Deira,Palm Deira,631,100.0,True,False,matched,0.99,3886:Passo By Beyond:0.45;4050:Kanyon By Beyond:0.45,False
+69f3a5062d41823214c456ad,"Empire Lake Views, Liwan",Empire Developments,6acc4ec9f1c21095bd353e04,Wadi Al Safa 2,674589798,3357,EMPIRE LAKEVIEWS,464,Wadi Al Safa 2,Liwan1,571,82.1,True,True,matched,0.8,,True
+6a01c2b62a04cf644f0e48c4,Empire Gardens,Empire Developments,,,849338780,4246,EMPIRE GARDENS,467,Wadi Al Safa 5,Dubai Land Residence Complex,139,100.0,True,True,matched,0.99,,False
+6a1fed79cb167f2d549f2a1c,Stamn Yuni,STAMN,6acc4ec9f1c21095bd353dae,Al Satwa,729059343,3596,STAMN YUNI,266,Al Satwa,Jumeirah Garden City,54,100.0,True,True,matched,0.99,,False
+6a2116decb167f2d549f4365,Stamn One,STAMN,6acc4ec9f1c21095bd353dae,Al Satwa,648520814,3243,STAMN ONE,266,Al Satwa,Jumeirah Garden City,52,100.0,True,True,matched,0.99,,False
+6a216e1ae1604bf628c7e48c,Laguna Residence,ONE Developments,6acc4ec9f1c21095bd353df1,City of Arabia,674773564,3358,Laguna Residence,466,Wadi Al Safa 4,City Of Arabia,387,100.0,True,False,matched,0.99,3872:Agua Residences by Citi Developers - Tower 1:0.55;3756:Agua Residences by Citi Developers - Tower 2:0.55;2370:LUNA RESIDENCE:0.5,False
+6a21369dcb167f2d549f51f4,Nuvé by Zoya,ZOYA Development,,,857516407,4290,Nuve By Zoya,467,Wadi Al Safa 5,Dubai Land Residence Complex,183,95.7,True,True,matched,0.99,,False
+68e6301098dbe68bbabe5e79,Dubai Hills Vista (Lamborghini),Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68ec815d8f63de0b6c5f364e,Green Square,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,539963980,2789,RED SQUARE,442,Al Barsha South Fifth,Jumeirah Village Triangle,356,81.8,False,False,candidate,0.35,,True
+68eca102e23e9d38e5ed212f,Ocean Cove,Emaar Properties,,,631444331,3173,Ocean Cove,333,Madinat Dubai Almelaheyah,Mina Rashid,16,100.0,False,True,matched,0.99,,False
+68eddd3f23a056bc5157a8e2,The Residences Burj Khalifa,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,434404087,2443,THE RESIDENCE | Burj Khalifa,390,Burj Khalifa,DownTown Dubai,4,98.1,True,True,matched,0.99,,False
+68ede9c0e1fb0478c150f8e8,Act One | Act Two,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,32530133,1773,ACT ONE | ACT TWO,390,Burj Khalifa,DownTown Dubai,142,100.0,True,True,matched,0.99,,False
+68edf0b7b88cd125f1f94d4b,BLVD Heights,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,14169030,1561,BLVD HEIGHTS,390,Burj Khalifa,DownTown Dubai,68,100.0,True,True,matched,0.99,1796:BLOOM HEIGHTS:0.45,False
+68edf546b88cd125f1f95091,Burj Crown,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,295243861,2201,Burj Crown,390,Burj Khalifa,DownTown Dubai,100,100.0,True,True,matched,0.99,,False
+68edfdec23a056bc5157be08,Downtown Views II,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,46377657,1849,Downtown Views II,332,Zaabeel Second,,227,100.0,False,True,matched,0.95,1642:DOWNTOWN VIEWS:0.75,False
+68ee01b8b88cd125f1f95482,Forte,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,22275847,1660,FORTE,390,Burj Khalifa,DownTown Dubai,175,100.0,True,True,matched,0.99,,False
+68ee0494b88cd125f1f958ab,Burj Khalifa Residences,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,434404087,2443,THE RESIDENCE | Burj Khalifa,390,Burj Khalifa,DownTown Dubai,4,89.8,True,True,candidate,0.9,same DLD project as app 'The Residences Burj Khalifa' (possible app duplicate); ,True
+68ee07b3b88cd125f1f959b3,Grande Signature Residences,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,,,,,,,0,,,,unmatched,0.0,,True
+68ee08eeb88cd125f1f95aba,Il Primo BY EMMAR,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,30176250,1757,Il PRIMO,390,Burj Khalifa,DownTown Dubai,29,100.0,True,True,matched,0.99,,False
+68ee0b8123a056bc5157c137,Opera Grand,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,12516908,1507,Opera Grand,390,Burj Khalifa,DownTown Dubai,49,100.0,True,True,matched,0.99,,False
+68ee0cb223a056bc5157c14a,Burj Royale,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,207291137,2112,Burj Royale,390,Burj Khalifa,DownTown Dubai,97,100.0,True,False,matched,0.99,,False
+68ef5b2a53bdf933fc0d272a,Vida Residence Downtown,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,11411833,1404,VIDA RESIDENCE DOWNTOWN DUBAI,390,Burj Khalifa,DownTown Dubai,83,88.5,True,True,matched,0.9,3777:Downtown Residences:0.65,False
+68ef604c179c258113137227,Address Residences Dubai Op,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,,,,,,,0,,,,unmatched,0.0,,True
+68ef633fd6b8c637b1dbf068,BLVD Crescent,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,11995331,1494,BLVD CRESCENT,390,Burj Khalifa,DownTown Dubai,45,100.0,True,True,matched,0.99,,False
+68ef9dbf53bdf933fc0d5e95,Sun,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68efa015179c25811313af47,Spring,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68efa5ed53bdf933fc0d607f,Joy,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68efad2fd6b8c637b1dc2d3b,Ruba,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68f04c26179c25811313b186,Bliss,Emaar Properties,6acc4ec9f1c21095bd353d9a,Arabian Ranches 3,,,,,,,0,,,,unmatched,0.0,,True
+68f04fdb179c25811313b257,Caya II,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68f08d7a179c25811313b668,June,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68f0b101d6b8c637b1dc602d,Beach Vista,Emaar Properties,,,155846917,2015,BEACH VISTA,330,Marsa Dubai,Dubai Harbour,70,100.0,False,True,matched,0.99,,False
+699b20d9392438d596670dcb,AI-Furjan,Azizi Developments,,,1283,1283,AL FURJAN,445,Jabal Ali First,Al Furjan,109,88.9,False,False,candidate,0.5,,True
+68fca68e80349d58b06519a3,Binghatti Ivory,Binghatti Developers,6acc4ec9f1c21095bd353dbf,Al Jaddaf,652500814,3264,Binghatti Ivory,334,Al Jadaf,Dubai Health Care City Phase 2,315,100.0,True,True,matched,0.99,3533:Binghatti Ruby:0.65;2610:Binghatti Onyx:0.65,False
+693a66c1734c17d3d8a8f132,One Crescent,AHS Properties,6acc4ec9f1c21095bd353db4,Palm Jumeirah,477433150,2567,One Crescent,410,Palm Jumeirah,Palm Jumeirah,1,100.0,True,False,matched,0.99,447:THE CRESCENT:0.35,False
+69e72865f0524e3cae9ea6ec,Symbolic Alpha,SYMBOLIC Developments,,,504709411,2668,Symbolic Alpha,464,Wadi Al Safa 2,Liwan1,39,100.0,False,True,matched,0.95,2988:SYMBOLIC AURA:0.35,False
+69e6d1d2f0524e3cae9ea4c3,Mazaya 1,Al Mazaya Real Estate,6acc4ec9f1c21095bd353df1,City of Arabia,,,,,,,0,,,,unmatched,0.0,,True
+6a23a506cb167f2d549f798f,Sol Bay,SOL Properties,6acc4ec9f1c21095bd353d9c,Business Bay,630,630,SOL BAY,526,Business Bay,Business Bay,66,100.0,True,True,matched,0.99,,False
+6a57909f9de67bfbf5d83441,The Atria,Deyaar,6acc4ec9f1c21095bd353d9c,Business Bay,11561444,1483,THE ATRIA,526,Business Bay,Business Bay,49,100.0,True,True,matched,0.99,99:THE MATRIX:0.4,False
+67b80a364affa9bbb8e17094,The Sustainable City,Aldar Properties,,,10621292,1390,THE SUSTAINABLE CITY,463,Wadi Al Safa 7,THE SUSTAINABLE CITY,89,100.0,False,False,matched,0.85,,False
+6995bfac392438d596665e4c,The wilds residences,Aldar Properties,6acc4ec9f1c21095bd353dca,Wadi Al Safa 3,886052398,4377,The Wilds Residences,465,Wadi Al Safa 3,,200,100.0,True,True,matched,0.99,3571:The Willows Residences:0.75;2854:The Woodland Residences:0.6,False
+681918488d1e0bbb95462e8c,DIFC Tower 1,ARADA,,,,,,,,,0,,,,unmatched,0.0,,True
+68ec0a56140a9732d881853c,Bayline,Emaar Properties,,,545032238,2813,Bayline,333,Madinat Dubai Almelaheyah,Mina Rashid,25,100.0,False,True,matched,0.95,,False
+68ece3f4140a9732d881bb7f,Emerald Hills,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,,,,,,,0,,,,unmatched,0.0,,True
+68ed41ef23a056bc515798f1,Ocean Views,Emaar Properties,,,653715273,3271,Ocean Views,333,Madinat Dubai Almelaheyah,Mina Rashid,31,100.0,False,True,matched,0.95,,False
+68ee58b323a056bc5157dafc,Porto View,Emaar Properties,,,660448087,3306,Porto View,333,Madinat Dubai Almelaheyah,Mina Rashid,11,100.0,False,True,matched,0.99,,False
+68ef65b953bdf933fc0d2bad,Rove Citywalk,Emaar Properties,6acc4ec9f1c21095bd353dbc,Al Wasl,211475489,2113,Rove City Walk,364,Al Wasl,City Walk,38,66.7,True,False,matched,0.99,,False
+69270b546d8b36b47b0329a3,Avarra by Palace,Emaar Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,844829101,4227,Avarra by Palace,526,Business Bay,Business Bay,161,100.0,True,True,matched,0.99,,False
+69a74ecf7311428df490ca4d,Venice,Azizi Developments,,,,,,,,,0,,,,unmatched,0.0,,True
+69b9c1f379b0a0f7638009ed,Binghatti Skyflame,Binghatti Developers,6acc4ec9f1c21095bd353dca,Wadi Al Safa 3,890288478,4393,Binghatti Skyflame 1,465,Wadi Al Safa 3,Majan,991,94.7,True,True,matched,0.95,4399:Binghatti Skyflame 2:0.9;3725:Binghatti Skyblade:0.75;3349:Binghatti Skyrise:0.65,True
+69e6235787451abd74eef85a,SYMBOLIC ALPHA,SAAS Properties,6acc4ec9f1c21095bd353df1,City of Arabia,504709411,2668,Symbolic Alpha,464,Wadi Al Safa 2,Liwan1,39,100.0,False,False,candidate,0.85,same DLD project as app 'Symbolic Alpha' (possible app duplicate); 2988:SYMBOLIC AURA:0.35,True
+69a6ee280e99d46cd75d1a76, Marquis Vista,Marquis Developments,,,736155901,3632,Marquis Vista,467,Wadi Al Safa 5,Dubai Land Residence Complex,78,100.0,True,True,matched,0.99,2661:Vista by Prestige One:0.75;4175:Vista by Vision:0.7;2094:MARINA VISTA:0.35,False
+691efbbbbe6fbdc61793656a,The One,Almal Real Estate,,,23663994,1666,THE ONE,441,Al Barsha South Fourth,Jumeirah Village Circle,47,100.0,False,False,matched,0.8,3332:THE ONE by Prestige One:0.7;2904:THE CORNER:0.7;1826:The Cove:0.35,True
+69392ad1690f4f8308af9d97,AHS Tower,AHS Properties,,,849259063,4245,AHS TOWER,329,Trade Center Second,,79,100.0,False,False,matched,0.9,2521:MAS TOWER:0.55;1656:AG TOWER:0.35;979:AG TOWER:0.35,False
+69992976392438d59666662c, Vincitore Aqua Flora,Vincitore Real Estate,,,627553957,3154,Vincitore Aqua Flora,414,Al Barshaa South Second,Dubai Science Park,404,100.0,False,True,matched,0.99,2855:Vincitore Aqua Dimore:0.6,False
+699956f7a16d88d8020dd5da,Vista By Vision,Vision Developments,6acc4ec9f1c21095bd353dc2,Dubai Production City (IMPZ),835804672,4175,Vista by Vision,485,Me'Aisem First,International Media Production Zone,314,100.0,True,True,matched,0.99,2661:Vista by Prestige One:0.7,False
+69b052608f1b9c3ecbcce237,Sera Gardens,Vision Developments,6acc4ec9f1c21095bd353dc2,Dubai Production City (IMPZ),913849346,4455,Sera Gardens by Vision,485,Me'Aisem First,International Media Production Zone,146,100.0,True,True,matched,0.99,4160:Terra Gardens:0.5;2740:Serene Gardens by Prescott:0.4;4154:SOL TERRA GARDENS:0.4,False
+69f9f16ebd9583f26b8f6c35,Fauchon Residences by Prestige One,Prestige One Developments,6acc4ec9f1c21095bd353dfb,Madinat Dubai Al Melaheyah,839584228,4190,Prestige One Residences,333,Madinat Dubai Almelaheyah,Dubai Maritime City,50,80.7,True,True,candidate,0.75,3131:GOLF RESIDENCES BY PRESTIGE ONE:0.6;2523:ASCOT RESIDENCES:0.35;2339:Catch Residences By IGO:0.35,True
+69ea3d6ba85f45bbdc3a09d4,DAMAC Hills,DAMAC Properties,,,594579157,2995,DAMAC HILLS (2) - ELO,505,Madinat Hind 4,DAMAC HILLS 2,55,84.6,False,False,candidate,0.35,,True
+68df8581d1852d11930b3e32,S Tower,SOBHA Realty,6acc4ec9f1c21095bd353de2,Maritime City,849259063,4245,AHS TOWER,329,Trade Center Second,,79,87.5,False,False,candidate,0.4,2521:MAS TOWER:0.4;1656:AG TOWER:0.35;979:AG TOWER:0.35,True
+6ac29367c4ca00ab434bf044,Salva,Emaar Properties,6acc4ec9f1c21095bd353dfe,The Heights Country Club & Wellness,747628365,3710,Silva,447,Al Khairan First,Dubai Creek Harbour,432,80.0,False,True,candidate,0.6,,True
+68ec0f458f63de0b6c5f2016,Marina Views,Emaar Properties,6acc4ec9f1c21095bd353dfb,Madinat Dubai Al Melaheyah,631444218,3172,Marina Views,333,Madinat Dubai Almelaheyah,Mina Rashid,25,100.0,True,True,matched,0.99,2094:MARINA VISTA:0.6;894:MARINA SUITES:0.55;3773:MARWA VIEWS:0.4,False
+68ecad31e23e9d38e5ed2846,Golf Views ,Emaar Properties,,,49027017,1862,Golf Views,462,Madinat Al Mataar,Dubai World Central,45,100.0,False,True,matched,0.9,2144:Golf ville:0.7,False
+68ece662e1fb0478c150caa3,Dubai Hills Park,Emaar Properties,6acc4ec9f1c21095bd353dde,Hadaeq Sheikh Mohammed Bin Rashid,,,,,,,0,,,,unmatched,0.0,,True
+68edc9b1b88cd125f1f93c34,GreenVille,Emaar Properties,,,662990398,3316,Greenville,462,Madinat Al Mataar,Dubai World Central,40,100.0,False,True,matched,0.99,3319:Greenville 2:0.8;2157:Greenview:0.55,False
+68edcd4b23a056bc5157a57d,GreenVille 2,Emaar Properties,,,663181344,3319,Greenville 2,462,Madinat Al Mataar,Dubai World Central,145,100.0,False,True,matched,0.99,3316:Greenville:0.8;2172:Greenview 2:0.6,False
+68eddb5c23a056bc5157a74f,Pier Point ,Emaar Properties,,,660443512,3305,Pier Point 2,333,Madinat Dubai Almelaheyah,Mina Rashid,13,90.9,False,True,matched,0.8,3304:Pier Point 1:0.8;1812:Park Point:0.75,True
+68ef15f653bdf933fc0d07bb,May,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68ef1aee179c258113134fbf,Anya 2,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68ef4093d6b8c637b1dbd5a6,Sera 1 & Sera 2,Emaar Properties,6acc4ec9f1c21095bd353dfb,Madinat Dubai Al Melaheyah,,,,,,,0,,,,unmatched,0.0,,True
+68ef4cf3179c258113135f1d,Anya,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68ef657153bdf933fc0d2a68,Raya,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68ef6bac179c25811313737e,Bliss 2,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68ef9cc6179c25811313ae36,Bayview By Address,Emaar Properties,,,499917198,2646,BAYVIEW,330,Marsa Dubai,Dubai Harbour,63,100.0,False,True,matched,0.95,,False
+68f0460ed6b8c637b1dc3092,Caya,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+68f0972ad6b8c637b1dc3eab,Beach Mansion,Emaar Properties,6acc4ec9f1c21095bd353d97,Dubai Marina,375426669,2286,Beach Mansion,330,Marsa Dubai,Dubai Harbour,118,100.0,True,True,matched,0.99,,False
+68f10d9e53bdf933fc0da3fc,Azizi Milan,Azizi Developments,6acc4ec9f1c21095bd353df1,City of Arabia,741171785,3662,Azizi Milan 20,466,Wadi Al Safa 4,City Of Arabia,399,88.0,True,True,matched,0.95,3656:Azizi Milan 30:0.95;3696:Azizi Milan 55:0.95;3643:AZIZI MILAN 51:0.95,True
+691f37302344c2142cff5bb9,The Unexpected Al Marjan Island Hotel & Residences,Almal Real Estate,,,,,,,,,0,,,,unmatched,0.0,,True
+6932730e734c17d3d8a8c9d2,Aark Terraces,AARK Developers,6acc4ec9f1c21095bd353dac,Dubai Land Residence Complex,744027498,3686,Aark Terraces,467,Wadi Al Safa 5,Dubai Land Residence Complex,0,100.0,True,True,matched,0.99,2013:The Terraces:0.4;438:LAKE TERRACE:0.35,False
+68ee660f23a056bc5157df04,Baystar by VIDA,Emaar Properties,6acc4ec9f1c21095bd353dfb,Madinat Dubai Al Melaheyah,793599334,4002,Baystar by VIDA,333,Madinat Dubai Almelaheyah,Mina Rashid,284,100.0,True,True,matched,0.99,,False
+6a5702561e7f03a74b945c78,Emaar South,Emaar Properties,,,,,,,,,0,,,,unmatched,0.0,,True
+6a573d3a042ed85c269172fc,Rashid Yachts & Marina,Emaar Properties,6acc4ec9f1c21095bd353dfb,Madinat Dubai Al Melaheyah,,,,,,,0,,,,unmatched,0.0,,True
+68ed3362e1fb0478c150e0b4,Breez,Danube Properties,6acc4ec9f1c21095bd353dfb,Madinat Dubai Al Melaheyah,812840958,4081,Breez by Danube,333,Madinat Dubai Almelaheyah,Dubai Maritime City,982,100.0,True,True,matched,0.99,,False
+6a19a6dc25687b0d28862a65,The Quayside,Ellington Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,546435862,2815,THE QUAYSIDE,526,Business Bay,Business Bay,26,100.0,True,False,matched,0.99,,False
+699b07c9392438d596670622,Venice,Azizi Developments,,,,,,,,,0,,,,unmatched,0.0,,True
+69b99b5868a36ddb184800af,Azizi Creek Views 4 ,Azizi Developments,6acc4ec9f1c21095bd353dbf,Al Jaddaf,601602854,3026,CREEK VIEWS,334,Al Jadaf,Jaddaf Waterfront,25,91.7,True,False,matched,0.8,,True
+6a26d962e1604bf628c8c3e2,John Richmond District,MIRA Developments,,,,,,,,,0,,,,unmatched,0.0,,True
+6a5f299127f2b994246ff67d,MIRA VILLAS designed by Bentley Home,MIRA Developments,6acc4ec9f1c21095bd353dbe,Nad Al Sheba,621300950,3128,Mira Villas designed by Bentley Home,465,Wadi Al Safa 3,Mohammed Bin Rashid AL Maktoum District 11,13,100.0,False,True,matched,0.99,,False
+69cc2017c2a3c4b952f95cee,Tonino Lamborghini Residences,Gulf Land Property Developers,6acc4ec9f1c21095bd353dbe,Nad Al Sheba,135647295,1941,TONINO LAMBORGHINI RESIDENCES,335,Nad Al Shiba First,Meydan Racecourse Community,250,100.0,False,True,matched,0.99,,False
+69d77ce7d0c89171a4a8c204,Orla Infinity,Omniyat Group,6acc4ec9f1c21095bd353db4,Palm Jumeirah,503832409,2664,ORLA Infinity by OMNIYAT,410,Palm Jumeirah,Palm Jumeirah,7,100.0,True,False,matched,0.95,,False
+69de3d5687451abd74e7c62c,ICONIC Residences,Mered,,,476809216,2565,Como Residences,410,Palm Jumeirah,Palm Jumeirah,22,81.2,True,False,candidate,0.65,3640:ISOLANA RESIDENCES:0.65;3804:DO Residences:0.6;3150:One Residence:0.45,True
+69f32f8f50d360c8aa2fa0ff,Luxury Canal Residences,Prestige One Developments,6acc4ec9f1c21095bd353d97,Dubai Marina,722635450,3568,LUXURY CANAL RESIDENCES,432,Palm Deira,Palm Deira,55,100.0,False,True,matched,0.99,3289:Allura Residences by Citi Developers:0.4;2353:Luxury Family Residence:0.35,False
+6a0f2d98bd9583f26b9619d8,Sanctuary by Prestige One,Prestige One Developments,,,869593487,4332,Sanctuary by Prestige One,376,Ras Al Khor Industrial First,,10,100.0,False,True,matched,0.99,2661:Vista by Prestige One:0.6,False
+6a58fe31fe35843ea13d889e,Berkeley Square,Prestige One Developments,,,778212618,3847,Berkeley Square by Prestige One,441,Al Barsha South Fourth,Jumeirah Village Circle,202,100.0,False,True,matched,0.95,,False
+6a22c4bdcb167f2d549f6c92,Sol Terra Casa,SOL Properties,,,888943136,4391,SOL TERRA CASA I,441,Al Barsha South Fourth,Jumeirah Village Circle,3,93.3,False,True,matched,0.8,4135:SOL TERRA CASA II:0.75,True
+6a241faa53f919781418ccb2,Sol Levante Residences,SOL Properties,,,815907445,4094,Oleander Residences by yoo,432,Palm Deira,Palm Deira,0,86.5,True,False,candidate,0.65,3729:Gate Eleven Residences:0.65;3368:Opulence Residences by Sido Development:0.65;4457:Cheval Residences:0.65,True
+6a5f4dedd1333665c85efd93,SOL Luxe,SOL Properties,,,796936532,4016,SOL LUXE,341,Trade Center First,,97,100.0,False,True,matched,0.95,,False
+6a5fa992d1333665c85f099f,Fairmont Residences Solara Tower,SOL Properties,6acc4ec9f1c21095bd353d9b,Downtown Dubai,,,,,,,0,,,,unmatched,0.0,,True
+6a5227d1c7da50c70a68c8e6,Stamn Nautis Residences,STAMN,6acc4ec9f1c21095bd353dd9,Dubai Islands,740412314,3654,NAUTIS RESIDENCES,432,Palm Deira,Palm Deira,26,100.0,True,True,matched,0.99,2981:HATIMI RESIDENCES BY FAKHRUDDIN:0.7;3872:Agua Residences by Citi Developers - Tower 1:0.7;3756:Agua Residences by Citi Developers - Tower 2:0.7,False
+6a55fdcf1e7f03a74b944a06,DO Hotels & Residences,ONE Developments,6acc4ec9f1c21095bd353dd9,Dubai Islands,844370044,4226,Inaura Hotels & Residences,390,Burj Khalifa,DownTown Dubai,40,80.8,False,False,candidate,0.4,3745:Akala Hotels and Residences:0.35,True
+6a28279a50cb29567ba81579,Élanora by Zoya,ZOYA Development,,,917938218,4459,Elanora by zoya,453,Saih Shuaib 2,,57,96.6,False,True,matched,0.95,4583:Elvora by Zoya:0.75;4558:Loriza by Zoya:0.65,False
+6a59f892b085142b6227df9e,Calisi by Zoya,ZOYA Development,,,942142400,4512,Calisi,462,Madinat Al Mataar,Dubai South Residential District,24,100.0,False,True,matched,0.95,,False
+6a24f6a853f919781418e212,ELLE Residences,ANAX Developments,6acc4ec9f1c21095bd353dd9,Dubai Islands,808551342,4065,ELLE RESIDENCES,432,Palm Deira,Palm Deira,83,100.0,True,True,matched,0.99,3404:Allegro Residences:0.7;3683:Dreamlife Residences:0.7;3830:Flow Residences:0.7,False
+6a25397acb167f2d549f9b44,V-Suites,ANAX Developments,6acc4ec9f1c21095bd353d9b,Downtown Dubai,,,,,,,0,,,,unmatched,0.0,,True
+6a51eaa7c7da50c70a689b48,Evora Residences,ANAX Developments,6acc4ec9f1c21095bd353da2,Jebel Ali,635854273,3191,Evora Residences,445,Jabal Ali First,Al Furjan,75,100.0,False,True,matched,0.99,2544:NEVA RESIDENCES:0.55;3635:Elevia Residences:0.45;3620:Luzora Residences:0.45,False
+6a588891fe35843ea13d7cb8,AYA Beachfront Residences,Deyaar,,,,,,,,,0,,,,unmatched,0.0,,True
+6a58d85cfe35843ea13d83fa,Élevé by Deyaar,Deyaar,,,588310146,2965,ELEVE BY DEYAAR,478,Jabal Ali Industrial Second,Down Town Jabal Ali,490,92.9,True,True,matched,0.9,,False
+6a65080357eab4cd5c879ac9,ELIRE Managed by LUX*,Qube Development,6acc4ec9f1c21095bd353d9b,Downtown Dubai,,,,,,,0,,,,unmatched,0.0,,True
+6a2b95de6e7796cd4dae418d,Arisha Terraces,Qube Development,6acc4ec9f1c21095bd353ddb,Dubai Studio City,643234531,3216,Arisha Terraces,452,Al Hebiah Second,Dubai Studio City,321,100.0,True,True,matched,0.99,,False

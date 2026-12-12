@@ -1,0 +1,258 @@
+app_developer_id,app_developer_name,dld_developer_number,dld_developer_name_en,dld_projects,matched_app_projects,method,confidence,is_primary,needs_review
+67b73c654e31248e0b41215f,Aldar Properties,1631,ALDAR PROPERTIES P J S C - DUBAI BRANCH,0,0,exact_core,0.95,False,False
+67b73c654e31248e0b41215f,Aldar Properties,1657,AURORA SPV 3 L.L.C,6,2,project_vote,0.8,True,True
+67b73c654e31248e0b41215f,Aldar Properties,1656,AURORA SPV 2 L.L.C,4,2,project_vote,0.8,False,True
+67b73c654e31248e0b41215f,Aldar Properties,1658,AURORA SPV 1 L.L.C,5,1,project_vote,0.55,False,True
+67b73c654e31248e0b41215f,Aldar Properties,970,THE SUSTAINABLE CITY LIMITED,1,1,project_vote,0.55,False,True
+67c05288c498280028d40985,Select Group,972,SELECT GLOBAL DEVELOPMENT L.L.C,19,0,brand_family,0.8,True,True
+67dd69f5e419e358281c83f6,ARADA,2446,ARADA DEVELOPMENTS LLC - DUBAI BRANCH,0,0,exact_core,0.95,False,False
+67dd69f5e419e358281c83f6,ARADA,1409,ARADA DEVELOPMENTS L.L.C S.O.C,5,2,name+project_vote,0.88,True,False
+67dd69f5e419e358281c83f6,ARADA,2649,ARADA DEVELOPMENTS L.L.C S.O.C (Branch),0,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,1636,DAMAC C S L INVESTMENT L.L.C,1,0,exact_core,0.95,False,False
+67f3744ff970c6578c8f1763,DAMAC Properties,1765,DAMAC PROPERTIES DUBAI CO P.S.C.,0,0,exact_core,0.95,False,False
+67f3744ff970c6578c8f1763,DAMAC Properties,260,DAMAC PROPERTIES CO (L.L.C),20,0,exact_core,0.95,False,False
+67f3744ff970c6578c8f1763,DAMAC Properties,192,DAMAC DEVELOPMENT(L L C),12,0,exact_core,0.95,False,False
+67f3744ff970c6578c8f1763,DAMAC Properties,1540,DAMAC PROPERTIES DEVELOPMENT CO. (L L C),0,0,exact_core,0.95,False,False
+67f3744ff970c6578c8f1763,DAMAC Properties,1528,DAMAC P S L INVESTMENT L.L.C,1,0,exact_core,0.95,False,False
+67f3744ff970c6578c8f1763,DAMAC Properties,1583,DAMAC MDN INVESTMENT L.L.C,1,1,name+project_vote,0.84,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,954,DAMAC CRESCENT PROPERTIES,55,1,name+project_vote,0.84,True,True
+67f3744ff970c6578c8f1763,DAMAC Properties,2117,DAMAC CREST DEVELOPMENT L.L.C,2,1,name+project_vote,0.84,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,1414,DAMAC BUSINESS REAL ESTATE CO. L.L.C,1,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,1866,DAMAC MRY INVESTMENT L.L.C,18,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,2464,DAMAC PRIME DEVELOPMENT L.L.C,10,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,908,DAMAC GULF PROPERTIES (L.L.C),1,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,2035,DAMAC ELITE INVESTMENT CO. L.L.C,20,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,1475,DAMAC J W F INVESTMENT L.L.C,1,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,1095,DAMAC WORLD REAL ESTATE L.L.C,3,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,1131,DAMAC CANAL TWO PROPERTY DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,1119,DAMAC CANAL ONE PROPERTY DEVELOPMENT L.L.C,2,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,907,DAMAC STAR PROPERTIES (L L C),12,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,922,DAMAC CROWN PROPERTIES COMPANY LIMITED,1,0,brand_family,0.8,False,True
+67f3744ff970c6578c8f1763,DAMAC Properties,1529,DAMAC J R TWO INVESTMENT L.L.C,1,0,brand_family,0.8,False,True
+67fd65a2e560c4bd5bc98483,SOBHA Realty,966,SOBHA L.L.C,53,2,name+project_vote,0.99,True,False
+67fd65a2e560c4bd5bc98483,SOBHA Realty,1314,SOBHA DEVELOPERS L.L.C (BRANCH),0,0,exact_core,0.95,False,False
+67fd65a2e560c4bd5bc98483,SOBHA Realty,87,SOBHA INVESTMENTS LIMITED,1,0,exact_core,0.95,False,False
+67fd65a2e560c4bd5bc98483,SOBHA Realty,283,SOBHA PROPERTIES LIMITED,1,0,exact_core,0.95,False,False
+67fd65a2e560c4bd5bc98483,SOBHA Realty,819,SOBHA INTERNATIONAL LIMITED,0,0,exact_core,0.95,False,False
+67fd65a2e560c4bd5bc98483,SOBHA Realty,89,SOBHA VENTURES LIMITED,1,0,brand_family,0.8,False,True
+67fe2a4f91819fe2a36b04ba,Ohana Development,,,0,0,unmatched,0.0,False,True
+680947d8f8ae272358903757,Emaar Properties,1211,EMAAR DEVELOPMENT P.J.S.C.,124,19,name+project_vote,0.99,False,False
+680947d8f8ae272358903757,Emaar Properties,555,EMAAR PROPERTIES (P.J.S.C),155,3,name+project_vote,0.99,False,False
+680947d8f8ae272358903757,Emaar Properties,1155,EMAAR DUBAI SOUTH DWC LLC,35,15,name+project_vote,0.99,False,False
+680947d8f8ae272358903757,Emaar Properties,984,DUBAI HILLS ESTATE L.L.C,68,25,project_vote,0.95,True,False
+680947d8f8ae272358903757,Emaar Properties,1224,DUBAI CREEK HARBOUR L.L.C,27,10,project_vote,0.95,False,False
+680947d8f8ae272358903757,Emaar Properties,1038,THE LAGOONS PHASE ONE L.L.C,21,5,project_vote,0.95,False,False
+680947d8f8ae272358903757,Emaar Properties,1275,MINA RASHID PROPERTIES L.L.C,22,12,project_vote,0.95,False,False
+680947d8f8ae272358903757,Emaar Properties,950,EMAAR BAWADI (L L C),2,0,brand_family,0.8,False,True
+680947d8f8ae272358903757,Emaar Properties,1282,EMAAR GARDENS L.L.C,0,0,brand_family,0.8,False,True
+680947d8f8ae272358903757,Emaar Properties,2319,Emaar Dubai South Hotels and Retail DWC LLC,0,0,brand_family,0.8,False,True
+680947d8f8ae272358903757,Emaar Properties,2821,EMAAR HILLS L.L.C,0,0,brand_family,0.8,False,True
+680947d8f8ae272358903757,Emaar Properties,2457,EMAAR MARINA L.L.C S.O.C,0,0,brand_family,0.8,False,True
+680947d8f8ae272358903757,Emaar Properties,2080,MANGROVE REAL ESTATE DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+680947d8f8ae272358903757,Emaar Properties,2383,DYAR AMWAJ REAL ESTATE DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+680947d8f8ae272358903757,Emaar Properties,1511,AVENEW REAL ESTATE DEVELOPMENT L.L.C,8,1,project_vote,0.55,False,True
+680947d8f8ae272358903757,Emaar Properties,1212,ZABEEL SQUARE L.L.C,1,1,project_vote,0.55,False,True
+680947d8f8ae272358903757,Emaar Properties,1237,DWTC EMAAR L.L.C,3,1,project_vote,0.55,False,True
+680947d8f8ae272358903757,Emaar Properties,1260,OLD TOWN VIEWS L.L.C,1,1,project_vote,0.55,False,True
+680947d8f8ae272358903757,Emaar Properties,1256,ROVE HOSPITALITY L.L.C,1,1,project_vote,0.55,False,True
+6817bdb704384025309c3c3c,DHB Holding,,,0,0,unmatched,0.0,False,True
+68d12842ab1900b3afa215fa,Reportage Properties,1681,REPORTAGE INTERNATIONAL REAL ESTATE L.L.C,0,0,exact_core,0.95,False,False
+68d12842ab1900b3afa215fa,Reportage Properties,1277,REPORTAGE PRIME PROPERTIES L.L.C,17,2,name+project_vote,0.88,True,False
+68d12842ab1900b3afa215fa,Reportage Properties,2692,REPORTAGE CAPITAL REAL ESTATE DEVELOPMENT LLC,2,0,brand_family,0.8,False,True
+68d12842ab1900b3afa215fa,Reportage Properties,2708,REPORTAGE NEXUS REAL ESTATE DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+68d12842ab1900b3afa215fa,Reportage Properties,1936,REPORTAGE PLUS A REAL ESTATE DEVELOPMENT L.L.C,16,0,brand_family,0.8,False,True
+68d12842ab1900b3afa215fa,Reportage Properties,2625,REPORTAGE PRESTIGE REAL ESTATE DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+68d99c08d45d5140e465990f,Danube Properties,1009,DANUBE PROPERTIES DEVELOPMENT L.L.C,42,10,name+project_vote,0.99,True,False
+68dec7a79bab7b69d0ebefa0,Ellington Properties,1117,ELLINGTON PROPERTIES DEVELOPMENT L.L.C,34,2,name+project_vote,0.99,True,False
+68dec7a79bab7b69d0ebefa0,Ellington Properties,2529,ELLINGTON PCFC MR DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,2371,ELLINGTON PCFC DEVELOPERS L.L.C,2,1,name+project_vote,0.84,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,1986,ELLINGTON KARMA DEVELOPERS L.L.C,1,1,name+project_vote,0.84,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,2133,ELLINGTON KARMA DSO DEVELOPERS L.L.C,0,0,brand_family,0.8,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,2806,ELLINGTON DS DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,1535,ELLINGTON DUTCO REAL ESTATE L.L.C,2,0,brand_family,0.8,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,2420,ELLINGTON SB DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,1859,ELLINGTON BK DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,1507,ELLINGTON SOL REAL ESTATE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,1647,DUTCO ELLINGTON CANAL FRONT REAL ESTATE L.L.C,1,1,project_vote,0.55,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,2563,RIVERTON HOUSE DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,1513,NORTHACRE ELLINGTON DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,2423,CRESTARC DEVELOPERS L.L.C,1,1,project_vote,0.55,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,1466,ELN PROPERTIES DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+68dec7a79bab7b69d0ebefa0,Ellington Properties,1590,QUAYSIDE DEVELOPERS L.L.C,1,1,project_vote,0.55,False,True
+68e0ec13d9addd8eb0a0aee8,ORA Developers,,,0,0,unmatched,0.0,False,True
+68f1445e53bdf933fc0dd1b8,Azizi Developments,1002,AZIZI DEVELOPMENTS L.L.C,150,1,name+project_vote,0.99,True,False
+68f1445e53bdf933fc0dd1b8,Azizi Developments,235,AZIZI INVESTMENTS (L.L.C),0,0,exact_core,0.95,False,False
+68f1445e53bdf933fc0dd1b8,Azizi Developments,2173,AZIZI CITY OF ARABIA DEVELOPMENTS L.L.C,0,0,brand_family,0.8,False,True
+68f1445e53bdf933fc0dd1b8,Azizi Developments,1814,IRAZ REAL ESTATE DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+68fbb9da80349d58b065086c,Binghatti Developers,1051,Binghatti Developers FZE,95,27,name+project_vote,0.99,True,False
+68fbb9da80349d58b065086c,Binghatti Developers,2709,BINGHATTI DEVELOPMENT L.L.C (Branch),0,0,exact_core,0.95,False,False
+6901eb7ecc85000fc59ad2f7,SAAS Properties,1360,SAAS PROPERTIES L.L.C - DUBAI BRANCH,1,1,name+project_vote,0.99,True,False
+690d909e76ced8c0bae95286,Rabdan Developers,1533,RABDAN REAL ESTATE DEVELOPMENT L.L.C,4,3,name+project_vote,0.99,True,False
+690d909e76ced8c0bae95286,Rabdan Developers,2567,RABDAN SQUARE DEVELOPMENTS L.L.C,1,1,name+project_vote,0.84,False,True
+690d909e76ced8c0bae95286,Rabdan Developers,2568,RABDAN GARDENS REAL ESTATE DEVELOPMENTS L.L.C,1,1,name+project_vote,0.84,False,True
+690d909e76ced8c0bae95286,Rabdan Developers,2735,RABDAN AVENUE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+690d909e76ced8c0bae95286,Rabdan Developers,2707,RABDAN EDITION DEVELOPMENTS LLC,1,0,brand_family,0.8,False,True
+691038be76ced8c0bae987a0,Marquis Developments,1546,MARQUIS HOME DEVELOPER L.L.C,4,2,name+project_vote,0.88,True,False
+691038be76ced8c0bae987a0,Marquis Developments,1262,MARQUIS POINT REAL ESTATE L.L.C,1,0,brand_family,0.8,False,True
+691038be76ced8c0bae987a0,Marquis Developments,1737,MARQUIS STAR DEVELOPMENT L.L.C,2,0,brand_family,0.8,False,True
+691038be76ced8c0bae987a0,Marquis Developments,1451,MARQUIS CIRCLE REAL ESTATE DEVELOPER L.L.C,2,0,brand_family,0.8,False,True
+6911ecc32344c2142cfea852,Karma Developers,1645,KARMA REALTY DEVELOPERS L.L.C,2,2,name+project_vote,0.99,True,False
+6911ecc32344c2142cfea852,Karma Developers,1613,KARMA REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.99,False,False
+6911ecc32344c2142cfea852,Karma Developers,2271,KARMA D S C DEVELOPERS L.L.C,1,1,name+project_vote,0.84,False,True
+6911ecc32344c2142cfea852,Karma Developers,2592,KARMA D D I DEVELOPERS L.L.C,1,0,brand_family,0.8,False,True
+6912f80a76ced8c0bae9c796,Mashriq Elite Developers,1542,MASHRIQ ELITE REAL ESTATE DEVELOPMENT L.L.C,6,3,name+project_vote,0.99,True,False
+6912f80a76ced8c0bae9c796,Mashriq Elite Developers,2559,MASHRIQ ELITE ONE REAL ESTATE DEVELOPMENT L.L.C,0,0,exact_core,0.95,False,False
+691c1a73be6fbdc6179350dc,Pure Gold Living,1850,PG MAISON REAL ESTATE DEVELOPMENT L.L.C,1,1,project_vote,0.55,True,True
+691c2083be6fbdc617935886,Condor Developers,312,CONDOR PROPERTIES LIMITED,0,0,exact_core,0.95,False,False
+691c2083be6fbdc617935886,Condor Developers,1322,CONDOR REAL ESTATE DEVELOPMENT L.L.C,1,0,exact_core,0.95,False,False
+691c2083be6fbdc617935886,Condor Developers,1772,CONDOR SONATE REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,True,True
+691c2083be6fbdc617935886,Condor Developers,2032,CONDOR GOLF LINKS 18 REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,False,True
+691c2083be6fbdc617935886,Condor Developers,1388,CONDOR CONCEPT 7 REAL ESTATE DEVELOPMENT L.L.C,2,0,brand_family,0.8,False,True
+691c2083be6fbdc617935886,Condor Developers,2304,CONDOR ISLAND LIVING REAL ESTATE DEVELOPMENT L.L.C S.O.C,1,0,brand_family,0.8,False,True
+691ec4d62344c2142cff4f46,Pantheon Development,1173,PANTHEON REAL ESTATE DEVELOPMENT L.L.C,2,0,exact_core,0.95,True,False
+691ec4d62344c2142cff4f46,Pantheon Development,1364,PANTHEON ELYSEE REAL ESTATE DEVELOPMENT L.L.C,7,0,brand_family,0.8,False,True
+691ed301be6fbdc6179362e5,ABOU EID,1363,ABOU EID REAL ESTATE DEVELOPMENT L.L.C,4,2,name+project_vote,0.99,True,False
+691eff2d2344c2142cff5565,Almal Real Estate,1642,ALMAL REAL ESTATE DEVELOPMENT L.L.C,0,0,exact_core,0.95,False,False
+691eff2d2344c2142cff5565,Almal Real Estate,2183,ALMAL PREMIER REAL ESTATE DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+691eff2d2344c2142cff5565,Almal Real Estate,29,T F G REAL ESTATE L.L.C,15,1,project_vote,0.55,True,True
+692706530fb41e66b9607ca5,MIRA Developments,1445,M I R A DEVELOPMENTS L.L.C,4,3,project_vote,0.9,True,False
+69327319734c17d3d8a8cab5,AARK Developers,1643,AARK DEVELOPERS L.L.C,2,1,name+project_vote,0.99,True,False
+6936776d39aea7d320d19c6c,Al Barari,1568,AL BARARI REAL ESTATE L.L.C,0,0,exact_core,0.95,False,False
+6936776d39aea7d320d19c6c,Al Barari,1393,AL BARARI LES 8 FOR REAL ESTATE DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+6936776d39aea7d320d19c6c,Al Barari,1488,AL BARARI IXORA REAL ESTATE L.L.C,2,0,brand_family,0.8,False,True
+6936776d39aea7d320d19c6c,Al Barari,1385,AL BARARI CHORISIA REAL ESTATE L.L.C,1,0,brand_family,0.8,False,True
+6936776d39aea7d320d19c6c,Al Barari,1487,AL BARARI LUNARIA REAL ESTATE L.L.C,1,0,brand_family,0.8,False,True
+6936776d39aea7d320d19c6c,Al Barari,2357,AL BARARI LOFTS REAL ESTATE L.L.C S.O.C,0,0,brand_family,0.8,False,True
+6936776d39aea7d320d19c6c,Al Barari,1740,BARARI THREE REAL ESTATE DEVELOPMENT L.L.C,1,1,project_vote,0.55,True,True
+6937c55a39aea7d320d1a94f,AHS Properties,1491,A H S CANAL DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+6937c55a39aea7d320d1a94f,AHS Properties,299,ALSHAFAR DEVELOPMENT L.L.C,2,1,project_vote,0.55,True,True
+6937c55a39aea7d320d1a94f,AHS Properties,1865,AHS CANAL THREE DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+6937c55a39aea7d320d1a94f,AHS Properties,1566,AHS CANAL TWO REAL ESTATE DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+6937c55a39aea7d320d1a94f,AHS Properties,1492,A H S PALM DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+6937c55a39aea7d320d1a94f,AHS Properties,2539,AHS TOWER HOLDING DEVELOPMENT L.L.C S.O.C,1,1,project_vote,0.55,False,True
+6996a859392438d5966660d2,East & West Property Development,1724,EAST & WEST PROPERTIES L.L.C,2,0,exact_core,0.95,True,False
+6999298da16d88d8020dc7ad,Vincitore Real Estate,1118,VINCITORE REAL ESTATE DEVELOPMENT L.L.C,3,0,exact_core,0.95,False,False
+6999298da16d88d8020dc7ad,Vincitore Real Estate,1473,VINCITORE PREMIUM REAL ESTATE DEVELOPMENT L.L.C,3,1,name+project_vote,0.84,True,True
+6999298da16d88d8020dc7ad,Vincitore Real Estate,1949,VINCITORE LUXURY REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,False,True
+6999298da16d88d8020dc7ad,Vincitore Real Estate,1729,VINCITORE ELITE REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,False,True
+699953c2392438d5966668a7,Vision Developments,1806,CLEAR VISION REAL ESTATE DEVELOPMENT L.L.C,8,4,project_vote,0.95,True,False
+699953c2392438d5966668a7,Vision Developments,259,VISION AVENUE HOMES (FZC),3,0,brand_family,0.8,False,True
+699953c2392438d5966668a7,Vision Developments,1823,VISION PLATINUM REAL ESTATE DEVELOPMENT L.L.C,3,0,brand_family,0.8,False,True
+69ae875c8f1b9c3ecbccad6a,ALHAMRA,,,0,0,unmatched,0.0,False,True
+69afbd2a0e99d46cd75dc9d1,Iman Developers,1178,IMAN DEVELOPERS L.L.C,18,3,name+project_vote,0.99,True,False
+69b01a657311428df491830e,LEOS Developments,1494,LEOS DEVELOPMENT L.L.C,9,3,name+project_vote,0.99,True,False
+69b01a657311428df491830e,LEOS Developments,2088,LEOS SOF REAL ESTATE DEVELOPMENT L.L.C,2,0,brand_family,0.8,False,True
+69b02d7b0e99d46cd75de457,AB Developers,1514,AB DEVELOPERS L.L.C,3,1,name+project_vote,0.99,True,False
+69b02d7b0e99d46cd75de457,AB Developers,2719,THE AB REAL ESTATE DEVELOPMENT L.L.C,0,0,exact_core,0.95,False,False
+69b02d7b0e99d46cd75de457,AB Developers,255,AB PROPERTIES LIMITED,7,0,exact_core,0.95,False,False
+69b129d98f1b9c3ecbccf393,Union Properties,27,UNION PROPERTIES (P.J.S.C),24,0,exact_core,0.95,False,False
+69b129d98f1b9c3ecbccf393,Union Properties,2342,MIRDAD REAL ESTATE DEVELOPMENT L.L.C,1,1,project_vote,0.55,True,True
+69b129d98f1b9c3ecbccf393,Union Properties,1923,TAKAYA REAL ESTATE DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+69b9a06d071c10d554d88742,Muraba Properties,1032,MURABA PROPERTIES L.L.C,2,1,name+project_vote,0.99,True,False
+69c359aaa82c97ca881f6c99,AMS Real Estate Management,,,0,0,unmatched,0.0,False,True
+69c37b08c2a3c4b952f8686f,AMS Property Management,,,0,0,unmatched,0.0,False,True
+69c37b4be918caf471770517,Avison Young,,,0,0,unmatched,0.0,False,True
+69c63be5c2a3c4b952f8fe91,LIV Developers,2523,LIV ISLAND REAL ESTATE DEVELOPMENT L.L.C,1,1,project_vote,0.55,True,True
+69cad7d8a82c97ca88206997,Al Habtoor Group,1673,AL HABTOOR PROPERTY DEVELOPMENT L.L.C,0,0,exact_core,0.95,False,False
+69cad7d8a82c97ca88206997,Al Habtoor Group,1094,AL HABTOOR CITY REAL ESTATE DEVELOPMENT (BR. OF DUBAI NATIONAL INVESTMENT CO L.L.C),3,1,name+project_vote,0.84,True,True
+69cc0782e918caf47177d8d9,TIME Properties,527,TIME PROPERTIES,8,1,name+project_vote,0.99,True,False
+69cc0c65a82c97ca88209488,Citi Developers,2664,CITI DEVELOPERS REAL ESTATE DEVELOPMENT L.L.C (Branch),0,0,exact_core,0.95,False,False
+69cc0c65a82c97ca88209488,Citi Developers,1610,CITI DEVELOPERS REAL ESTATE DEVELOPMENT L.L.C,5,0,exact_core,0.95,True,False
+69cc1c5cc2a3c4b952f95c2b,Gulf Land Property Developers,987,GULF LAND PROPERTY DEVELOPERS L.L.C,3,3,name+project_vote,0.99,True,False
+69cc1c5cc2a3c4b952f95c2b,Gulf Land Property Developers,1399,PARADISE HILLS DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+69ce11d9c2a3c4b952f98416,Object-1,1894,OBJ1 REAL ESTATE DEVELOPMENT L.L.C,16,1,project_vote,0.55,True,True
+69ce11d9c2a3c4b952f98416,Object-1,1579,OBJECT ONE REAL ESTATE DEVELOPMENT L.L.C,16,1,project_vote,0.55,False,True
+69cfe4e2e918caf4717882f0,Meteora Developers,1543,METEORA REAL ESTATE DEVELOPMENT L.L.C,4,0,exact_core,0.95,False,False
+69cfe4e2e918caf4717882f0,Meteora Developers,1841,METEORA ELITE REAL ESTATE DEVELOPMENTS L.L.C,2,2,name+project_vote,0.88,True,False
+69d13da46dfadb4badb819f2,ACUBE Developments,1403,ACUBE REAL ESTATE DEVELOPMENT L L C,3,1,name+project_vote,0.99,True,False
+69d13da46dfadb4badb819f2,ACUBE Developments,1686,ACUBE ABODES REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,False,True
+69d13da46dfadb4badb819f2,ACUBE Developments,2728,ACUBE AVIOR REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,False,True
+69d13da46dfadb4badb819f2,ACUBE Developments,2757,ACUBE RIGEL REAL ESTATE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+69d13da46dfadb4badb819f2,ACUBE Developments,2698,ACUBE ZETA REAL ESTATE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+69d13da46dfadb4badb819f2,ACUBE Developments,2278,ACUBE NOVA REAL ESTATE DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+69d13da46dfadb4badb819f2,ACUBE Developments,2786,ACUBE ALASIA REAL ESTATE DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+69d13da46dfadb4badb819f2,ACUBE Developments,2756,ACUBE GLOAS REAL ESTATE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+69d14eb4aae71e0449c26c14,Casagrand,2397,CASAGRAND GALLANTEE REAL ESTATE L.L.C,1,1,name+project_vote,0.84,True,True
+69d25e82dbedf1756eb0f8d6,Dar Global,1221,DAR GLOBAL PROPERTIES L.L.C,2,0,exact_core,0.95,True,False
+69d25e82dbedf1756eb0f8d6,Dar Global,2305,DAR GLOBAL LUXURY PROPERTY DEVELOPMENT L.L.C S.O.C,1,0,brand_family,0.8,False,True
+69d28d4e696d5fc86134a076,Omniyat Group,393,OMNIYAT PROPERTIES DEVELOPMENT CORPORATION,2,0,brand_family,0.8,False,True
+69d28d4e696d5fc86134a076,Omniyat Group,1301,OMNIYAT MIDDLE EAST REAL ESTATE DEVELOPMENTS L.L.C,0,0,brand_family,0.8,False,True
+69d28d4e696d5fc86134a076,Omniyat Group,883,OMNIYAT PROPERTIES SIX LIMITED,1,0,brand_family,0.8,False,True
+69d28d4e696d5fc86134a076,Omniyat Group,1073,OMNIYAT PROPERTIES SEVENTEEN LIMITED,1,0,brand_family,0.8,False,True
+69d28d4e696d5fc86134a076,Omniyat Group,917,OMNIYAT PROPERTIES NINE LIMTED  L.L.C,0,0,brand_family,0.8,False,True
+69d28d4e696d5fc86134a076,Omniyat Group,886,OMNIYAT PROPERTIES TEN LIMITED,0,0,brand_family,0.8,False,True
+69d28d4e696d5fc86134a076,Omniyat Group,1599,ROYAL CREEK REAL ESTATE DEVELOPMENT LLC,1,1,project_vote,0.55,True,True
+69d28d4e696d5fc86134a076,Omniyat Group,1559,FORTY TWO DOWNTOWN REAL ESTATE DEVELOPMENTS L.L.C,1,1,project_vote,0.55,False,True
+69d28d4e696d5fc86134a076,Omniyat Group,1407,AVA RESIDENCES REAL ESTATE DEVELOPMENTS L.L.C,1,1,project_vote,0.55,False,True
+69d28d4e696d5fc86134a076,Omniyat Group,1459,CRESCENT 17 REAL ESTATE DEVELOPMENTS L.L.C,1,1,project_vote,0.55,False,True
+69d28d4e696d5fc86134a076,Omniyat Group,1558,CRESCENT 16 REAL ESTATE DEVELOPMENT L.L.C,1,1,project_vote,0.55,False,True
+69d5f1d08242b0896c05d316,AQUA Developers,1331,Aqua Properties FZ -LLC,5,2,name+project_vote,0.99,True,False
+69d5f1d08242b0896c05d316,AQUA Developers,1027,AQUA REAL ESTATE DEVELOPMENT L.L.C,3,0,exact_core,0.95,False,False
+69d5f1d08242b0896c05d316,AQUA Developers,1637,AQUA VIRIDIS INVESTMENT L.L.C,1,0,brand_family,0.8,False,True
+69d75f497723313edc998770,Colliers International,,,0,0,unmatched,0.0,False,True
+69de2f07f0524e3cae956f4d,Mered,1611,MERED RESIDENCES REAL ESTATE L.L.C,1,0,brand_family,0.8,True,True
+69e631cbf0524e3cae9dd57e,SYMBOLIC Developments,1561,SYMBOLIC REAL ESTATE DEVELOPMENT L.L.C,2,2,name+project_vote,0.99,True,False
+69e631cbf0524e3cae9dd57e,SYMBOLIC Developments,2134,MOIZZIYAH DEVELOPERS L.L.C,1,1,project_vote,0.55,False,True
+69e64aeba85f45bbdc33df1b,Radiant Real Estate,1795,Radiant Star Properties LLC,0,0,brand_family,0.8,False,True
+69e64aeba85f45bbdc33df1b,Radiant Real Estate,1045,RADIANT STAR PROPERTIES L.L.C,2,0,brand_family,0.8,True,True
+69e65323a85f45bbdc346c4b,AQAAR,,,0,0,unmatched,0.0,False,True
+69e65372f0524e3cae9e9ef3,Al Mazaya Real Estate,903,AL MAZAYA REAL ESTATE FZ-LLC,33,0,exact_core,0.95,True,False
+69e65372f0524e3cae9e9ef3,Al Mazaya Real Estate,784,AL MAZAYA HOLDING COMPANY,9,0,exact_core,0.95,False,False
+69e65372f0524e3cae9e9ef3,Al Mazaya Real Estate,904,AL MAZAYA EMIRATES REAL ESTATE DEVELOPMENT OWNED BY MAZAYA ALGHAD ONE PERSON COMPANY L.L.C,4,0,brand_family,0.8,False,True
+69e9461987451abd74f6a200,Fakhruddin Properties,1415,FAKHRUDDIN PROPERTIES DEVELOPMENT L.L.C,6,4,name+project_vote,0.99,True,False
+69e9461987451abd74f6a200,Fakhruddin Properties,1798,FAKHRUDDIN AJMAL REAL ESTATE L.L.C,0,0,brand_family,0.8,False,True
+69eb0c44a85f45bbdc3b4f8c,Baraka Real Estate,,,0,0,unmatched,0.0,False,True
+69eb0cb987451abd74f8bf5f,Prestige One Developments,1614,PRESTIGE THE ONE REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.99,False,False
+69eb0cb987451abd74f8bf5f,Prestige One Developments,2073,PRESTIGE HARBOUR REAL ESTATE DEVELOPMENT L.L.C,2,2,name+project_vote,0.88,True,False
+69eb0cb987451abd74f8bf5f,Prestige One Developments,2257,PRESTIGE LUXE REAL ESTATE DEVELOPMENT L.L.C,2,1,name+project_vote,0.84,False,True
+69eb0cb987451abd74f8bf5f,Prestige One Developments,2020,PRESTIGE THE PARKWAY REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,False,True
+69eb0cb987451abd74f8bf5f,Prestige One Developments,2509,PRESTIGE SANCTUARY REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,False,True
+69eb0cb987451abd74f8bf5f,Prestige One Developments,1869,PRESTIGE THE WATERWAY REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,False,True
+69eb0cb987451abd74f8bf5f,Prestige One Developments,1856,PRESTIGE THE SEASIDE REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,False,True
+69eb0cb987451abd74f8bf5f,Prestige One Developments,1918,PRESTIGE GOLF RESIDENCES REAL ESTATE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+69eb0cb987451abd74f8bf5f,Prestige One Developments,2083,PRESTIGE THE BOULEVARD REAL ESTATE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+69eb0cb987451abd74f8bf5f,Prestige One Developments,1982,PRESTIGE SQUARE REAL ESTATE DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+69eb0cb987451abd74f8bf5f,Prestige One Developments,2699,PRESTIGE AVENUE REAL ESTATE DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+69eb0cb987451abd74f8bf5f,Prestige One Developments,1606,PRESTIGE ONE LUXURY REAL ESTATE L.L.C,2,0,brand_family,0.8,False,True
+69eb0cb987451abd74f8bf5f,Prestige One Developments,2611,PRESTIGE GARDENS REAL ESTATE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+69eb0cc5a85f45bbdc3b4f9e,Expo City Dubai,1565,Expo City Real Estate Development FZCO,11,0,exact_core,0.95,False,False
+69eb0cc5a85f45bbdc3b4f9e,Expo City Dubai,2421,Expo City Valley Apartments FZCO,3,1,name+project_vote,0.84,True,True
+69eb0cc5a85f45bbdc3b4f9e,Expo City Dubai,1571,EXPO CITY VALLEY DEVELOPMENT FZCO,2,0,brand_family,0.8,False,True
+69eb0cc5a85f45bbdc3b4f9e,Expo City Dubai,2621,Expo City Hills FZCO,1,0,brand_family,0.8,False,True
+69eb0cc5a85f45bbdc3b4f9e,Expo City Dubai,1574,Expo City Mangrove Residences Development FZCO,1,0,brand_family,0.8,False,True
+69eb0cc5a85f45bbdc3b4f9e,Expo City Dubai,1575,Expo City Sky Residences Development FZCO,1,0,brand_family,0.8,False,True
+69eb0cc5a85f45bbdc3b4f9e,Expo City Dubai,1576,Expo City Sidr Residences Development FZCO,1,0,brand_family,0.8,False,True
+69eb0cc5a85f45bbdc3b4f9e,Expo City Dubai,2197,EXPO CITY AL WAHA RESIDENCES DEVELOPMENT FZCO,2,0,brand_family,0.8,False,True
+69eb0cdb87451abd74f8bf67,SAMANA Developers,1229,SAMANA INTERNATIONAL REAL ESTATE DEVELOPMENT L.L.C,19,1,name+project_vote,0.99,False,False
+69eb0cdb87451abd74f8bf67,SAMANA Developers,1598,SAMANA SIGNATURE REAL ESTATE DEVELOPMENTS L.L.C,13,3,name+project_vote,0.92,True,False
+69eb0cdb87451abd74f8bf67,SAMANA Developers,2072,SAMANA PLATINUM REAL ESTATE DEVELOPMENT L.L.C,7,1,name+project_vote,0.84,False,True
+69eb0cdb87451abd74f8bf67,SAMANA Developers,1688,SAMANA STAR REAL ESTATE DEVELOPMENT L.L.C,8,0,brand_family,0.8,False,True
+69eb0cdb87451abd74f8bf67,SAMANA Developers,2587,SAMANA COLLECTA REAL ESTATE DEVELOPMENTS L.L.C,1,0,brand_family,0.8,False,True
+69eb0cdb87451abd74f8bf67,SAMANA Developers,2071,SAMANA PREMIUM REAL ESTATE DEVELOPMENT L.L.C,2,0,brand_family,0.8,False,True
+69eb0cdb87451abd74f8bf67,SAMANA Developers,2070,SAMANA ISLANDS REAL ESTATE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+69eb0cdb87451abd74f8bf67,SAMANA Developers,1344,SAMANA SI HOLDING LIMITED DUBAI BRANCH,5,0,brand_family,0.8,False,True
+69eb0cdb87451abd74f8bf67,SAMANA Developers,2589,SAMANA PRIME REAL ESTATE DEVELOPMENTS L.L.C,1,0,brand_family,0.8,False,True
+69eb0cdb87451abd74f8bf67,SAMANA Developers,1933,SAMANA WORLD REAL ESTATE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+69eb0d0df0524e3caea5ab4c,Beyond Developments,2758,BEYOND DEVELOPMENTS L.L.C,0,0,exact_core,0.95,False,False
+69eb0d0df0524e3caea5ab4c,Beyond Developments,2324, BEYOND 1 REAL ESTATE DEVELOPMENT L.L.C ,1,0,brand_family,0.8,False,True
+69eb0d0df0524e3caea5ab4c,Beyond Developments,2416,BEYOND VESPERA REAL ESTATE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+69eb0d0df0524e3caea5ab4c,Beyond Developments,2417,BEYOND DORADO REAL ESTATE DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+69eb0d0df0524e3caea5ab4c,Beyond Developments,1720,ESTATE GRAND REAL ESTATE DEVELOPMENT L.L.C,1,1,project_vote,0.55,True,True
+69eb0d0df0524e3caea5ab4c,Beyond Developments,2409,SANDY SHORES REAL ESTATE L.L.C S.O.C,1,1,project_vote,0.55,False,True
+69ef00512e1b1528b59a0776,Empire Developments,2585,EMPIRE ONE REAL ESTATE DEVELOPMENT L.L.C,0,0,exact_core,0.95,False,False
+69ef00512e1b1528b59a0776,Empire Developments,1794,EMPIRE REAL ESTATE DEVELOPMENTS L.L.C,2,0,exact_core,0.95,False,False
+69ef00512e1b1528b59a0776,Empire Developments,2542,EMPIRE GARDENS REAL ESTATE DEVELOPMENT L.L.C,2,1,name+project_vote,0.84,True,True
+69ef00512e1b1528b59a0776,Empire Developments,2046,EMPIRE CROWN REAL ESTATE DEVELOPMENT L.L.C,1,1,name+project_vote,0.84,False,True
+69ef00512e1b1528b59a0776,Empire Developments,1059,EMPIRE ARABIA REAL ESTATE DEVELOPERS L.L.C,2,0,brand_family,0.8,False,True
+69ef00512e1b1528b59a0776,Empire Developments,2465,EMPIRE PRIME REAL ESTATE DEVELOPMENT L.L.C,0,0,brand_family,0.8,False,True
+69ef0a55d948e43f37e377da,SOL Properties,999,S O L PROPERTIES DEVELOPMENT L.L.C,11,3,project_vote,0.9,True,False
+69efabb22d41823214c20de4,TruEstates.ai,,,0,0,unmatched,0.0,False,True
+69f311702d41823214c428f9,Arbesco,,,0,0,unmatched,0.0,False,True
+6a1febdd53f9197814183bc7,STAMN,1943,STAMN REAL ESTATE DEVELOPMENT L.L.C,4,3,name+project_vote,0.99,True,False
+6a1fef77e1604bf628c7b98d,ONE Developments,2045,ONE INTERNATIONAL REAL ESTATE DEVELOPMENT L.L.C,2,1,project_vote,0.55,True,True
+6a1ff0e0e1604bf628c7b9ac,ZOYA Development,1816,ZOYA ONE REAL ESTATE DEVELOPMENTS L.L.C,15,3,name+project_vote,0.99,True,False
+6a265e8153f919781418f2d1,ANAX Developments,1455,ANAX DEVELOPMENTS L.L.C,4,2,name+project_vote,0.99,True,False
+6a265e8153f919781418f2d1,ANAX Developments,2730,ANAX SKY DEVELOPMENTS L.L.C,0,0,brand_family,0.8,False,True
+6a579072fe35843ea13d672b,Deyaar,15,DEYAAR DEVELOPMENT (P.J.S.C),37,2,name+project_vote,0.99,True,False
+6a579072fe35843ea13d672b,Deyaar,1336,DEYAAR BAY REAL ESTATE DEVELOPMENT L.L.C,1,0,brand_family,0.8,False,True
+6a5f2b5b9afa048130351d3e,Qube Development,1692,QUBE DEVELOPMENT L.L.C,5,1,name+project_vote,0.99,True,False

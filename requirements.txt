@@ -1,0 +1,13 @@
+ipykernel==7.4.0
+jupyter==1.1.1
+jupyterlab==4.6.7
+nbconvert==7.17.2
+nbformat==5.11.1
+notebook==7.6.6
+pandas==3.1.2
+pymongo==4.20.2
+tabulate==0.10.0
+pyarrow==26.0.1
+boto3==1.44.22
+openpyxl==3.1.5
+rapidfuzz==3.14.7

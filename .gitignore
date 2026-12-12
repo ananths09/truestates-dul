@@ -1,0 +1,17 @@
+# Python env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Derived data: may contain PII sample values (D-004)
+data/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Secrets (R2 credentials etc.) - never commit; template is .env.example
+.env
+.env.*
+!.env.example

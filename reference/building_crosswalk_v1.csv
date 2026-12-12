@@ -1,0 +1,539 @@
+app_building_key,app_building_name,app_listings,app_place,app_lat,app_lon,dld_building_name_en,dld_project_number,dld_project_name_en,name_score,same_place,dist_km,confidence,method,needs_review
+zeezee tower,ZEEZEE TOWER,51,6acc4ec9f1c21095bd353db1,25.1146,55.19958,,,,,,,0.0,unmatched,True
+dc address harbour point,DC Address Harbour Point,13,6acc4ec9f1c21095bd353d62,25.20849,55.34299,,,,,,,0.0,unmatched,True
+ellington house 2,Ellington House 2,11,6acc4ec9f1c21095bd353dde,25.11797,55.25873,ELLINGTON HOUSE II,2464.0,ELLINGTON HOUSE II,100.0,True,1.34,0.99,matched,False
+palace beach residence tower 2,Palace Beach Residence Tower 2,10,6acc4ec9f1c21095bd353d97,25.10089,55.14328,Palace Beach Residence Tower 2,2240.0,Palace Beach Residence,100.0,True,0.06,0.99,matched,False
+dubai maritime city retail,Dubai Maritime City - Retail,9,6acc4ec9f1c21095bd353de2,25.26681,55.26146,,,,,,,0.0,unmatched,True
+al jazi,Al Jazi,9,6acc4ec9f1c21095bd353dbb,25.13122,55.1917,,,,,,,0.0,unmatched,True
+serenova,Serenova,8,6acc4ec9f1c21095bd353ddf,25.12,55.39484,Serenova,3208.0,Serenova,100.0,True,2.0,0.99,matched,False
+olivia residences,Olivia Residences,8,6acc4ec9f1c21095bd353db9,24.99813,55.16944,Olivia Residences,2752.0,Olivia Residences,100.0,False,0.08,0.85,matched,False
+al satwa central 1 dubai 4,Al Satwa Central 1 Dubai  - 4,8,6acc4ec9f1c21095bd353dae,25.2272,55.28057,,,,,,,0.0,unmatched,True
+wasl green park,Wasl Green Park,8,6acc4ec9f1c21095bd353dc8,25.18091,55.37351,Green Park,1123.0,GREEN PARK,80.0,False,25.19,0.3,candidate,True
+marriott residences barsha,Marriott Residences barsha,8,6acc4ec9f1c21095bd353db1,25.07988,55.24577,,,,,,,0.0,unmatched,True
+a r j properties ayal nasir building,A.R.J PROPERTIES ( AYAL NASIR BUILDING),7,6acc4ec9f1c21095bd353da0,25.27209,55.3027,,,,,,,0.0,unmatched,True
+marriott residences units three towers b 2,Marriott Residences units Three towers B-2,7,6acc4ec9f1c21095bd353db1,25.06024,55.21963,,,,,,,0.0,unmatched,True
+courtyard apartments,Courtyard Apartments,7,6acc4ec9f1c21095bd353d9f,25.22411,55.42514,CITY APARTMENTS,1682.0,CITY APARTMENTS,80.0,False,28.79,0.3,candidate,True
+ost 6,OST 6,6,6acc4ec9f1c21095bd353da3,25.08934,55.31616,,,,,,,0.0,unmatched,True
+arabian oryx house,Arabian Oryx House,6,6acc4ec9f1c21095bd353d62,25.09578,55.17233,,,,,,,0.0,unmatched,True
+karama gold,Karama Gold,6,6acc4ec9f1c21095bd353d62,25.23681,55.30331,,,,,,,0.0,unmatched,True
+al rimmal residences,Al Rimmal Residences,6,6acc4ec9f1c21095bd353dbf,25.21733,55.3247,,,,,,,0.0,unmatched,True
+sobha hartland waves opulenc,Sobha Hartland Waves Opulencе,6,6acc4ec9f1c21095bd353dbd,25.17469,55.30995,Sobha Hartland Waves Opulence,2564.0,Sobha Hartland Waves Opulence,98.2,True,1.12,0.99,matched,False
+hills park,Hills Park,5,6acc4ec9f1c21095bd353dde,25.10087,55.2443,Hills Park,2428.0,Hills Park,100.0,True,1.07,0.99,matched,False
+al nahda building,Al Nahda Building,5,6acc4ec9f1c21095bd353d62,25.3004,55.37374,Al Kaabi Building,,,82.4,False,1.81,0.55,candidate,True
+soulever by beyond,Soulever by Beyond,5,6acc4ec9f1c21095bd353de2,,,Soulever By Beyond Retails,4084.0,Soulever' By Beyond,81.8,False,,0.45,candidate,True
+peninsula two,Peninsula Two,5,6acc4ec9f1c21095bd353d9c,25.18563,55.26639,Peninsula Two,2318.0,Peninsula Two,100.0,True,0.7,0.99,matched,False
+sky gardens,Sky Gardens,5,6acc4ec9f1c21095bd353d62,25.2117,55.28279,,,,,,,0.0,unmatched,True
+the crest,The Crest,5,6acc4ec9f1c21095bd353dbd,25.1768,55.31371,The Crestmark,2832.0,THE CRESTMARK,81.8,False,4.24,0.45,candidate,True
+a r j properties centro building,A.R.J.PROPERTIES ( CENTRO BUILDING),5,6acc4ec9f1c21095bd353dae,25.16104,55.2328,,,,,,,0.0,unmatched,True
+jadeel 2,Jadeel 2,4,6acc4ec9f1c21095bd353dbb,25.13389,55.19148,Jadeel 2,2369.0,Jadeel -Madinat Jumeirah Living,100.0,False,,0.75,candidate,True
+sobha creek vistas tower a,Sobha Creek Vistas Tower A,4,6acc4ec9f1c21095bd353dbd,25.17968,55.30538,SOBHA CREEK VISTAS ? TOWER A,2066.0,Sobha Creek Vistas,100.0,True,1.64,0.99,matched,False
+elite downtown residence 2,Elite Downtown Residence 2,4,6acc4ec9f1c21095bd353d9b,25.18619,55.27759,,,,,,,0.0,unmatched,True
+fh residency,FH Residency,4,6acc4ec9f1c21095bd353df8,25.04006,55.18372,,,,,,,0.0,unmatched,True
+pearl house,Pearl House,4,6acc4ec9f1c21095bd353d9e,25.0538,55.21112,,,,,,,0.0,unmatched,True
+jumeirah residences emirates towers,Jumeirah Residences Emirates Towers,4,6acc4ec9f1c21095bd353d94,25.21735,55.28044,Jumeirah Residences Emirates Tower A,3820.0,Jumeirah Residences Emirates Towers,95.8,False,0.49,0.85,matched,False
+arbor view,Arbor View,4,6acc4ec9f1c21095bd353db1,25.06414,55.23005,ARBOR VIEW,2814.0,ARBOR VIEW,100.0,True,0.66,0.99,matched,False
+1 residences building 1,1 Residences Building 1,4,6acc4ec9f1c21095bd353da9,25.23238,55.29511,,,,,,,0.0,unmatched,True
+binghatti phantom,Binghatti Phantom,4,6acc4ec9f1c21095bd353d9e,25.05941,55.217,Binghatti Phantom,2958.0,Binghatti Phantom,100.0,False,1.25,0.85,matched,False
+330 riverside crescent,330 Riverside Crescent,4,6acc4ec9f1c21095bd353dbd,25.17147,55.32567,330 Riverside Crescent,2788.0,330 Riverside Crescent,100.0,False,1.13,0.85,matched,False
+upper house west,Upper House West,4,6acc4ec9f1c21095bd353d62,25.06624,55.14406,,,,,,,0.0,unmatched,True
+crest grande,Crest Grande,4,6acc4ec9f1c21095bd353dbd,25.17662,55.31207,,,,,,,0.0,unmatched,True
+mrg limited,MRG Limited,4,6acc4ec9f1c21095bd353dbf,25.22822,55.33809,,,,,,,0.0,unmatched,True
+jeera v,Jeera V,4,6acc4ec9f1c21095bd353df8,25.04389,55.19382,,,,,,,0.0,unmatched,True
+myrtle,Myrtle,3,6acc4ec9f1c21095bd353df0,25.20624,55.2592,Myrtle,2381.0,Myrtle,100.0,True,2.24,0.99,matched,False
+millennium binghatti residences,Millennium Binghatti Residences,3,6acc4ec9f1c21095bd353d9c,25.18069,55.269,Millennium Binghatti Residences Business Bay,2014.0,Millennium Binghatti Residences Business Bay,82.7,True,0.32,0.7,candidate,True
+one zaabeel tower,One Za'abeel Tower,3,6acc4ec9f1c21095bd353de8,25.22792,55.29226,One Za'abeel Tower,2388.0,One Za'abeel,100.0,False,,0.75,candidate,True
+park field tower 2,Park Field Tower 2,3,6acc4ec9f1c21095bd353dde,25.15268,55.2676,Park Field Tower 2,2404.0,Park Field,100.0,True,5.74,0.9,matched,False
+azizi riviera 18,Azizi Riviera 18,3,6acc4ec9f1c21095bd353d9d,25.17324,55.30114,Azizi Riviera 18,1996.0,Azizi Riviera 18,100.0,False,1.09,0.85,matched,False
+elan,Elan,3,6acc4ec9f1c21095bd353de5,25.02873,55.23256,,,,,,,0.0,unmatched,True
+marquis elegance,Marquis Elegance,3,6acc4ec9f1c21095bd353db1,25.05992,55.23528,MARQUIS ELEGANCE,2739.0,MARQUIS ELEGANCE,100.0,True,0.04,0.99,matched,False
+continents tower,Continents Tower,3,6acc4ec9f1c21095bd353d9e,25.04929,55.21572,CONTINENTAL TOWER,1380.0,Continental Tower,90.9,False,9.32,0.45,candidate,True
+regalia by deyaar,Regalia by Deyaar,3,6acc4ec9f1c21095bd353d9c,25.18523,55.29305,TRIA BY DEYAAR,2403.0,TRIA BY DEYAAR,83.9,False,11.31,0.3,candidate,True
+al nuaimi building,Al Nuaimi Building,3,6acc4ec9f1c21095bd353d62,25.09607,55.37261,Al Kaabi Building,,,80.0,False,21.01,0.3,candidate,True
+g07 morocco international city,G07 - MOROCCO - INTERNATIONAL CITY,3,6acc4ec9f1c21095bd353ddf,25.1634,55.41521,,,,,,,0.0,unmatched,True
+jannat,Jannat,3,6acc4ec9f1c21095bd353dc2,25.02363,55.18412,JANNAT,2725.0,JANNAT,100.0,False,1.77,0.85,matched,False
+azizi riviera 42,Azizi Riviera 42,3,6acc4ec9f1c21095bd353d9d,25.17531,55.31057,Azizi Riviera 42,2341.0,Azizi Riviera 42,100.0,False,1.2,0.85,matched,False
+ellington house 3,Ellington House 3,3,6acc4ec9f1c21095bd353dde,25.11566,55.25782,ELLINGTON HOUSE III,2581.0,ELLINGTON HOUSE III,100.0,True,1.2,0.99,matched,False
+fab building diba,FAB Building - Diba,3,6acc4ec9f1c21095bd353d62,,,,,,,,,0.0,unmatched,True
+azizi riviera 63,Azizi Riviera 63,2,6acc4ec9f1c21095bd353d9d,25.17351,55.31425,Azizi Riviera 63,2686.0,AZIZI RIVIERA 63,100.0,False,1.19,0.85,matched,False
+beach walk residences 1,Beach Walk Residences 1,2,6acc4ec9f1c21095bd353dd9,25.2985,55.296,Beach Walk Residences 1,3162.0,BEACH WALK RESIDENCES 1,100.0,True,0.8,0.99,matched,False
+bliss,Bliss,2,6acc4ec9f1c21095bd353d9a,25.0681,55.32666,,,,,,,0.0,unmatched,True
+district one villas,District One Villas,2,6acc4ec9f1c21095bd353dbd,25.16724,55.29232,,,,,,,0.0,unmatched,True
+palm beach towers 3,Palm Beach Towers 3,2,6acc4ec9f1c21095bd353db4,25.10119,55.15649,PALM BEACH TOWERS- 3,2449.0,Palm Beach Towers -3,100.0,True,3.9,0.9,matched,False
+the highbury,The Highbury,2,6acc4ec9f1c21095bd353dbd,25.1803,55.30647,The Highbury,2641.0,THE HIGHBURY,100.0,True,1.7,0.99,matched,False
+expo city mangrove residences,Expo City Mangrove Residences,2,6acc4ec9f1c21095bd353d62,24.95807,55.15264,,,,,,,0.0,unmatched,True
+liv marina,LIV Marina,2,6acc4ec9f1c21095bd353d97,25.08462,55.14409,LIV MARINA,2352.0,LIV MARINA,100.0,True,1.55,0.99,matched,False
+asayel 3,Asayel 3,2,6acc4ec9f1c21095bd353dbb,25.1328,55.19073,Asayel 3,2146.0,Asayel at Madinat Jumeirah Living,100.0,False,,0.75,candidate,True
+scala tower,Scala Tower,2,6acc4ec9f1c21095bd353d9c,25.18616,55.2858,THE SCALA TOWER,184.0,SCALA TOWER,84.6,True,1.48,0.7,candidate,True
+me do re tower,Me Do Re Tower,2,6acc4ec9f1c21095bd353d93,25.06514,55.13962,,,,,,,0.0,unmatched,True
+jadeel 3,Jadeel 3,2,6acc4ec9f1c21095bd353dbb,25.13344,55.19169,Jadeel 3,2369.0,Jadeel -Madinat Jumeirah Living,100.0,False,,0.75,candidate,True
+mar casa,Mar Casa,2,6acc4ec9f1c21095bd353de2,25.27185,55.2693,MAR CASA,2589.0,MAR CASA,100.0,False,0.51,0.85,matched,False
+collective 2 0 tower b,Collective 2.0 Tower B,2,6acc4ec9f1c21095bd353dde,25.11529,55.2479,Collective 2.0 Tower B,2107.0,Collective 2.0,100.0,True,0.22,0.99,matched,False
+jumeirah gate tower 1,Jumeirah Gate Tower 1,2,6acc4ec9f1c21095bd353dba,25.07231,55.12658,Jumeirah Gate Tower 1,1790.0,Jumeirah Gate,100.0,False,3.2,0.75,candidate,True
+the haven,The Haven,2,6acc4ec9f1c21095bd353da3,,,,,,,,,0.0,unmatched,True
+maimoon gardens tower b,Maimoon Gardens Tower B,2,6acc4ec9f1c21095bd353d9e,25.06731,55.21707,Maimoon Gardens Tower B,2412.0,Maimoon Gardens,100.0,False,0.01,0.85,matched,False
+belgravia heights 2,Belgravia Heights 2,2,6acc4ec9f1c21095bd353d9e,25.05288,55.21966,Belgravia Heights II,2064.0,BELGRAVIA HEIGHTS II,100.0,False,1.68,0.85,matched,False
+downtown views,Downtown Views,2,6acc4ec9f1c21095bd353de8,25.20122,55.28065,DOWNTOWN VIEWS,1642.0,DOWNTOWN VIEWS,100.0,False,0.46,0.85,matched,False
+golf residences by fortimo,Golf Residences by Fortimo,2,6acc4ec9f1c21095bd353dde,25.11672,55.2581,Golf Residences by Fortimo,2706.0,Golf Residences by Fortimo,100.0,True,1.25,0.99,matched,False
+five palm jumeriah,Five Palm Jumeriah,2,6acc4ec9f1c21095bd353db4,25.10446,55.14843,,,,,,,0.0,unmatched,True
+the polo residence c9,The Polo Residence C9,2,6acc4ec9f1c21095bd353d9d,25.11594,55.33331,THE POLO RESIDENCE - C9,1538.0,THE POLO RESIDENCE,100.0,False,5.27,0.75,candidate,True
+the st regis residences tower 1,The St. Regis Residences - Tower 1,2,6acc4ec9f1c21095bd353d9b,25.19509,55.27048,The St. Regis Residences - Tower 1,1816.0,"The St. Regis Residences, Downtown Dubai",100.0,True,0.29,0.99,matched,False
+nourelle,Nourelle,2,6acc4ec9f1c21095bd353dbb,25.13037,55.18788,,,,,,,0.0,unmatched,True
+340 riverside crescent,340 Riverside Crescent,2,6acc4ec9f1c21095bd353dbd,25.17238,55.32523,340 Riverside Crescent,3082.0,340 Riverside Crescent,100.0,False,1.02,0.85,matched,False
+liv lux,Liv Lux,2,6acc4ec9f1c21095bd353d97,25.08406,55.14131,LIV LUX,2502.0,LIV LUX,100.0,True,1.57,0.99,matched,False
+arista one,Arista One,2,6acc4ec9f1c21095bd353dae,25.22645,55.27703,Arista One,3546.0,Arista One,100.0,True,0.22,0.99,matched,False
+sobha hartland waves opulence,Sobha Hartland Waves Opulence,2,6acc4ec9f1c21095bd353dbd,25.17618,55.30948,Sobha Hartland Waves Opulence,2564.0,Sobha Hartland Waves Opulence,100.0,True,1.27,0.99,matched,False
+sobha hartland waves,Sobha Hartland Waves,2,6acc4ec9f1c21095bd353dbd,25.17653,55.30997,Sobha Hartland Waves,2239.0,Sobha Hartland Waves,100.0,True,1.32,0.99,matched,False
+sobha one tower d,Sobha One Tower D,2,6acc4ec9f1c21095bd353dbd,25.18285,55.33922,Sobha Orbis Tower D,3070.0,Sobha Orbis,83.3,False,18.8,0.3,candidate,True
+al msalli,Al Msalli,2,6acc4ec9f1c21095bd353db4,25.11251,55.14289,Al Msalli,,,100.0,True,1.19,0.99,matched,False
+sunrise bay tower 1,Sunrise Bay Tower 1,2,6acc4ec9f1c21095bd353d97,25.09688,55.13939,SUNRISE BAY Tower 1,2025.0,SUNRISE BAY,100.0,True,0.32,0.99,matched,False
+360 riverside crescent,360 Riverside Crescent,2,6acc4ec9f1c21095bd353dbd,25.17702,55.32613,360 Riverside Crescent,3079.0,360 Riverside Crescent,100.0,False,0.59,0.85,matched,False
+binghatti haven,Binghatti Haven,2,6acc4ec9f1c21095bd353d98,25.04399,55.21862,Binghatti Haven,3442.0,Binghatti Haven,100.0,True,0.02,0.99,matched,False
+azizi greenfield,Azizi Greenfield,2,6acc4ec9f1c21095bd353d9d,25.1544,55.28872,Azizi Greenfield,2035.0,Azizi Greenfield,100.0,False,1.86,0.85,matched,False
+lake view tower,Lake View Tower,2,6acc4ec9f1c21095bd353d93,25.06748,55.13825,PARK VIEW TOWER,1639.0,PARK VIEW TOWER,86.7,False,6.74,0.45,candidate,True
+binghatti apex,Binghatti Apex,2,6acc4ec9f1c21095bd353d9e,25.06527,55.20198,Binghatti Apex,3066.0,Binghatti Apex,100.0,False,0.25,0.85,matched,False
+equiti arcade,Equiti Arcade,2,6acc4ec9f1c21095bd353da2,25.03301,55.13955,EQUITI ARCADE,2491.0,EQUITI ARCADE,100.0,True,0.25,0.99,matched,False
+acacia,Acacia С,2,6acc4ec9f1c21095bd353dde,25.11255,55.24621,,,,,,,0.0,unmatched,True
+trinity by karma,Trinity by Karma,2,6acc4ec9f1c21095bd353db1,25.03579,55.24627,Trinity by Karma,2933.0,Trinity By Karma,100.0,True,2.94,0.99,matched,False
+al jazi 4,Al Jazi 4,2,6acc4ec9f1c21095bd353dbb,25.13103,55.1917,Al Jazi 4,2407.0,Al Jazi - Madinat Jumeriah Living,100.0,False,,0.75,candidate,True
+hillmont residences,Hillmont Residences,2,6acc4ec9f1c21095bd353d9e,25.05989,55.20303,Belmont Residences,2639.0,BELMONT RESIDENCES,86.5,False,3.4,0.45,candidate,True
+garden homes frond k,Garden Homes Frond K,2,6acc4ec9f1c21095bd353db4,25.11646,55.12736,,,,,,,0.0,unmatched,True
+binghatti crest,Binghatti Crest,2,6acc4ec9f1c21095bd353d9e,25.04884,55.20655,Binghatti Crest,2473.0,Binghatti Crest,100.0,False,1.18,0.85,matched,False
+azizi riviera 46,Azizi Riviera 46,2,6acc4ec9f1c21095bd353d9d,25.17207,55.3102,Azizi Riviera 46,2294.0,Azizi Riviera 46,100.0,False,0.85,0.85,matched,False
+sunrise bay tower 2,Sunrise Bay Tower 2,2,6acc4ec9f1c21095bd353d97,25.09782,55.13992,SUNRISE BAY Tower 2,2025.0,SUNRISE BAY,100.0,True,0.43,0.99,matched,False
+7 heaven,Seventh Heaven,2,6acc4ec9f1c21095bd353dcb,25.09914,55.31687,SEVENTH HEAVEN,1482.0,SEVENTH HEAVEN,100.0,True,0.91,0.99,matched,False
+the 8,The 8,2,6acc4ec9f1c21095bd353db4,25.11859,55.10921,THE 8,1617.0,THE 8,100.0,True,1.75,0.99,matched,False
+al khawaneej 1,Al Khawaneej 1,2,6acc4ec9f1c21095bd353dd0,25.24765,55.48543,,,,,,,0.0,unmatched,True
+10 oxford,10 Oxford,2,6acc4ec9f1c21095bd353d9e,25.06381,55.20416,,,,,,,0.0,unmatched,True
+expo city sidr residences,Expo City Sidr Residences,2,6acc4ec9f1c21095bd353d62,,,,,,,,,0.0,unmatched,True
+grande,Grande,2,6acc4ec9f1c21095bd353d9b,25.19486,55.27126,Grande,2053.0,Grande,100.0,True,0.29,0.99,matched,False
+beach mansion tower 1,Beach Mansion Tower 1,2,6acc4ec9f1c21095bd353d97,25.09996,55.14118,BEACH MANSION - TOWER 1,2286.0,Beach Mansion,100.0,True,0.21,0.99,matched,False
+shamsa townhouse,Shamsa Townhouse,2,6acc4ec9f1c21095bd353d62,24.96418,55.16464,,,,,,,0.0,unmatched,True
+maimoon gardens tower a,Maimoon Gardens Tower A,2,6acc4ec9f1c21095bd353d9e,25.06781,55.21695,Maimoon Gardens Tower A,2412.0,Maimoon Gardens,100.0,False,0.07,0.85,matched,False
+park views residences a,Park Views Residences A,2,6acc4ec9f1c21095bd353da9,25.23188,55.29411,Park Views Residences A,2630.0,Park Views Residences A,100.0,True,0.3,0.99,matched,False
+moor at creek beach building 1,Moor at Creek Beach Building 1,2,6acc4ec9f1c21095bd353deb,25.20407,55.35275,Creek Beach - Moor Building 1,2555.0,Creek Beach - Canopy - Moor,94.7,True,0.77,0.85,matched,False
+discovery gardens bldg 33,DISCOVERY GARDENS BLDG 33,2,6acc4ec9f1c21095bd353df2,25.035,55.15185,,,,,,,0.0,unmatched,True
+boulevard point,Boulevard Point,2,6acc4ec9f1c21095bd353d9b,25.19328,55.28102,Boulevard Point,1405.0,Boulevard Point,100.0,True,1.12,0.99,matched,False
+topaz avenue,Topaz Avenue,2,6acc4ec9f1c21095bd353da2,25.01951,55.14006,TOPAZ AVENUE,,,100.0,True,1.8,0.99,matched,False
+dubai hills fairway vistas,Dubai Hills -Fairway Vistas,2,6acc4ec9f1c21095bd353d62,25.11259,55.26491,,,,,,,0.0,unmatched,True
+excel residence,Excel Residence,2,6acc4ec9f1c21095bd353d62,,,Celia Residence,2426.0,CELIA RESIDENCE,86.7,False,,0.45,candidate,True
+mulberry 2 building a2,Mulberry 2 Building A2,2,6acc4ec9f1c21095bd353dde,25.11,55.24918,,,,,,,0.0,unmatched,True
+dcr harbour views,DCR Harbour Views,2,6acc4ec9f1c21095bd353d62,25.20712,55.34629,,,,,,,0.0,unmatched,True
+executive tower c,Executive Tower C,2,6acc4ec9f1c21095bd353d9c,25.19058,55.26612,,,,,,,0.0,unmatched,True
+la tilia,La Tilia,2,6acc4ec9f1c21095bd353de7,25.06788,55.34553,,,,,,,0.0,unmatched,True
+terrace apartments,Terrace Apartments,2,6acc4ec9f1c21095bd353d9f,25.22289,55.42622,TERRACED APARTMENTS,,,97.3,True,0.8,0.99,matched,False
+diamond views 4,Diamond Views 4,2,6acc4ec9f1c21095bd353d9e,,,DIAMOND VIEWS 4,218.0,DIAMOND VIEWS 4,100.0,False,,0.75,candidate,True
+riviera beachfront,Riviera Beachfront,2,6acc4ec9f1c21095bd353d9d,25.17354,55.31202,,,,,,,0.0,unmatched,True
+safi apartments 1a,Safi Apartments 1A,2,6acc4ec9f1c21095bd353da5,25.01115,55.28808,Marina Apartments 1,1297.0,MARINA RESIDENCE,81.1,False,20.51,0.3,candidate,True
+alma gardens,Alma Gardens,2,6acc4ec9f1c21095bd353db0,25.10328,55.37145,Alma Gardens,3454.0,Alma Gardens,100.0,False,0.5,0.85,matched,False
+the matrix,The Matrix,2,6acc4ec9f1c21095bd353d98,25.19276,55.282,The Matrix,99.0,THE MATRIX,100.0,True,17.93,0.75,candidate,True
+opal tower,Opal Tower,2,6acc4ec9f1c21095bd353d9c,25.18564,55.27567,Opal Tower,487.0,OPAL TOWER,100.0,True,0.57,0.99,matched,False
+azizi riviera 1,Azizi Riviera 1,2,6acc4ec9f1c21095bd353d9d,25.1732,55.29889,Azizi Riviera 1,1958.0,Azizi Riviera 1,100.0,False,1.22,0.85,matched,False
+ghafli tower a,Ghafli Tower A,2,6acc4ec9f1c21095bd353d62,25.3273,55.37861,,,,,,,0.0,unmatched,True
+discovery gardens zen 3 bldg 10 residential,Discovery Gardens Zen 3 Bldg 10 - Residential,2,6acc4ec9f1c21095bd353d62,25.0501,55.13385,,,,,,,0.0,unmatched,True
+azizi riviera 3,Azizi Riviera 3,2,6acc4ec9f1c21095bd353d9d,25.17418,55.29885,Azizi Riviera 3,1951.0,Azizi Riviera 3,100.0,False,1.31,0.85,matched,False
+azizi riviera 16,Azizi Riviera 16,2,6acc4ec9f1c21095bd353d9d,25.17258,55.30223,Azizi Riviera 16,1928.0,Azizi Riviera 16,100.0,False,0.97,0.85,matched,False
+golf trails,Golf Trails,2,6acc4ec9f1c21095bd353dc3,24.86447,55.13823,Golf Trails,4523.0,Golf Trails,100.0,True,0.54,0.99,matched,False
+park gate residence a,Park Gate Residence A,2,6acc4ec9f1c21095bd353da9,25.23331,55.29528,,,,,,,0.0,unmatched,True
+viridian,Viridian,2,6acc4ec9f1c21095bd353df0,25.20261,55.26196,Viridian,2324.0,Viridian,100.0,True,2.06,0.99,matched,False
+bluewaters bay building 2,Bluewaters Bay Building 2,2,6acc4ec9f1c21095bd353def,25.07402,55.12372,Bluewaters Bay - Building 2,2530.0,Bluewaters Bay,100.0,False,3.17,0.75,candidate,True
+bayshore,Bayshore,2,6acc4ec9f1c21095bd353deb,25.20103,55.34924,,,,,,,0.0,unmatched,True
+ra1n residence,RA1N Residence,2,6acc4ec9f1c21095bd353d9e,25.05547,55.22026,RA1N Residence,2635.0,RA1N Residence,100.0,False,1.63,0.85,matched,False
+palace residences,Palace Residences,2,6acc4ec9f1c21095bd353deb,25.18535,55.33452,Palace Residences,2128.0,Palace Residences - Dubai Creek Harbour,100.0,True,2.5,0.99,matched,False
+upper house east,Upper House East,2,6acc4ec9f1c21095bd353d62,25.06697,55.14458,,,,,,,0.0,unmatched,True
+one park central,One Park Central,2,6acc4ec9f1c21095bd353d9e,25.05601,55.20244,Central Park,,,85.7,False,0.42,0.55,candidate,True
+la maison building,La Maison Building,2,6acc4ec9f1c21095bd353da9,,,,,,,,,0.0,unmatched,True
+nad al sheba gardens 1,Nad Al Sheba Gardens 1,2,6acc4ec9f1c21095bd353dbe,25.13837,55.30253,,,,,,,0.0,unmatched,True
+nakheel townhouse,Nakheel Townhouse,1,6acc4ec9f1c21095bd353de1,25.0561,55.21711,,,,,,,0.0,unmatched,True
+azizi riviera 44,Azizi Riviera 44,1,6acc4ec9f1c21095bd353d9d,25.17269,55.30945,Azizi Riviera 44,2296.0,Azizi Riviera 44,100.0,False,0.89,0.85,matched,False
+the oasis lavita,The Oasis - Lavita,1,6acc4ec9f1c21095bd353e00,25.00056,55.20301,,,,,,,0.0,unmatched,True
+salva the heights,Salva The Heights,1,6acc4ec9f1c21095bd353db9,24.9617,55.23715,,,,,,,0.0,unmatched,True
+binghatti hillcrest,Binghatti Hillcrest,1,6acc4ec9f1c21095bd353db1,25.06678,55.23419,BINGHATTI HILLCREST,4105.0,Binghatti Hillcrest,100.0,True,0.75,0.99,matched,False
+elite sports residence 3,Elite Sports Residence 3,1,6acc4ec9f1c21095bd353d98,25.04388,55.21619,Elite Residences 3,331.0,ELITE 3 SPORTS RESIDENCE,85.7,True,0.33,0.7,candidate,True
+the residence 8,The Residence 8,1,6acc4ec9f1c21095bd353d9b,25.19146,55.27444,,,,,,,0.0,unmatched,True
+elar1s sky,Elar1s Sky,1,6acc4ec9f1c21095bd353df8,25.04159,55.18633,,,,,,,0.0,unmatched,True
+palm jebel ali frond e,Palm Jebel Ali - Frond E,1,6acc4ec9f1c21095bd353dfd,25.00999,54.98615,,,,,,,0.0,unmatched,True
+azizi riviera 48,Azizi Riviera 48,1,6acc4ec9f1c21095bd353d9d,25.17324,55.31098,Azizi Riviera 48,2126.0,Azizi Riviera 48,100.0,False,1.0,0.85,matched,False
+afnan district,Afnan District,1,6acc4ec9f1c21095bd353dc2,25.02898,55.17912,,,,,,,0.0,unmatched,True
+the crescent tower b,The Crescent Tower B,1,6acc4ec9f1c21095bd353dc2,25.03482,55.2018,THE CRESCENT  B,447.0,THE CRESCENT,82.4,False,1.22,0.55,candidate,True
+shakespeare circus 1,Shakespeare Circus 1,1,6acc4ec9f1c21095bd353dfc,,,,,,,,,0.0,unmatched,True
+mareva 2 the oasis,Mareva 2 The Oasis,1,6acc4ec9f1c21095bd353e00,24.99395,55.24088,,,,,,,0.0,unmatched,True
+azizi riviera 43,Azizi Riviera 43,1,6acc4ec9f1c21095bd353d9d,25.17312,55.30921,Azizi Riviera 43,2342.0,Azizi Riviera 43,100.0,False,0.93,0.85,matched,False
+aura gardens,Aura Gardens,1,6acc4ec9f1c21095bd353de5,25.02958,55.22866,Alma Gardens,3454.0,Alma Gardens,83.3,False,16.09,0.3,candidate,True
+azizi grand,Azizi Grand,1,6acc4ec9f1c21095bd353d98,25.03874,55.20357,Azizi Grand,2036.0,Azizi Grand,100.0,True,1.57,0.99,matched,False
+altai tower,Altai Tower,1,6acc4ec9f1c21095bd353df8,25.0331,55.17348,ALTAI TOWER,2636.0,ALTAI TOWER,100.0,True,0.81,0.99,matched,False
+azizi riviera 31,Azizi Riviera 31,1,6acc4ec9f1c21095bd353d9d,25.17098,55.30607,Azizi Riviera 31,2231.0,Azizi Riviera 31,100.0,False,0.67,0.85,matched,False
+reef residence,Reef Residence,1,6acc4ec9f1c21095bd353d9e,25.04754,55.21087,REEF RESIDENCE,1587.0,REEF RESIDENCE,100.0,False,1.45,0.85,matched,False
+elitz by danube building 1,Elitz By Danube Building 1,1,6acc4ec9f1c21095bd353d9e,25.06461,55.21776,,,,,,,0.0,unmatched,True
+vista by prestige one,Vista by Prestige One,1,6acc4ec9f1c21095bd353d98,25.0402,55.21662,Vista By Prestige One,2661.0,Vista by Prestige One,100.0,True,0.29,0.99,matched,False
+azizi riviera 40,Azizi Riviera 40,1,6acc4ec9f1c21095bd353d9d,25.17386,55.3107,Azizi Riviera 40,2125.0,Azizi Riviera 40,100.0,False,1.05,0.85,matched,False
+v1ter residence,V1ter Residence,1,6acc4ec9f1c21095bd353d9e,25.05749,55.22031,V1TER RESIDENCE,2710.0,V1TER Residence,100.0,False,1.6,0.85,matched,False
+city walk residential building 7,City Walk Residential Building 7,1,6acc4ec9f1c21095bd353df0,25.20149,55.26449,Citywalk Residential Building 7,,,85.7,True,2.14,0.7,candidate,True
+savanna at creek beach tower 2,Savanna at Creek Beach Tower 2,1,6acc4ec9f1c21095bd353deb,25.20473,55.3508,,,,,,,0.0,unmatched,True
+1 central hotel apartments,First Central Hotel Apartments,1,6acc4ec9f1c21095bd353dd4,25.09783,55.17462,,,,,,,0.0,unmatched,True
+residences 1,Residences 1,1,6acc4ec9f1c21095bd353dbd,25.1571,55.28263,Residences_E1,,,96.0,False,4.14,0.75,candidate,True
+dolphin tower,Dolphin Tower,1,6acc4ec9f1c21095bd353d9c,25.18529,55.28364,DOLPHIN TOWER,2087.0,Dolphin Tower,100.0,True,1.24,0.99,matched,False
+bellevue tower 1,Bellevue Tower 1,1,6acc4ec9f1c21095bd353d9b,25.18731,55.2757,Bellevue Towers-1,1580.0,BELLEVUE TOWERS,97.0,True,0.82,0.99,matched,False
+sky residences,Sky Residences,1,6acc4ec9f1c21095bd353d62,24.95759,55.14953,SWAY RESIDENCES,,,89.7,False,20.02,0.45,candidate,True
+azizi riviera 7,Azizi Riviera 7,1,6acc4ec9f1c21095bd353d9d,25.17334,55.30569,Azizi Riviera 7,1940.0,Azizi Riviera 7,100.0,False,0.94,0.85,matched,False
+sobha creek vistas reserve tower b,Sobha Creek Vistas Reserve Tower B,1,6acc4ec9f1c21095bd353dbd,25.17953,55.30471,SOBHA CREEK VISTAS - TOWER B,2066.0,Sobha Creek Vistas,86.7,True,1.63,0.7,candidate,True
+p 15,P-15,1,6acc4ec9f1c21095bd353ddf,25.16005,55.40491,P-15,,,100.0,True,0.11,0.99,matched,False
+century tower,Century Tower,1,6acc4ec9f1c21095bd353d9c,25.39184,55.4315,,,,,,,0.0,unmatched,True
+azizi riviera 9,Azizi Riviera 9,1,6acc4ec9f1c21095bd353d9d,25.17132,55.30305,Azizi Riviera 9,2068.0,Azizi Riviera 9,100.0,False,0.81,0.85,matched,False
+moss at verdes,Moss at Verdes,1,6acc4ec9f1c21095bd353d62,25.07993,55.37574,,,,,,,0.0,unmatched,True
+address residences zabeel 3,Address Residences Zabeel 3,1,6acc4ec9f1c21095bd353de8,25.22588,55.29427,Address Residences Zabeel Tower 3,2957.0,Address Residences Zabeel,90.0,False,5.49,0.6,candidate,True
+sahara living,Sahara Living,1,6acc4ec9f1c21095bd353df3,24.89016,55.06972,,,,,,,0.0,unmatched,True
+ostra palace,Ostra Palace,1,6acc4ec9f1c21095bd353e00,24.99454,55.21237,,,,,,,0.0,unmatched,True
+catch residences by igo,Catch Residences by IGO,1,6acc4ec9f1c21095bd353d9e,25.0558,55.22072,CATCH RESIDENCES BY IGO,2339.0,Catch Residences By IGO,100.0,False,1.67,0.85,matched,False
+garden apartments,Garden Apartments,1,6acc4ec9f1c21095bd353d9f,25.22394,55.42346,GARDEN APARTMENTS,,,100.0,True,0.5,0.99,matched,False
+nad al sheba 1,Nad Al Sheba 1,1,6acc4ec9f1c21095bd353dbe,25.15971,55.30967,,,,,,,0.0,unmatched,True
+lamtara 2,Lamtara 2,1,6acc4ec9f1c21095bd353dbb,25.13683,55.18845,Lamaa 2,2471.0,Lamaa,87.5,False,,0.45,candidate,True
+creek horizon tower 2,Creek Horizon Tower 2,1,6acc4ec9f1c21095bd353deb,25.20652,55.34509,CREEK HORIZON TOWER 2,1772.0,CREEK HORIZON,100.0,True,0.1,0.99,matched,False
+the 100,The 100,1,6acc4ec9f1c21095bd353d9d,25.15456,55.28952,,,,,,,0.0,unmatched,True
+skyhills residences 2,Skyhills Residences 2,1,6acc4ec9f1c21095bd353dda,25.05588,55.20012,Skyhills Residences - 2,1643.0,Skyhills I by HRE,100.0,True,5.03,0.9,matched,False
+naya at district one,Naya at District One,1,6acc4ec9f1c21095bd353dbd,25.15544,55.28594,,,,,,,0.0,unmatched,True
+central park building 1,Central Park Building 1,1,6acc4ec9f1c21095bd353df0,25.20439,55.26135,Central Park - Building 1,2147.0,Central Park at City Walk -Building 1,100.0,True,2.18,0.99,matched,False
+moor at creek beach building 4,Moor at Creek Beach Building 4,1,6acc4ec9f1c21095bd353deb,25.20372,55.35277,Creek Beach - Moor Building 4,2555.0,Creek Beach - Canopy - Moor,94.7,True,0.78,0.85,matched,False
+villa pera,Villa Pera,1,6acc4ec9f1c21095bd353d9e,25.05707,55.19883,VILLA PERA,723.0,VILLA PERA,100.0,False,0.63,0.85,matched,False
+address residence zabeel 3,Address Residence Zabeel 3,1,6acc4ec9f1c21095bd353de8,25.22581,55.29421,Address Residences Zabeel Tower 3,2957.0,Address Residences Zabeel,88.1,False,5.48,0.6,candidate,True
+la voile building 1,La Voile Building 1,1,6acc4ec9f1c21095bd353db7,25.23749,55.25517,La Voile - Building 1,2181.0,Port De La Mer - La Voile,100.0,False,2.06,0.85,matched,False
+azizi riviera 4,Azizi Riviera 4,1,6acc4ec9f1c21095bd353d9d,25.17318,55.30001,Azizi Riviera 4,1942.0,Azizi Riviera 4,100.0,False,1.15,0.85,matched,False
+equestra,Equestra,1,6acc4ec9f1c21095bd353db9,24.9718,55.21453,,,,,,,0.0,unmatched,True
+al manara tower,Al Manara Tower,1,6acc4ec9f1c21095bd353df8,25.0435,55.19356,AL MANARA TOWER,1706.0,AL MANARAH TOWER,100.0,True,1.59,0.99,matched,False
+park horizon tower 2,Park Horizon Tower 2,1,6acc4ec9f1c21095bd353dde,25.10574,55.24536,Park Horizon - Tower 2,2483.0,Park Horizon,100.0,True,0.49,0.99,matched,False
+sherlock house,Sherlock House,1,6acc4ec9f1c21095bd353dfc,25.04654,55.24632,,,,,,,0.0,unmatched,True
+chevalia estate,Chevalia Estate,1,6acc4ec9f1c21095bd353db9,24.97372,55.22082,,,,,,,0.0,unmatched,True
+garden homes frond b,Garden Homes Frond B,1,6acc4ec9f1c21095bd353db4,25.11179,55.1305,,,,,,,0.0,unmatched,True
+sobha estates,Sobha Estates,1,6acc4ec9f1c21095bd353dbd,25.17832,55.32915,,,,,,,0.0,unmatched,True
+address harbour point tower 2,Address Harbour Point Tower 2,1,6acc4ec9f1c21095bd353deb,25.20949,55.34375,ADDRESS HARBOUR POINT TOWER 2,1870.0,ADDRESS HARBOUR POINT,100.0,True,0.46,0.99,matched,False
+kensington manor,Kensington Manor,1,6acc4ec9f1c21095bd353de1,25.04788,55.20772,KENSINGTON MANOR,637.0,KNIGHT BRIDGE COURT & KENSNGTON MANOR,100.0,False,1.31,0.85,matched,False
+elvira at dubai hills estate,Elvira at Dubai Hills Estate,1,6acc4ec9f1c21095bd353dde,25.10764,55.24264,,,,,,,0.0,unmatched,True
+capri 2,Capri 2,1,6acc4ec9f1c21095bd353db9,24.97633,55.23246,CAPRIA 2,3524.0,CAPRIA EAST,93.3,False,15.71,0.45,candidate,True
+erin,Erin,1,6acc4ec9f1c21095bd353df0,25.20358,55.25876,Erin,2556.0,Erin,100.0,True,1.96,0.99,matched,False
+trafalgar tower,Trafalgar Tower,1,6acc4ec9f1c21095bd353ddf,25.1639,55.4067,,,,,,,0.0,unmatched,True
+sidra 2,Sidra 2,1,6acc4ec9f1c21095bd353dde,25.10158,55.24839,,,,,,,0.0,unmatched,True
+azizi riviera 8,Azizi Riviera 8,1,6acc4ec9f1c21095bd353d9d,25.17274,55.30721,Azizi Riviera 8,1995.0,Azizi Riviera 8,100.0,False,0.86,0.85,matched,False
+v1ter residences,V1ter Residences,1,6acc4ec9f1c21095bd353d9e,25.0574,55.22035,V1TER RESIDENCE,2710.0,V1TER Residence,96.8,False,1.6,0.85,matched,False
+boulevard crest residences,Boulevard Crest Residences,1,6acc4ec9f1c21095bd353d9b,25.193,55.278,,,,,,,0.0,unmatched,True
+park horizon tower 1,Park Horizon Tower 1,1,6acc4ec9f1c21095bd353dde,25.10555,55.24522,Park Horizon - Tower 1,2483.0,Park Horizon,100.0,True,0.47,0.99,matched,False
+parkside views,Parkside Views,1,6acc4ec9f1c21095bd353dde,25.31318,55.47011,Parkside Views,2728.0,Parkside Views,100.0,True,31.59,0.75,candidate,True
+design quarter tower a,Design Quarter Tower A,1,6acc4ec9f1c21095bd353d62,25.18991,55.29547,Design Quarter - Tower A,2607.0,DESIGN QUARTER,100.0,False,2.41,0.85,matched,False
+cedarwood estates,Cedarwood Estates,1,6acc4ec9f1c21095bd353d62,25.00202,55.1816,,,,,,,0.0,unmatched,True
+vera residences,Vera Residences,1,6acc4ec9f1c21095bd353d9c,25.1874,55.28293,REVA RESIDENCES,2018.0,REVA RESIDENCES,86.7,True,1.27,0.7,candidate,True
+lamaa building 1,Lamaa Building 1,1,6acc4ec9f1c21095bd353dbb,25.13734,55.18932,Lacina Building 1,3336.0,Lacina,84.8,False,14.71,0.3,candidate,True
+lamaa building 4,Lamaa Building 4,1,6acc4ec9f1c21095bd353dbb,25.13039,55.19271,,,,,,,0.0,unmatched,True
+meriva sunset,Meriva Sunset,1,6acc4ec9f1c21095bd353dd9,25.31412,55.31987,MERIVA SUNSET,4346.0,THE MERIVA COLLECTION,100.0,True,0.11,0.99,matched,False
+bayz 101 by danube,Bayz 101 by Danube,1,6acc4ec9f1c21095bd353d9c,25.1913,55.26193,Bayz 101 By Danube,2927.0,Bayz 101 By Danube,100.0,True,1.38,0.99,matched,False
+trillionaire residences,Trillionaire Residences,1,6acc4ec9f1c21095bd353d9c,25.18414,55.28046,,,,,,,0.0,unmatched,True
+adress harbour point tower 2,Adress Harbour Point Tower 2,1,6acc4ec9f1c21095bd353deb,25.20861,55.34321,ADDRESS HARBOUR POINT TOWER 2,1870.0,ADDRESS HARBOUR POINT,98.2,True,0.39,0.99,matched,False
+binghatti canal,Binghatti Canal,1,6acc4ec9f1c21095bd353d9c,,,Binghatti Canal,2366.0,Binghatti Canal,100.0,True,,0.9,matched,False
+azizi park avenue,Azizi Park Avenue,1,6acc4ec9f1c21095bd353d9d,25.16556,55.30587,Azizi Park Avenue,2038.0,Azizi Park Avenue,100.0,False,0.97,0.85,matched,False
+the community,The Community,1,6acc4ec9f1c21095bd353df8,25.04103,55.18561,The Community,1592.0,The Community,100.0,True,0.74,0.99,matched,False
+collective tower 1,Collective Tower 1,1,6acc4ec9f1c21095bd353dde,25.09946,55.24415,Collective Tower 1,2047.0,Collective,100.0,True,1.64,0.99,matched,False
+azizi mirage 1,Azizi Mirage 1,1,6acc4ec9f1c21095bd353ddb,25.03672,55.23761,Azizi Mirage 1,2034.0,Azizi Mirage 1,100.0,True,0.25,0.99,matched,False
+hyde residences,Hyde Residences,1,6acc4ec9f1c21095bd353dde,25.10388,55.242,DEZIRE RESIDENCES,1725.0,DEZIRE RESIDENCES,81.2,False,6.23,0.45,candidate,True
+golf tower 1,Golf Tower 1,1,6acc4ec9f1c21095bd353e01,25.09247,55.16803,Golf Dale - Tower 1,3427.0,Golf Dale,82.8,False,25.96,0.3,candidate,True
+sobha creek vistas grande,Sobha Creek Vistas Grande,1,6acc4ec9f1c21095bd353dbd,25.17965,55.30301,Sobha Creek Vistas Grande,2458.0,Sobha Creek Vistas Grande,100.0,True,1.68,0.99,matched,False
+european,European,1,6acc4ec9f1c21095bd353d98,25.03776,55.22178,EUROPEAN,323.0,CANAL RESIDENCE WEST (PHASE 1),100.0,True,0.56,0.99,matched,False
+the edge tower a,The Edge Tower A,1,6acc4ec9f1c21095bd353d9c,25.18759,55.26867,,,,,,,0.0,unmatched,True
+the polo townhouses,The Polo Townhouses,1,6acc4ec9f1c21095bd353d9d,25.14292,55.29444,,,,,,,0.0,unmatched,True
+district one phase 3,District One Phase III,1,6acc4ec9f1c21095bd353dbd,25.16199,55.28773,,,,,,,0.0,unmatched,True
+canal front residence 2,Canal Front Residence 2,1,6acc4ec9f1c21095bd353dbc,25.18559,55.24957,,,,,,,0.0,unmatched,True
+the prism,The Prism,1,6acc4ec9f1c21095bd353d9c,25.1875,55.2611,THE PRISM,589.0,THE PRISM,100.0,True,1.26,0.99,matched,False
+sobha orbis tower g,Sobha Orbis Tower G,1,6acc4ec9f1c21095bd353dfc,25.0484,55.24928,Sobha Orbis Tower G,3070.0,Sobha Orbis,100.0,True,2.07,0.99,matched,False
+golden dream tower 1,Golden Dream Tower 1,1,6acc4ec9f1c21095bd353d9e,25.05268,55.20005,GOLDEN DREAM TOWER 1,,,100.0,False,0.86,0.85,matched,False
+sobha orbis tower e,Sobha Orbis Tower E,1,6acc4ec9f1c21095bd353dfc,25.04838,55.24933,Sobha Orbis Tower E,3070.0,Sobha Orbis,100.0,True,2.08,0.99,matched,False
+bella,Bella,1,6acc4ec9f1c21095bd353db4,25.11543,55.10933,,,,,,,0.0,unmatched,True
+avita,Avita,1,6acc4ec9f1c21095bd353db4,25.11543,55.10933,Vista,3420.0,Mayfair Nexus by Seven Mayfair,80.0,False,,0.45,candidate,True
+malta,Malta,1,6acc4ec9f1c21095bd353db2,25.00434,55.23113,Altan,3608.0,Altan,80.0,False,25.13,0.3,candidate,True
+the burlington,The Burlington,1,6acc4ec9f1c21095bd353d9c,25.18512,55.26452,BURLINGTON TOWER,46.0,BURLINGTON TOWER,86.7,True,0.83,0.7,candidate,True
+sway residences,Sway Residences,1,6acc4ec9f1c21095bd353dde,25.11196,55.25126,SWAY RESIDENCES,,,100.0,True,0.16,0.99,matched,False
+marriott residences jlt,Marriott Residences JLT,1,6acc4ec9f1c21095bd353d62,25.07224,55.1411,,,,,,,0.0,unmatched,True
+roxana residences,Roxana Residences,1,6acc4ec9f1c21095bd353d9e,25.05716,55.21737,ROXANA RESIDENCE - A,1844.0,ROXANA RESIDENCE,91.4,False,1.31,0.7,candidate,True
+la vie,La Vie,1,6acc4ec9f1c21095bd353dba,25.07966,55.13468,La Vie,2190.0,La Vie,100.0,False,2.14,0.85,matched,False
+park lane tower,Park Lane Tower,1,6acc4ec9f1c21095bd353d9c,25.10972,55.24274,Park Lane ? Townhouses,2775.0,Park Lane,80.0,False,0.01,0.55,candidate,True
+west 2,West 2,1,6acc4ec9f1c21095bd353d98,25.03739,55.2226,,,,,,,0.0,unmatched,True
+b2b tower,B2B Tower,1,6acc4ec9f1c21095bd353d9c,25.19117,55.28495,,,,,,,0.0,unmatched,True
+sky bay hotel,Sky Bay Hotel,1,6acc4ec9f1c21095bd353d9c,25.18931,55.28901,SKY BAY HOTEL,1909.0,SKY BAY HOTEL,100.0,True,1.91,0.99,matched,False
+binghatti skyrise tower c,Binghatti Skyrise Tower C,1,6acc4ec9f1c21095bd353d9c,25.1818,55.27271,Binghatti Skyrise - TOWER C,3349.0,Binghatti Skyrise,100.0,True,0.01,0.99,matched,False
+palmiera collective,Palmiera Collective,1,6acc4ec9f1c21095bd353e00,25.00731,55.20853,,,,,,,0.0,unmatched,True
+socio at dubai hills estate tower 1,Socio at Dubai Hills Estate Tower 1,1,6acc4ec9f1c21095bd353dde,25.11354,55.24842,,,,,,,0.0,unmatched,True
+parkside grove,Parkside Grove,1,6acc4ec9f1c21095bd353dde,25.1105,55.247,,,,,,,0.0,unmatched,True
+marsa plaza core 2,Marsa Plaza -  Core 2,1,6acc4ec9f1c21095bd353d62,,,Marsa Plaza - Core 2,,,100.0,False,,0.75,candidate,True
+lime gardens,Lime Gardens,1,6acc4ec9f1c21095bd353dde,25.10615,55.2457,Lime Gardens,2418.0,Lime Gardens,100.0,True,0.26,0.99,matched,False
+canal point residences,Canal Point Residences,1,6acc4ec9f1c21095bd353d9c,25.1858,55.2665,,,,,,,0.0,unmatched,True
+samara,Samara,1,6acc4ec9f1c21095bd353d62,25.03038,55.26901,SAMAYA,2010.0,SAMAYA,83.3,False,8.41,0.3,candidate,True
+beachfront sands tower,Beachfront Sands Tower,1,6acc4ec9f1c21095bd353dba,25.078,55.134,,,,,,,0.0,unmatched,True
+circle garden residences,Circle Garden Residences,1,6acc4ec9f1c21095bd353d9e,25.059,55.209,,,,,,,0.0,unmatched,True
+creek horizon tower,Creek Horizon Tower,1,6acc4ec9f1c21095bd353deb,25.201,55.345,Horizon Tower,,,81.2,False,23.54,0.3,candidate,True
+majestic vistas lamborghini mansions,Majestic Vistas (Lamborghini Mansions),1,6acc4ec9f1c21095bd353dde,25.13095,55.27102,,,,,,,0.0,unmatched,True
+elite residence,Elite Residence,1,6acc4ec9f1c21095bd353d97,25.09051,55.14824,ELITE RESIDENCE,227.0,ELITE RESIDENCE,100.0,True,1.15,0.99,matched,False
+bluewaters harbour residences,Bluewaters Harbour Residences,1,6acc4ec9f1c21095bd353def,25.08,55.121,,,,,,,0.0,unmatched,True
+mag city,MAG City,1,6acc4ec9f1c21095bd353dbd,25.14367,55.28545,,,,,,,0.0,unmatched,True
+dickens circus,Dickens Circus,1,6acc4ec9f1c21095bd353dfc,25.04405,55.24592,,,,,,,0.0,unmatched,True
+azizi riviera 38,Azizi Riviera 38,1,6acc4ec9f1c21095bd353d9d,25.17321,55.30572,Azizi Riviera 38,2051.0,Azizi Riviera 38,100.0,False,0.92,0.85,matched,False
+azizi riviera 20,Azizi Riviera 20,1,6acc4ec9f1c21095bd353d9d,25.17342,55.30425,Azizi Riviera 20,1966.0,Azizi Riviera 20,100.0,False,0.98,0.85,matched,False
+park lane,Park Lane,1,6acc4ec9f1c21095bd353dde,25.10971,55.24279,Park Lane,20.0,PARK LANE TOWER,100.0,False,8.53,0.6,candidate,True
+azizi riviera 15,Azizi Riviera 15,1,6acc4ec9f1c21095bd353d9d,25.17272,55.30104,Azizi Riviera 15,1975.0,Azizi Riviera 15,100.0,False,1.05,0.85,matched,False
+pearl house 3,Pearl House III,1,6acc4ec9f1c21095bd353d9e,25.06493,55.21009,,,,,,,0.0,unmatched,True
+palm grove terraces,Palm Grove Terraces,1,6acc4ec9f1c21095bd353d9a,25.042,55.308,,,,,,,0.0,unmatched,True
+frond signature villas,Frond Signature Villas,1,6acc4ec9f1c21095bd353db4,25.118,55.133,,,,,,,0.0,unmatched,True
+siena 1,Siena 1,1,6acc4ec9f1c21095bd353d9e,25.06339,55.20838,,,,,,,0.0,unmatched,True
+vincitore benessere,Vincitore Benessere,1,6acc4ec9f1c21095bd353db1,25.06275,55.24319,,,,,,,0.0,unmatched,True
+hive jvc,Hive JVC,1,6acc4ec9f1c21095bd353d9e,25.05237,55.20595,,,,,,,0.0,unmatched,True
+neva residences,Neva Residences,1,6acc4ec9f1c21095bd353d9e,25.06858,55.21457,NEVA RESIDENCES,2544.0,NEVA RESIDENCES,100.0,False,1.44,0.85,matched,False
+skyhills residences 1,Skyhills Residences 1,1,6acc4ec9f1c21095bd353dda,25.07711,55.2488,Skyhills Residences - 1,1643.0,Skyhills I by HRE,100.0,True,0.6,0.99,matched,False
+marina crest tower,Marina Crest Tower,1,6acc4ec9f1c21095bd353d97,25.0806,55.1405,ESCAN MARINA TOWER,845.0,ESCAN MARINA TOWER,83.3,True,1.95,0.7,candidate,True
+elitz 3 by danube,Elitz 3 by Danube,1,6acc4ec9f1c21095bd353d9e,,,Oceanz 3 By Danube,2867.0,Oceanz 3 By Danube,80.0,False,,0.45,candidate,True
+320 riverside crescent,320 Riverside Crescent,1,6acc4ec9f1c21095bd353dbd,25.17167,55.32682,320 Riverside Crescent,3088.0,320 Riverside Crescent,100.0,False,1.15,0.85,matched,False
+350 riverside crescent,350 Riverside Crescent,1,6acc4ec9f1c21095bd353dbd,25.17789,55.32507,350 Riverside Crescent,3083.0,350 Riverside Crescent,100.0,False,0.45,0.85,matched,False
+hado by beyond tower a,Hado by Beyond Tower A,1,6acc4ec9f1c21095bd353dd9,25.31088,55.31832,Hado By Beyond Tower A,4210.0,Hado By Beyond,100.0,True,0.01,0.99,matched,False
+tria by deyaar,Tria by Deyaar,1,6acc4ec9f1c21095bd353ddf,25.12482,55.37361,TRIA BY DEYAAR,2403.0,TRIA BY DEYAAR,100.0,True,0.98,0.99,matched,False
+bali residences,Bali Residences,1,6acc4ec9f1c21095bd353df8,25.04257,55.18709,Bali Residences,2472.0,Bali Residences,100.0,True,0.95,0.99,matched,False
+al khushkar,Al Khushkar,1,6acc4ec9f1c21095bd353db4,25.20773,55.26943,Al Khushkar,,,100.0,True,15.87,0.75,candidate,True
+rimal 3,Rimal 3,1,6acc4ec9f1c21095bd353dba,25.07773,55.13395,Rimal 3,,,100.0,False,2.37,0.85,matched,False
+vista be prestige one,Vista be Prestige One,1,6acc4ec9f1c21095bd353d98,25.04022,55.21661,Vista By Prestige One,2661.0,Vista by Prestige One,95.2,True,0.29,0.99,matched,False
+w residences downtown,W Residences Downtown,1,6acc4ec9f1c21095bd353d9b,25.18948,55.28028,DOWNTOWN RESIDENCES,3777.0,Downtown Residences,95.0,False,1.22,0.85,matched,False
+palm jebel ali frond a,Palm Jebel Ali Frond A,1,6acc4ec9f1c21095bd353dfd,25.00233,55.00022,,,,,,,0.0,unmatched,True
+opera vista residences,Opera Vista Residences,1,6acc4ec9f1c21095bd353d9b,25.1955,55.275,LUMINA VISTA RESIDENCES,2791.0,LUMINA VISTA RESIDENCES,80.0,False,16.72,0.3,candidate,True
+lamtara 1,Lamtara 1,1,6acc4ec9f1c21095bd353dbb,25.13686,55.18846,Lamaa 1,2471.0,Lamaa,87.5,False,,0.45,candidate,True
+la rive building 2,La Rive Building 2,1,6acc4ec9f1c21095bd353db7,25.23954,55.2547,La Rive - Building 2,2131.0,LA RIVE,100.0,False,2.29,0.85,matched,False
+marina views,Marina Views,1,6acc4ec9f1c21095bd353dfb,25.07992,55.1431,MARINA VIEW,,,95.7,False,2.04,0.85,matched,False
+al hallawi,Al Hallawi,1,6acc4ec9f1c21095bd353db4,25.11137,55.14346,Al Hallawi,,,100.0,True,1.32,0.99,matched,False
+centurion onyx,Centurion Onyx,1,6acc4ec9f1c21095bd353d9d,25.16457,55.3054,Centurion Onyx,,,100.0,False,1.82,0.85,matched,False
+grand bleu tower 1,Grand Bleu Tower 1,1,6acc4ec9f1c21095bd353d97,25.10097,55.14232,,,,,,,0.0,unmatched,True
+jumeirah gate tower 2,Jumeirah Gate Tower 2,1,6acc4ec9f1c21095bd353dba,25.072,55.12661,Jumeirah Gate Tower 2,1790.0,Jumeirah Gate,100.0,False,3.23,0.75,candidate,True
+garden homes frond o,Garden Homes Frond O,1,6acc4ec9f1c21095bd353db4,25.11174,55.13048,,,,,,,0.0,unmatched,True
+manchester tower,Manchester Tower,1,6acc4ec9f1c21095bd353d97,25.06798,55.13198,MANCHESTER TOWER,,,100.0,True,3.46,0.9,matched,False
+waves grande,Waves Grande,1,6acc4ec9f1c21095bd353dbd,25.17513,55.30897,,,,,,,0.0,unmatched,True
+al serh residences 11,Al Serh Residences 11,1,6acc4ec9f1c21095bd353d9e,25.06595,55.20708,,,,,,,0.0,unmatched,True
+liv waterside,LIV Waterside,1,6acc4ec9f1c21095bd353d97,25.08023,55.14327,LIV WATERSIDE,,,100.0,True,2.01,0.99,matched,False
+golf views seven city,Golf Views Seven City,1,6acc4ec9f1c21095bd353d93,25.07981,55.15421,,,,,,,0.0,unmatched,True
+edgewater residences,Edgewater Residences,1,6acc4ec9f1c21095bd353dd9,25.3004,55.29763,Edgewater Residences,2930.0,Edgewater Residences,100.0,True,0.95,0.99,matched,False
+address residences zabeel,Address Residences Zabeel,1,6acc4ec9f1c21095bd353de8,25.22594,55.29425,,,,,,,0.0,unmatched,True
+park greens 1,Park Greens 1,1,6acc4ec9f1c21095bd353daa,24.99001,55.37561,,,,,,,0.0,unmatched,True
+shamal residences 2,Shamal Residences 2,1,6acc4ec9f1c21095bd353d9e,25.0514,55.19997,SHAMAL RESIDENCES 2,1501.0,SHAMAL RESIDENCES 2,100.0,False,0.99,0.85,matched,False
+sobha creek vista heights,Sobha Creek Vista Heights,1,6acc4ec9f1c21095bd353dbd,25.1796,55.30528,Sobha Creek Vista Heights - Tower A,2717.0,Sobha Creek Vista Heights,86.2,True,1.63,0.7,candidate,True
+viewz 1 by danube,Viewz 1 By Danube,1,6acc4ec9f1c21095bd353d62,25.06573,55.14092,Viewz 1 By Danube,2554.0,Viewz 1 By Danube,100.0,False,0.36,0.85,matched,False
+seven city jlt,Seven City JLT,1,6acc4ec9f1c21095bd353d62,25.07981,55.15421,Seven City JLT,2065.0,SEVEN CITY JLT,100.0,False,2.39,0.85,matched,False
+safa two,Safa Two,1,6acc4ec9f1c21095bd353d9c,25.1817,55.2523,,,,,,,0.0,unmatched,True
+beach isle tower 2,Beach Isle Tower 2,1,6acc4ec9f1c21095bd353d97,25.09972,55.14104,Beach Isle Tower 2,2207.0,BEACH ISLE,100.0,True,0.05,0.99,matched,False
+rove city walk,Rove City Walk,1,6acc4ec9f1c21095bd353df0,25.2109,55.2893,,,,,,,0.0,unmatched,True
+bluewaters residences building 3,Bluewaters Residences Building 3,1,6acc4ec9f1c21095bd353def,,,Bluewaters Residences 3,1795.0,Bluewaters Residences,83.6,False,,0.45,candidate,True
+one zaabeel the residences,One Za'abeel The Residences,1,6acc4ec9f1c21095bd353de8,25.2275,55.29154,One Za'abeel The Residences,2388.0,One Za'abeel,100.0,False,,0.75,candidate,True
+15 northside tower 1,15 Northside - Tower 1,1,6acc4ec9f1c21095bd353d9c,25.18641,55.28655,15 Northside - Tower 1,2214.0,15 Northside,100.0,True,1.56,0.99,matched,False
+legacy by sunrise,Legacy by Sunrise,1,6acc4ec9f1c21095bd353db1,,,Legacy by Sunrise,2632.0,LEGACY BY SUNRISE,100.0,True,,0.9,matched,False
+island park 1,Island Park 1,1,6acc4ec9f1c21095bd353deb,25.20804,55.34435,Island Park I,1895.0,Island Park I,100.0,True,0.29,0.99,matched,False
+1wood residence,1WOOD Residence,1,6acc4ec9f1c21095bd353d9e,25.04854,55.20571,Ozone 1  Residence,2977.0,Ozone 1 Residence,81.2,False,1.2,0.55,candidate,True
+signature villas frond b,Signature Villas Frond B,1,6acc4ec9f1c21095bd353db4,25.1221,55.1402,,,,,,,0.0,unmatched,True
+rahaal 2,Rahaal 2,1,6acc4ec9f1c21095bd353dbb,25.1356,55.18921,,,,,,,0.0,unmatched,True
+rukan residences,Rukan Residences,1,6acc4ec9f1c21095bd353df5,25.03987,55.28667,Rukan Residences,2514.0,Rukan Residence,100.0,False,,0.75,candidate,True
+binghatti ivory,Binghatti Ivory,1,6acc4ec9f1c21095bd353dbf,25.2106,55.31804,Binghatti Ivory,3264.0,Binghatti Ivory,100.0,True,0.04,0.99,matched,False
+morocco by damac,Morocco by Damac,1,6acc4ec9f1c21095bd353db2,25.01815,55.241,,,,,,,0.0,unmatched,True
+damac heights,Damac Heights,1,6acc4ec9f1c21095bd353d97,25.08701,55.14558,DAMAC HEIGHTS,430.0,DAMAC HEIGHTS,100.0,True,1.34,0.99,matched,False
+the sterling west,The Sterling West,1,6acc4ec9f1c21095bd353d9c,25.18895,55.28221,THE STERLING WEST HOUSE,621.0,THE STERLING WEST HOUSE,85.0,True,1.31,0.7,candidate,True
+the torch,The Torch,1,6acc4ec9f1c21095bd353d97,25.08785,55.1471,,,,,,,0.0,unmatched,True
+the diplomat residences,The Diplomat Residences,1,6acc4ec9f1c21095bd353da5,25.00008,55.29714,The Diplomat Residences,2524.0,THE DIPLOMAT RESIDENCES,100.0,True,12.23,0.75,candidate,True
+panoramic tower,Panoramic Tower,1,6acc4ec9f1c21095bd353d97,25.07006,55.12804,,,,,,,0.0,unmatched,True
+marina shores,Marina Shores,1,6acc4ec9f1c21095bd353d97,25.08255,55.14346,MARINA SHORES,2425.0,MARINA SHORES,100.0,True,0.25,0.99,matched,False
+safa one,Safa One,1,6acc4ec9f1c21095bd353dbc,25.18192,55.24872,,,,,,,0.0,unmatched,True
+the regent,The Regent,1,6acc4ec9f1c21095bd353da5,24.99801,55.29746,THE REGENT,2525.0,THE REGENT,100.0,True,12.13,0.75,candidate,True
+360 riverside cresent,360 Riverside Cresent,1,6acc4ec9f1c21095bd353dbd,25.17815,55.32764,360 Riverside Crescent,3079.0,360 Riverside Crescent,97.7,False,0.62,0.85,matched,False
+the crest tower a,The Crest Tower A,1,6acc4ec9f1c21095bd353dbd,25.17677,55.31301,,,,,,,0.0,unmatched,True
+farm grove,Farm Grove,1,6acc4ec9f1c21095bd353da8,25.01866,55.44118,,,,,,,0.0,unmatched,True
+miska 3,Miska 3,1,6acc4ec9f1c21095bd353d9b,25.18851,55.27643,MISKA 3,,,100.0,True,0.79,0.99,matched,False
+jasmine lane,Jasmine Lane,1,6acc4ec9f1c21095bd353d62,25.0132,55.2126,,,,,,,0.0,unmatched,True
+park ridge tower c,Park Ridge Tower C,1,6acc4ec9f1c21095bd353dde,,,PARK RIDGE TOWER C,1937.0,PARK RIDGE,100.0,True,,0.9,matched,False
+peace lagoons 2 by peace homes,Peace Lagoons II by Peace Homes,1,6acc4ec9f1c21095bd353dac,,,Peace Lagoons II by Peace Homes,3383.0,Peace Lagoons II by Peace Homes,100.0,True,,0.9,matched,False
+the address dubai mall,The Address Dubai Mall,1,6acc4ec9f1c21095bd353d9b,25.19295,55.28285,,,,,,,0.0,unmatched,True
+muhammad jumaa building industrial 13,Muhammad Jumaa Building - Industrial 13,1,6acc4ec9f1c21095bd353d62,,,,,,,,,0.0,unmatched,True
+sunrise building,Sunrise Building,1,6acc4ec9f1c21095bd353d62,25.24527,55.31484,,,,,,,0.0,unmatched,True
+style,Style,1,6acc4ec9f1c21095bd353da9,25.24922,55.2982,,,,,,,0.0,unmatched,True
+discovery gardens bldg 179 free hold,DISCOVERY GARDENS BLDG 179 (Free Hold),1,6acc4ec9f1c21095bd353df2,25.035,55.15185,,,,,,,0.0,unmatched,True
+noor residences building,Noor Residences Building,1,6acc4ec9f1c21095bd353d62,,,,,,,,,0.0,unmatched,True
+al manakh building,Al Manakh Building,1,6acc4ec9f1c21095bd353d62,,,Al Kaabi Building,,,80.0,False,,0.45,candidate,True
+mak building,MAK Building,1,6acc4ec9f1c21095bd353d62,,,Building C,4134.0,The Residences at the Dubai Beach Edition,81.8,False,,0.45,candidate,True
+la vista residence 2 dubai,La Vista Residence 2- Dubai,1,6acc4ec9f1c21095bd353ddf,25.1186,55.39286,,,,,,,0.0,unmatched,True
+al marza plaza,Al Marza Plaza,1,6acc4ec9f1c21095bd353d62,,,,,,,,,0.0,unmatched,True
+dcr harbour views t2,DCR Harbour Views T2,1,6acc4ec9f1c21095bd353d62,25.20712,55.34629,Harbour Views T2,1710.0,HARBOUR VIEWS,88.9,False,0.19,0.7,candidate,True
+dcr harbour views t1,DCR Harbour Views T1,1,6acc4ec9f1c21095bd353d62,25.20712,55.34629,Harbour Views T1,1710.0,HARBOUR VIEWS,88.9,False,0.19,0.7,candidate,True
+dcr south tower 1,DCR South Tower 1,1,6acc4ec9f1c21095bd353d62,25.20712,55.34629,,,,,,,0.0,unmatched,True
+yansoon,Yansoon,1,6acc4ec9f1c21095bd353d62,25.19156,55.27938,,,,,,,0.0,unmatched,True
+azizi riviera 26,Azizi Riviera-26,1,6acc4ec9f1c21095bd353dbd,25.17289,55.30495,Azizi Riviera 26,2119.0,Azizi Riviera 26,100.0,False,0.9,0.85,matched,False
+jumeirah beach residence,Jumeirah Beach Residence,1,6acc4ec9f1c21095bd353dba,,,Esme Beach Residences,3410.0,Esme' Beach Residences,80.0,False,,0.45,candidate,True
+square 334,Square 334,1,6acc4ec9f1c21095bd353dae,25.21919,55.27372,,,,,,,0.0,unmatched,True
+maha building,MAHA Building,1,6acc4ec9f1c21095bd353d62,,,,,,,,,0.0,unmatched,True
+mazaya 20,Mazaya 20,1,6acc4ec9f1c21095bd353d62,25.10646,55.36997,Mazaya 20,1194.0,QPOINT LIWAN-PLOT R050,100.0,False,0.54,0.85,matched,False
+frankfurt sports tower,Frankfurt Sports Tower,1,6acc4ec9f1c21095bd353d98,25.03809,55.20503,Frankfurt Sports Tower,315.0,FRANKFURT SPORTS TOWER I,100.0,True,1.45,0.99,matched,False
+jeera 4,Jeera IV,1,6acc4ec9f1c21095bd353d95,25.04389,55.19382,,,,,,,0.0,unmatched,True
+ajz residences,AJZ Residences,1,6acc4ec9f1c21095bd353d62,,,AZURE RESIDENCES,1350.0,AZURE RESIDENCE,86.7,False,,0.45,candidate,True
+fab building fujairah,FAB Building - Fujairah,1,6acc4ec9f1c21095bd353d62,,,,,,,,,0.0,unmatched,True
+avonlea building 2,Avonlea Building 2,1,6acc4ec9f1c21095bd353dfb,25.18415,55.30461,Avonlea Building 2,2838.0,Avonlea,100.0,True,8.36,0.75,candidate,True
+ghafli tower b,Ghafli Tower B,1,6acc4ec9f1c21095bd353d62,25.3273,55.37861,,,,,,,0.0,unmatched,True
+avonlea,Avonlea,1,6acc4ec9f1c21095bd353dfb,,,,,,,,,0.0,unmatched,True
+yansoon 3,Yansoon 3,1,6acc4ec9f1c21095bd353d62,25.19269,55.28016,YANSOON 3,,,100.0,False,1.03,0.85,matched,False
+carrera buidling,Carrera Buidling,1,6acc4ec9f1c21095bd353d62,,,,,,,,,0.0,unmatched,True
+unit no 226 azizi riviera 26 bldg al merkadh,"Unit No. 226  Azizi Riviera 26 Bldg,  Al Merkadh",1,6acc4ec9f1c21095bd353d9d,,,,,,,,,0.0,unmatched,True
+al ghilani building 243 273 al qusais,AL GHILANI BUILDING 243-273-AL QUSAIS,1,6acc4ec9f1c21095bd353dd3,,,,,,,,,0.0,unmatched,True
+city oasis 2,City Oasis 2,1,6acc4ec9f1c21095bd353d62,25.12311,55.402,,,,,,,0.0,unmatched,True
+discovery gardens zen 3 bldg 9 residential,Discovery Gardens Zen 3 Bldg 9 - Residential,1,6acc4ec9f1c21095bd353da2,25.0501,55.13385,,,,,,,0.0,unmatched,True
+discovery gardens zen 3 bldg 5 residential,Discovery Gardens Zen 3 Bldg 5 - Residential,1,6acc4ec9f1c21095bd353da2,25.0501,55.13385,,,,,,,0.0,unmatched,True
+discovery gardens zen 2 bldg 18 residential,Discovery Gardens Zen 2 Bldg 18 - Residential,1,6acc4ec9f1c21095bd353da2,25.0501,55.13385,,,,,,,0.0,unmatched,True
+discovery gardens zen 2 bldg 16 residential,Discovery Gardens Zen 2 Bldg 16 - Residential,1,6acc4ec9f1c21095bd353da2,25.0501,55.13385,,,,,,,0.0,unmatched,True
+jebel ali,Jebel Ali,1,6acc4ec9f1c21095bd353da2,24.9852,55.05798,,,,,,,0.0,unmatched,True
+sk building,SK Building,1,6acc4ec9f1c21095bd353d62,,,Building C,4134.0,The Residences at the Dubai Beach Edition,85.7,False,,0.45,candidate,True
+downtown views tower 1,Downtown Views Tower 1,1,6acc4ec9f1c21095bd353de8,25.20181,55.27925,,,,,,,0.0,unmatched,True
+ithraa tower,Ithraa Tower,1,6acc4ec9f1c21095bd353d62,,,HERA TOWER,336.0,Hera Tower,81.8,False,,0.45,candidate,True
+residence 17,Residence 17,1,6acc4ec9f1c21095bd353d62,,,,,,,,,0.0,unmatched,True
+cbd d06,CBD D06,1,6acc4ec9f1c21095bd353ddf,25.16532,55.40585,,,,,,,0.0,unmatched,True
+qamar 06,Qamar 06,1,6acc4ec9f1c21095bd353d62,25.23642,55.41341,Qamar 6,,,93.3,False,,0.6,candidate,True
+hor al anz deira,Hor Al Anz Deira,1,6acc4ec9f1c21095bd353d62,25.27714,55.33347,,,,,,,0.0,unmatched,True
+wadha al roudan 5,Wadha Al Roudan-5,1,6acc4ec9f1c21095bd353d62,,,,,,,,,0.0,unmatched,True
+upside living,Upside Living,1,6acc4ec9f1c21095bd353d9c,25.18524,55.28999,UPSIDE LIVING,2164.0,UPSIDE Living,100.0,True,1.86,0.99,matched,False
+verdana residence 2,Verdana Residence 2,1,6acc4ec9f1c21095bd353db9,24.98826,55.18066,Verdana Residence 2,2976.0,Verdana Residence 2,100.0,False,1.49,0.85,matched,False
+burj royale,Burj Royale,1,6acc4ec9f1c21095bd353d9b,25.19152,55.28053,Burj Royale,2112.0,Burj Royale,100.0,True,0.26,0.99,matched,False
+nara,Nara,1,6acc4ec9f1c21095bd353da8,25.01692,55.45158,,,,,,,0.0,unmatched,True
+marina residences,Marina Residences,1,6acc4ec9f1c21095bd353db4,25.11315,55.13666,MARINA RESIDENCE A,,,91.4,False,1.71,0.7,candidate,True
+elvira 2,Elvira 2,1,6acc4ec9f1c21095bd353dde,25.10942,55.24304,Elvira 2,2536.0,Elvira,100.0,True,0.36,0.99,matched,False
+city walk crestlane 2,City Walk Crestlane 2,1,6acc4ec9f1c21095bd353df0,25.20789,55.25653,,,,,,,0.0,unmatched,True
+marina vista tower 1,Marina Vista Tower 1,1,6acc4ec9f1c21095bd353d97,25.09836,55.14037,Marina Vista Tower 1,2094.0,MARINA VISTA,100.0,True,0.03,0.99,matched,False
+acacia c,Acacia C,1,6acc4ec9f1c21095bd353dde,25.11173,55.24602,,,,,,,0.0,unmatched,True
+acacia b,Acacia B,1,6acc4ec9f1c21095bd353dde,25.1107,55.24509,,,,,,,0.0,unmatched,True
+joya blanca residences,Joya Blanca Residences,1,6acc4ec9f1c21095bd353db1,25.06694,55.23053,Joya Blanca Residences,2219.0,Joya Blanca Residences,100.0,True,0.88,0.99,matched,False
+urban oasis,Urban Oasis,1,6acc4ec9f1c21095bd353d9c,25.18783,55.25939,URBAN OASIS,2007.0,URBAN OASIS,100.0,True,1.43,0.99,matched,False
+mag 970,MAG 970,1,6acc4ec9f1c21095bd353dbd,25.14437,55.28661,MAG 970,2033.0,MAG EYE Phase 1,100.0,False,5.08,0.75,candidate,True
+oceanz 1,Oceanz 1,1,6acc4ec9f1c21095bd353de2,25.2738,55.26747,,,,,,,0.0,unmatched,True
+ontario tower,Ontario Tower,1,6acc4ec9f1c21095bd353d9c,25.18671,55.2606,ONTARIO TOWER,349.0,ONTARIO TOWER,100.0,True,1.27,0.99,matched,False
+q gardens aliya,Q Gardens Aliya,1,6acc4ec9f1c21095bd353d9e,25.05137,55.21659,Q Gardens Aliya,3290.0,Q GARDENS ALIYA,100.0,False,1.5,0.85,matched,False
+samana hills south,Samana Hills South,1,6acc4ec9f1c21095bd353df3,24.87544,55.05057,Samana Hills South - TOWER A,3796.0,Samana Hills South,81.8,False,1.75,0.55,candidate,True
+sobha one tower a,Sobha One Tower A,1,6acc4ec9f1c21095bd353dbd,25.18286,55.3392,Sobha Orbis Tower A,3070.0,Sobha Orbis,83.3,False,18.8,0.3,candidate,True
+sobha one tower b,Sobha One Tower B,1,6acc4ec9f1c21095bd353dc8,25.18378,55.33862,Sobha Orbis Tower B,3070.0,Sobha Orbis,83.3,False,18.85,0.3,candidate,True
+dubai wharf tower 2,Dubai Wharf Tower 2,1,6acc4ec9f1c21095bd353dbf,25.22611,55.33914,DUBAI WHARF TOWER 2,1869.0,Dubai Wharf - Tower 2,100.0,True,0.71,0.99,matched,False
+city walk crestlane 4,City Walk Crestlane 4,1,6acc4ec9f1c21095bd353df0,,,,,,,,,0.0,unmatched,True
+clover bay tower,Clover Bay Tower,1,6acc4ec9f1c21095bd353d9c,25.1897,55.26995,,,,,,,0.0,unmatched,True
+rove home downtown,Rove Home Downtown,1,6acc4ec9f1c21095bd353d9b,25.19046,55.27131,,,,,,,0.0,unmatched,True
+lila,Lila,1,6acc4ec9f1c21095bd353d62,25.04,55.27142,LIA,4195.0,LIA,85.7,False,28.18,0.3,candidate,True
+hanover square,Hanover Square,1,6acc4ec9f1c21095bd353d9e,25.06824,55.20474,HANOVER SQUARE,635.0,HANOVER SQUARE,100.0,False,1.0,0.85,matched,False
+the palm tower,The Palm Tower,1,6acc4ec9f1c21095bd353db4,25.11421,55.13864,THE PALM TOWER,1603.0,THE PALM TOWER,100.0,True,1.6,0.99,matched,False
+golf gate 1,Golf Gate 1,1,6acc4ec9f1c21095bd353db8,25.02307,55.24297,,,,,,,0.0,unmatched,True
+lamaa,Lamaa,1,6acc4ec9f1c21095bd353dbb,25.13029,55.19312,,,,,,,0.0,unmatched,True
+nas 3,NAS 3,1,6acc4ec9f1c21095bd353db1,25.06103,55.23679,,,,,,,0.0,unmatched,True
+family villa,Family Villa,1,6acc4ec9f1c21095bd353dfc,25.03938,55.23294,,,,,,,0.0,unmatched,True
+palm central private residences frond m,Palm Central Private Residences- Frond M,1,6acc4ec9f1c21095bd353dfd,25.0084,54.98595,,,,,,,0.0,unmatched,True
+cove phase 2 by ellington,Cove Phase 2 By Ellington,1,6acc4ec9f1c21095bd353dd9,25.29568,55.29237,,,,,,,0.0,unmatched,True
+sydney tower,Sydney Tower,1,6acc4ec9f1c21095bd353d9e,25.05285,55.20113,Sydney Tower,,,100.0,False,0.8,0.85,matched,False
+royal regency,Royal Regency,1,6acc4ec9f1c21095bd353d9c,25.17963,55.27656,ROYAL REGENCY,2654.0,Royal Regency,100.0,True,0.52,0.99,matched,False
+silver tower,Silver Tower,1,6acc4ec9f1c21095bd353d9c,25.18977,55.26264,Silver Tower,219.0,SILVER TOWER,100.0,False,18.77,0.6,candidate,True
+aveline residences,Aveline Residences,1,6acc4ec9f1c21095bd353d9e,25.06949,55.208,DIVINE RESIDENCES,,,85.7,False,2.9,0.55,candidate,True
+zumurud tower,Zumurud Tower,1,6acc4ec9f1c21095bd353d97,25.0703,55.13366,,,,,,,0.0,unmatched,True
+the jewels tower b,The Jewels Tower B,1,6acc4ec9f1c21095bd353d97,25.07161,55.13015,,,,,,,0.0,unmatched,True
+bonnington tower,Bonnington Tower,1,6acc4ec9f1c21095bd353d93,25.06776,55.14152,BURLINGTON TOWER,46.0,BURLINGTON TOWER,81.2,False,18.25,0.3,candidate,True
+pantheon elysee 3,Pantheon Elysee III,1,6acc4ec9f1c21095bd353d9e,25.05604,55.19701,,,,,,,0.0,unmatched,True
+peace lagoons by peace homes,Peace Lagoons by Peace Homes,1,6acc4ec9f1c21095bd353dac,25.09833,55.38008,Peace Lagoons by Peace Homes,3146.0,Peace Lagoons by Peace Homes,100.0,True,0.5,0.99,matched,False
+azizi riviera 47,AZIZI Riviera 47,1,6acc4ec9f1c21095bd353d9d,25.17233,55.31198,AZIZI RIVIERA 47,2398.0,Azizi Riviera 47,100.0,False,0.96,0.85,matched,False
+the citadel tower,The Citadel Tower,1,6acc4ec9f1c21095bd353d9c,25.18413,55.26085,Citadel Tower,45.0,CITADEL TOWER,86.7,True,1.15,0.7,candidate,True
+rimal 6,Rimal 6,1,6acc4ec9f1c21095bd353dba,25.07772,55.1347,Rimal 6,,,100.0,False,2.35,0.85,matched,False
+frank muller yachting by london gate,Frank Muller Yachting by London Gate,1,6acc4ec9f1c21095bd353de2,25.26549,55.26936,,,,,,,0.0,unmatched,True
+grandala,Grandala,1,6acc4ec9f1c21095bd353dae,25.21879,55.27405,The Grandala,3046.0,The Grandala,80.0,True,0.87,0.7,candidate,True
+the one at jumeirah village circle,The One at Jumeirah Village Circle,1,6acc4ec9f1c21095bd353d9e,25.05815,55.19452,,,,,,,0.0,unmatched,True
+floarea residence,Floarea Residence,1,6acc4ec9f1c21095bd353db1,25.06584,55.23154,FLOAREA RESIDENCE,2651.0,Floarea Residence,100.0,True,0.72,0.99,matched,False
+red square tower,Red Square Tower,1,6acc4ec9f1c21095bd353df8,25.04131,55.18176,Marquise Square Tower,1750.0,MARQUISE SQUARE TOWER,81.1,False,18.06,0.3,candidate,True
+marquise square tower,Marquise Square Tower,1,6acc4ec9f1c21095bd353d9c,25.18517,55.27557,Marquise Square Tower,1750.0,MARQUISE SQUARE TOWER,100.0,True,0.53,0.99,matched,False
+time place tower,Time Place Tower,1,6acc4ec9f1c21095bd353d97,25.08061,55.14444,TIME PLACE TOWER,,,100.0,True,1.99,0.99,matched,False
+sobha seahaven tower b,Sobha Seahaven Tower B,1,6acc4ec9f1c21095bd353d97,25.08978,55.14404,SOBHA SEAHAVEN - TOWER B,2762.0,Sobha Seahaven Tower B & C,100.0,True,1.04,0.99,matched,False
+garden homes frond d,Garden Homes Frond D,1,6acc4ec9f1c21095bd353db4,25.11381,55.13297,,,,,,,0.0,unmatched,True
+sobha creek vista heights tower a,Sobha Creek Vista Heights Tower A,1,6acc4ec9f1c21095bd353dbd,25.17902,55.30129,Sobha Creek Vista Heights - Tower A,2717.0,Sobha Creek Vista Heights,100.0,True,1.66,0.99,matched,False
+binghatti azure,Binghatti Azure,1,6acc4ec9f1c21095bd353d9e,25.06834,55.21188,Binghatti Azure,2862.0,Binghatti Azure,100.0,False,1.25,0.85,matched,False
+the links canal apartments,The Links Canal Apartments,1,6acc4ec9f1c21095bd353e01,25.09087,55.1699,,,,,,,0.0,unmatched,True
+the paragon by igo,The Paragon by IGO,1,6acc4ec9f1c21095bd353d9c,25.18204,55.27357,The Paragon by IGO,2402.0,The Paragon By IGO,100.0,True,0.17,0.99,matched,False
+costa brava at damac lagoons,Costa Brava at DAMAC Lagoons,1,6acc4ec9f1c21095bd353db2,25.00462,55.24302,,,,,,,0.0,unmatched,True
+sobha seaheaven tower a,Sobha Seaheaven Tower A,1,6acc4ec9f1c21095bd353d97,25.08978,55.14404,SOBHA SEAHAVEN - TOWER A,2550.0,Sobha Seahaven Tower A,97.8,True,1.04,0.99,matched,False
+creek waters 2,Creek Waters 2,1,6acc4ec9f1c21095bd353deb,25.207,55.34831,Creek Waters 2,2634.0,Creek Waters 2,100.0,True,0.34,0.99,matched,False
+azizi riviera beachfront,Azizi Riviera Beachfront,1,6acc4ec9f1c21095bd353d9d,25.17347,55.3121,Azizi Riviera Beachfront - Podium,2297.0,Azizi Riviera Beachfront,87.3,False,1.07,0.55,candidate,True
+cloud tower,Cloud Tower,1,6acc4ec9f1c21095bd353df8,25.03833,55.18038,,,,,,,0.0,unmatched,True
+cavalli casa tower,Cavalli Casa Tower,1,6acc4ec9f1c21095bd353d62,25.09169,55.14966,Cavalli Casa Tower,2283.0,CAVALLI CASA TOWER,100.0,False,,0.75,candidate,True
+nad al sheba gardens phase 9,Nad Al Sheba Gardens Phase 9,1,6acc4ec9f1c21095bd353dbe,25.13677,55.31229,,,,,,,0.0,unmatched,True
+mudon al ranim 3,Mudon Al Ranim 3,1,6acc4ec9f1c21095bd353db3,25.01465,55.26407,,,,,,,0.0,unmatched,True
+jumeirah emirates towers,Jumeirah Emirates Towers,1,6acc4ec9f1c21095bd353d94,25.21735,55.28044,,,,,,,0.0,unmatched,True
+elite downtown residence 1,Elite Downtown Residence 1,1,6acc4ec9f1c21095bd353d9b,25.18606,55.27821,,,,,,,0.0,unmatched,True
+jasmine b,Jasmine B,1,6acc4ec9f1c21095bd353db8,25.01233,55.25333,,,,,,,0.0,unmatched,True
+sobha creek vistas tower b,Sobha Creek Vistas Tower B,1,6acc4ec9f1c21095bd353dbd,25.18163,55.30553,SOBHA CREEK VISTAS - TOWER B,2066.0,Sobha Creek Vistas,100.0,True,1.86,0.99,matched,False
+sobha verde,Sobha Verde,1,6acc4ec9f1c21095bd353d62,25.06941,55.14698,Verde by Sobha,2583.0,Verde by Sobha,88.0,False,1.03,0.7,candidate,True
+the 1 central hotel apartments,The First Central Hotel Apartments,1,6acc4ec9f1c21095bd353dd4,25.09765,55.17463,,,,,,,0.0,unmatched,True
+maison elysee 2,Maison Elysee 2,1,6acc4ec9f1c21095bd353d9e,25.05067,55.21594,MAISON ELYSEE II,2902.0,Maison Elysee II,100.0,False,1.49,0.85,matched,False
+garden homes frond f,Garden Homes Frond F,1,6acc4ec9f1c21095bd353db4,25.12773,55.13613,,,,,,,0.0,unmatched,True
+al jazi 2,Al Jazi 2,1,6acc4ec9f1c21095bd353dbb,,,Al Jazi 2,2407.0,Al Jazi - Madinat Jumeriah Living,100.0,False,,0.75,candidate,True
+district one mansions,District One Mansions,1,6acc4ec9f1c21095bd353dbd,25.17124,55.27688,,,,,,,0.0,unmatched,True
+azizi pearl,AZIZI Pearl,1,6acc4ec9f1c21095bd353da2,25.01921,55.12903,Azizi Pearl,1917.0,Azizi Pearl,100.0,True,2.03,0.99,matched,False
+jomana 5,Jomana 5,1,6acc4ec9f1c21095bd353dbb,25.13158,55.19425,Jomana 5,2582.0,Jomana,100.0,False,,0.75,candidate,True
+skyhills residence 2,Skyhills Residence 2,1,6acc4ec9f1c21095bd353d9e,25.05576,55.20007,Skyhills Residences 2,3057.0,Skyhills II by HRE,97.6,False,0.6,0.85,matched,False
+park horizon,Park Horizon,1,6acc4ec9f1c21095bd353dde,25.10577,55.24523,,,,,,,0.0,unmatched,True
+casa vista residence by golden woods,Casa Vista Residence by Golden Woods,1,6acc4ec9f1c21095bd353d9e,25.0525,55.21603,CASA VISTA RESIDENCE BY GOLDEN WOODS,2998.0,Casa Vista Residence By Golden Woods,100.0,False,1.38,0.85,matched,False
+knightsbridge,Knightsbridge,1,6acc4ec9f1c21095bd353d9e,25.13057,55.35128,KNIGHTSBRIDGE COURT,637.0,KNIGHT BRIDGE COURT & KENSNGTON MANOR,81.2,False,16.76,0.3,candidate,True
+garden homes frond h,Garden Homes Frond H,1,6acc4ec9f1c21095bd353db4,25.12812,55.13639,,,,,,,0.0,unmatched,True
+noor townhouses,Noor Townhouses,1,6acc4ec9f1c21095bd353da5,24.9978,55.29425,,,,,,,0.0,unmatched,True
+asayel,Asayel,1,6acc4ec9f1c21095bd353dbb,25.13421,55.18855,,,,,,,0.0,unmatched,True
+sobha orbis,Sobha Orbis,1,6acc4ec9f1c21095bd353dfc,25.04893,55.24923,,,,,,,0.0,unmatched,True
+churchill residency tower,Churchill Residency Tower,1,6acc4ec9f1c21095bd353d9c,25.18122,55.26212,,,,,,,0.0,unmatched,True
+binghatti heights,Binghatti Heights,1,6acc4ec9f1c21095bd353d9e,25.06507,55.20179,Binghatti Heights,2415.0,Binghatti Heights,100.0,False,0.7,0.85,matched,False
+vida dubai mall tower 1,Vida Dubai Mall Tower 1,1,6acc4ec9f1c21095bd353d9b,25.19644,55.28332,Vida Dubai Mall Tower 1,1898.0,Vida Dubai Mall,100.0,True,1.42,0.99,matched,False
+al jazi 3,Al Jazi 3,1,6acc4ec9f1c21095bd353dbb,25.1321,55.19161,Al Jazi 3,2407.0,Al Jazi - Madinat Jumeriah Living,100.0,False,,0.75,candidate,True
+business bay,Business Bay,1,6acc4ec9f1c21095bd353d9c,25.18601,55.28342,,,,,,,0.0,unmatched,True
+artesia a,Artesia A,1,6acc4ec9f1c21095bd353db8,25.01879,55.24555,,,,,,,0.0,unmatched,True
+milos residences,Milos Residences,1,6acc4ec9f1c21095bd353dac,25.08365,55.38373,MOONSA Residences,2834.0,MOONSA Residences,84.8,False,8.69,0.3,candidate,True
+gemaco interiors,Gemaco Interiors,0,,,,,,,,,,0.0,unmatched,True
+big mart building,Big Mart Building,0,,,,,,,,,,0.0,unmatched,True
+km hypermarket,KM Hypermarket,0,,,,,,,,,,0.0,unmatched,True
+liwa centre home centre building,Liwa Centre - Home Centre Building,0,,,,,,,,,,0.0,unmatched,True
+ocean scape,Ocean Scape,0,,,,,,,,,,0.0,unmatched,True
+the residential tower,The Residential Tower,0,,,,,,,,,,0.0,unmatched,True
+al shaheen complex,Al Shaheen Complex,0,,,,,,,,,,0.0,unmatched,True
+al saqr tower,Al Saqr Tower,0,,,,Al Dar Tower,,,88.0,False,,0.6,candidate,True
+old mushriff compound,Old Mushriff Compound,0,,,,,,,,,,0.0,unmatched,True
+bel ghailam tower,Bel-Ghailam Tower,0,,,,,,,,,,0.0,unmatched,True
+khalifa city a,Khalifa City A,0,,,,,,,,,,0.0,unmatched,True
+bay view tower al hazoom building,Bay-View Tower Al Hazoom Building,0,,,,,,,,,,0.0,unmatched,True
+private villa,Private Villa,0,,,,,,,,,,0.0,unmatched,True
+c 15 tca,C-15-TCA,0,,,,,,,,,,0.0,unmatched,True
+waters edge,Water's Edge,0,,,,WATER'S EDGE,418.0,WATER'S EDGE,100.0,False,,0.75,candidate,True
+zee zee tower,Zee Zee Tower,0,,,,,,,,,,0.0,unmatched,True
+al zahya,Al Zahya,0,,,,,,,,,,0.0,unmatched,True
+ibtikar 5 building,Ibtikar 5 Building,0,,,,,,,,,,0.0,unmatched,True
+al majarrah tower,Al Majarrah Tower,0,,,,AL MANARA TOWER,1706.0,AL MANARAH TOWER,87.5,False,,0.45,candidate,True
+azizi riviera 26 bldg,Azizi Riviera 26 Bldg,0,,,,Azizi Riviera 26,2119.0,Azizi Riviera 26,86.5,False,,0.45,candidate,True
+wadha al rawdan 4,WADHA AL RAWDAN-4,0,,,,,,,,,,0.0,unmatched,True
+index tower,Index Tower,0,,,,,,,,,,0.0,unmatched,True
+taj residence,Taj Residence,0,,,,TAYA RESIDENCES,,,85.7,False,,0.45,candidate,True
+c15 raha,C15-RAHA,0,,,,,,,,,,0.0,unmatched,True
+c11 al raha,C11-Al Raha,0,,,,,,,,,,0.0,unmatched,True
+c12 al raha,C12-Al Raha,0,,,,,,,,,,0.0,unmatched,True
+al raha garden,Al Raha Garden,0,,,,,,,,,,0.0,unmatched,True
+mamsha,Mamsha,0,,,,,,,,,,0.0,unmatched,True
+fab building burj avenu sharjah,FAB Building - Burj Avenu - Sharjah,0,,,,,,,,,,0.0,unmatched,True
+al hattan residence,Al Hattan Residence,0,,,,ALTIA RESIDENCE,1681.0,ALTIA RESIDENCE,82.4,False,,0.45,candidate,True
+al hazoom building,Al Hazoom Building,0,,,,,,,,,,0.0,unmatched,True
+ibtikar 4 building,Ibtikar 4 Building,0,,,,,,,,,,0.0,unmatched,True
+huda building,Huda Building,0,,,,Building D,4134.0,The Residences at the Dubai Beach Edition,87.0,False,,0.45,candidate,True
+property,Property,0,,,,,,,,,,0.0,unmatched,True
+wadha al roudan 1,Wadha Al Roudan-1,0,,,,,,,,,,0.0,unmatched,True
+wadha al roudan 2,Wadha Al Roudan-2,0,,,,,,,,,,0.0,unmatched,True
+fab building rifaa rak,FAB Building - Rifaa -RAK,0,,,,,,,,,,0.0,unmatched,True
+project building name,Project/Building Name,0,,,,,,,,,,0.0,unmatched,True
+c15 al raha tower,C15 Al Raha Tower,0,,,,,,,,,,0.0,unmatched,True
+c11 al raha tower,C11 Al Raha Tower,0,,,,,,,,,,0.0,unmatched,True
+c12 al raha tower,C12 Al Raha Tower,0,,,,,,,,,,0.0,unmatched,True
+business avenue tower,Business Avenue Tower,0,,,,Business Tower,414.0,BUSINESS TOWER,80.0,False,,0.45,candidate,True
+cubic tower,Cubic Tower,0,,,,CHIC TOWER,2460.0,CHIC TOWER,85.7,False,,0.45,candidate,True
+olive tower,Olive Tower,0,,,,,,,,,,0.0,unmatched,True
+hn building,HN Building,0,,,,Building C,4134.0,The Residences at the Dubai Beach Edition,85.7,False,,0.45,candidate,True
+al neem residence,Al Neem Residence,0,,,,AL HASEEN RESIDENCES,1867.0,Al Haseen Residence,81.1,False,,0.45,candidate,True
+bay tower,Bay Tower,0,,,,BAYZ TOWER,1889.0,Bayz Tower,94.7,False,,0.6,candidate,True
+c2 al raha tower,C2 Al Raha Tower,0,,,,,,,,,,0.0,unmatched,True
+compound b,Compound B,0,,,,,,,,,,0.0,unmatched,True
+lafzaryya tower,Lafzaryya Tower,0,,,,,,,,,,0.0,unmatched,True
+c10 najmat,C10 Najmat,0,,,,,,,,,,0.0,unmatched,True
+golden tower a,Golden Tower A,0,,,,Gold Tower,979.0,AG TOWER,83.3,False,,0.45,candidate,True
+golden tower,Golden Tower,0,,,,Gold Tower,979.0,AG TOWER,90.9,False,,0.6,candidate,True
+canal residence,Canal Residence,0,,,,CORAL RESIDENCE,43.0,CORAL RESIDENCE,86.7,False,,0.45,candidate,True
+private villa v 63,Private Villa/V-63,0,,,,,,,,,,0.0,unmatched,True
+bay view tower,Bay-View Tower,0,,,,Sky View Tower,541.0,SKY VIEW TOWER,85.7,False,,0.45,candidate,True
+rb3,RB3,0,,,,,,,,,,0.0,unmatched,True
